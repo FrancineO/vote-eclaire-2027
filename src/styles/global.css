@@ -318,9 +318,11 @@ a.cand::after { content: 'Voir la fiche →'; margin-top: auto; font-weight: 600
 .why { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .why h3 { margin: 0 0 0.4rem; font-size: 1rem; }
 .why ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
-.tag { display: inline-grid; place-items: center; width: 1.4rem; height: 1.4rem; border-radius: 50%; color: #fff; font-weight: 800; font-size: 0.8rem; margin-right: 0.3rem; }
-.tag.ok { background: #15803d; }
-.tag.ko { background: #b91c1c; }
+.pastille { display: inline-grid; place-items: center; width: 1.4rem; height: 1.4rem; border-radius: 50%; color: #fff; font-weight: 800; font-size: 0.8rem; margin-right: 0.3rem; }
+.pastille.ok { background: #15803d; }
+.pastille.ko { background: #b91c1c; }
 @media (max-width: 640px) { .why { grid-template-columns: minmax(0, 1fr); } }
 .hero .btn.light.sec { background: transparent; color: #fff; border: 2px solid var(--jaune); }
 .hero .row { gap: 0.5rem; }
+
+a.cand .tag { white-space: normal; overflow: visible; text-overflow: clip; border-radius: 14px; line-height: 1.25; padding: 0.15rem 0.7rem; }

@@ -152,12 +152,12 @@ export default function Resultats({ candidats, questions, positions, themes, seu
           <div>
             <h3>Vos points communs</h3>
             {convergences.length === 0 && <p class="muted">Aucune réponse identique relevée.</p>}
-            <ul>{convergences.map((x) => <li><span class="tag ok">✓</span> {x.q.affirmation} <span class="muted">({LIBELLES_VALEUR[x.v]})</span></li>)}</ul>
+            <ul>{convergences.map((x) => <li><span class="pastille ok">✓</span> {x.q.affirmation} <span class="muted">({LIBELLES_VALEUR[x.v]})</span></li>)}</ul>
           </div>
           <div>
             <h3>Vos principaux désaccords</h3>
             {divergences.length === 0 && <p class="muted">Aucun désaccord marqué.</p>}
-            <ul>{divergences.map((x) => <li><span class="tag ko">≠</span> {x.q.affirmation} <span class="muted">(vous : {LIBELLES_VALEUR[x.v]} · lui/elle : {LIBELLES_VALEUR[x.c]})</span></li>)}</ul>
+            <ul>{divergences.map((x) => <li><span class="pastille ko">≠</span> {x.q.affirmation} <span class="muted">(vous : {LIBELLES_VALEUR[x.v]} · lui/elle : {LIBELLES_VALEUR[x.c]})</span></li>)}</ul>
           </div>
         </div>
       </section>
