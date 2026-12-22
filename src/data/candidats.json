@@ -232,5 +232,258 @@
     "misAJour": "2026-12-22",
     "logo": "/logos/zemmour.png",
     "logoCredit": "Logo de Reconquête — Public domain (marque déposée) — Wikimedia Commons"
+  },
+  {
+    "id": "bertrand",
+    "nom": "Xavier Bertrand",
+    "nomFamille": "Bertrand",
+    "parti": "Nous France",
+    "photo": "/photos/bertrand.jpg",
+    "photoCredit": "Claudio Centonze / European Union, 2025 / EC - Audiovisual Service — CC BY 4.0 — Wikimedia Commons",
+    "bio": "Président de la région Hauts-de-France, ancien ministre. Ex-Les Républicains, il a officialisé sa candidature en août 2026, sans passer par une primaire, sur une ligne de droite sociale et d'autorité.",
+    "propositions": [
+      "Restaurer l'autorité de l'État et la sécurité.",
+      "Relancer l'industrie et l'emploi dans les territoires.",
+      "Valoriser le travail et réduire les aides sans contrepartie.",
+      "Maîtriser les dépenses publiques.",
+      "Renforcer la défense et la souveraineté industrielle."
+    ],
+    "liens": {
+      "site": "https://fr.wikipedia.org/wiki/Xavier_Bertrand",
+      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+      "photo": "https://commons.wikimedia.org/wiki/File:Xavier_Bertrand_-_2025_(cropped).jpg"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": null,
+    "logoCredit": null
+  },
+  {
+    "id": "villepin",
+    "nom": "Dominique de Villepin",
+    "nomFamille": "de Villepin",
+    "parti": "La France humaniste",
+    "photo": "/photos/villepin.jpg",
+    "photoCredit": "Georges Seguin (Okki) — CC BY-SA 3.0 — Wikimedia Commons",
+    "bio": "Ancien Premier ministre et ministre des Affaires étrangères, connu pour son discours à l'ONU de 2003. Il a officialisé sa candidature le 20 novembre 2026, comme alternative au macronisme, à LFI et au RN.",
+    "propositions": [
+      "Une diplomatie française indépendante, centrée sur le dialogue.",
+      "Redonner une visée à l'action publique, au-delà des clivages.",
+      "Défendre un modèle social et la place de la France en Europe.",
+      "Une souveraineté assumée dans les grandes crises internationales.",
+      "Rassembler contre le « pourrissement » du débat public."
+    ],
+    "liens": {
+      "site": "https://fr.wikipedia.org/wiki/Dominique_de_Villepin",
+      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+      "photo": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_(2010).jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:La_France_Humaniste.jpg"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": "/logos/villepin.png",
+    "logoCredit": "Logo de La France humaniste — CC BY-SA 4.0 — Wikimedia Commons"
+  },
+  {
+    "id": "batho",
+    "nom": "Delphine Batho",
+    "nomFamille": "Batho",
+    "parti": "Génération écologie",
+    "photo": "/photos/batho.jpg",
+    "photoCredit": "DeuxSevres79 — CC BY-SA 4.0 — Wikimedia Commons",
+    "bio": "Députée des Deux-Sèvres, ancienne ministre de l'Écologie et présidente de Génération écologie. Candidate déclarée à la présidentielle de 2027 sur une ligne d'écologie politique indépendante.",
+    "propositions": [
+      "Placer l'écologie au centre de toutes les politiques publiques.",
+      "Sortir progressivement des énergies fossiles.",
+      "Protéger l'agriculture paysanne et la biodiversité.",
+      "Renforcer les services publics et la justice fiscale.",
+      "Réformer les institutions pour plus de démocratie."
+    ],
+    "liens": {
+      "site": "https://fr.wikipedia.org/wiki/Delphine_Batho",
+      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+      "photo": "https://commons.wikimedia.org/wiki/File:Delphine_Batho_(cropped).png"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": null,
+    "logoCredit": null
+  },
+  {
+    "id": "arthaud",
+    "nom": "Nathalie Arthaud",
+    "nomFamille": "Arthaud",
+    "parti": "Lutte ouvrière",
+    "photo": "/photos/arthaud.jpg",
+    "photoCredit": "Kokluts — CC BY-SA 4.0 — Wikimedia Commons",
+    "bio": "Porte-parole de Lutte ouvrière, candidate à la présidentielle en 2012, 2017 et 2022 (0,56 % en 2022). Elle porte la voix des travailleurs et la perspective d'un renversement du capitalisme.",
+    "propositions": [
+      "Interdire les licenciements et répartir le travail entre tous.",
+      "Augmenter fortement les salaires et les pensions.",
+      "Contrôle des travailleurs sur les comptes des entreprises.",
+      "Lever le secret des affaires.",
+      "Défendre les droits de tous les travailleurs, quelle que soit leur origine."
+    ],
+    "liens": {
+      "site": "https://www.lutte-ouvriere.org",
+      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+      "photo": "https://commons.wikimedia.org/wiki/File:Nathalie_Arthaud_(LO)_19-05-2024.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Logo_Lutte_Ouvri%C3%A8re.svg"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": "/logos/arthaud.png",
+    "logoCredit": "Logo de Lutte ouvrière — domaine public — Wikimedia Commons"
+  },
+  {
+    "id": "dupont-aignan",
+    "nom": "Nicolas Dupont-Aignan",
+    "nomFamille": "Dupont-Aignan",
+    "parti": "Debout la France",
+    "photo": "/photos/dupont-aignan.jpg",
+    "photoCredit": "Debout la France — CC BY-SA 4.0 — Wikimedia Commons",
+    "bio": "Député de l'Essonne et président de Debout la France, candidat à la présidentielle en 2002, 2012, 2017 et 2022. Souverainiste, il plaide pour une sortie de l'Union européenne telle qu'elle existe.",
+    "propositions": [
+      "Sortir de l'Union européenne actuelle et reconstruire une Europe de coopération.",
+      "Restaurer l'autorité de l'État et la sécurité.",
+      "Réindustrialiser et protéger les frontières économiques.",
+      "Contrôler fortement l'immigration.",
+      "Instaurer le référendum d'initiative citoyenne."
+    ],
+    "liens": {
+      "site": "https://www.debout-la-france.fr",
+      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+      "photo": "https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan,_homme_politique_fran%C3%A7ais.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Debout_la_France_logo_(2017).svg"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": "/logos/dupont-aignan.png",
+    "logoCredit": "Logo de Debout la France — domaine public — Wikimedia Commons"
+  },
+  {
+    "id": "philippot",
+    "nom": "Florian Philippot",
+    "nomFamille": "Philippot",
+    "parti": "Les Patriotes",
+    "photo": "/photos/philippot.jpg",
+    "photoCredit": "Films et documetnaires — CC BY 4.0 — Wikimedia Commons",
+    "bio": "Ancien vice-président du Front national, président des Patriotes. Souverainiste, il défend la sortie de l'UE, de l'euro et de l'OTAN. Il a indiqué qu'il se retirerait si Philippe de Villiers se présentait.",
+    "propositions": [
+      "Sortir de l'Union européenne, de l'euro et de l'OTAN.",
+      "Relocaliser l'industrie et protéger l'économie nationale.",
+      "Défendre les services publics et le pouvoir d'achat.",
+      "Restreindre fortement l'immigration.",
+      "Instaurer le référendum d'initiative citoyenne."
+    ],
+    "liens": {
+      "site": "https://lespatriotes.fr",
+      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+      "photo": "https://commons.wikimedia.org/wiki/File:Florian_Philippot.jpg"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": null,
+    "logoCredit": null
+  },
+  {
+    "id": "asselineau",
+    "nom": "François Asselineau",
+    "nomFamille": "Asselineau",
+    "parti": "Union populaire républicaine",
+    "photo": "/photos/asselineau.jpg",
+    "photoCredit": "Union Populaire Républicaine — CC BY-SA 4.0 — Wikimedia Commons",
+    "bio": "Fondateur et président de l'Union populaire républicaine, candidat à la présidentielle en 2017 (0,92 %) et 2022 (parrainages insuffisants). Il défend la sortie de l'Union européenne, de l'euro et de l'OTAN.",
+    "propositions": [
+      "Sortir de l'Union européenne, de l'euro et de l'OTAN.",
+      "Retrouver la souveraineté monétaire et budgétaire.",
+      "Défendre l'indépendance nationale en matière de défense.",
+      "Instaurer le référendum d'initiative citoyenne.",
+      "Protéger l'industrie et l'agriculture françaises."
+    ],
+    "liens": {
+      "site": "https://www.upr.fr",
+      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+      "photo": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_ASSELINEAU.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Logo_UPR.png"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": "/logos/asselineau.png",
+    "logoCredit": "Logo de l'Union populaire républicaine — domaine public — Wikimedia Commons"
+  },
+  {
+    "id": "polony",
+    "nom": "Natacha Polony",
+    "nomFamille": "Polony",
+    "parti": "Nous sommes la France",
+    "photo": "/photos/polony.jpg",
+    "photoCredit": "Georges Biard — CC BY-SA 3.0 — Wikimedia Commons",
+    "bio": "Journaliste et essayiste, ancienne directrice de la rédaction de Marianne. Candidate déclarée à la présidentielle de 2027 sur une ligne républicaine et souverainiste, centrée sur l'école et le débat démocratique.",
+    "propositions": [
+      "Refonder l'école et la transmission des savoirs.",
+      "Défendre une laïcité exigeante et la République.",
+      "Retrouver des marges de souveraineté en Europe.",
+      "Réorienter l'économie vers l'industrie et le long terme.",
+      "Rénover le débat démocratique."
+    ],
+    "liens": {
+      "site": "https://fr.wikipedia.org/wiki/Natacha_Polony",
+      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+      "photo": "https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": null,
+    "logoCredit": null
+  },
+  {
+    "id": "kazib",
+    "nom": "Anasse Kazib",
+    "nomFamille": "Kazib",
+    "parti": "Révolution permanente",
+    "photo": "/photos/kazib.jpg",
+    "photoCredit": "PabloMorao27 — CC BY-SA 4.0 — Wikimedia Commons",
+    "bio": "Syndicaliste cheminot (SUD-Rail) et porte-parole de Révolution permanente. Candidat déclaré depuis le 1er juin 2026, sur une ligne anticapitaliste et révolutionnaire.",
+    "propositions": [
+      "Rompre avec le capitalisme et planifier l'économie.",
+      "Augmenter les salaires et partager le temps de travail.",
+      "Régulariser tous les sans-papiers et ouvrir les frontières.",
+      "Abroger les contre-réformes des retraites.",
+      "Défendre les droits des femmes et des minorités."
+    ],
+    "liens": {
+      "site": "https://www.revolutionpermanente.fr",
+      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+      "photo": "https://commons.wikimedia.org/wiki/File:Anasse_Kazib,_d%C3%A9cembre_2021.jpg"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": null,
+    "logoCredit": null
+  },
+  {
+    "id": "labib",
+    "nom": "Selma Labib",
+    "nomFamille": "Labib",
+    "parti": "NPA-Révolutionnaires",
+    "photo": null,
+    "photoCredit": null,
+    "bio": "Conductrice de bus de 30 ans, porte-parole du NPA-Révolutionnaires, désignée candidate en juin 2026. Elle veut porter une voix ouvrière et indépendante, dans la lignée d'Olivier Besancenot et Philippe Poutou.",
+    "propositions": [
+      "Défendre les droits et les salaires des travailleurs.",
+      "Interdire les licenciements.",
+      "Régularisation de tous les sans-papiers.",
+      "Lutter contre le racisme et les oppressions.",
+      "Planifier une transition écologique sous contrôle populaire."
+    ],
+    "liens": {
+      "site": "https://fr.wikipedia.org/wiki/Selma_Labib",
+      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": null,
+    "logoCredit": null
   }
 ]

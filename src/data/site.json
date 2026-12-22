@@ -3,7 +3,7 @@
   "slogan": "Comparez vos idées aux programmes des candidats à l'élection présidentielle 2027.",
   "url": "https://francineo.github.io/vote-eclaire-2027",
   "modeDemo": true,
-  "messageDemo": "Version bêta : 9 candidats intégrés au 22 décembre 2026, sur une vingtaine de candidatures déclarées. Les positions sont des estimations provisoires, en cours de sourçage par scrutin et programme, et non encore validées par les campagnes.",
+  "messageDemo": "Version bêta : 19 candidats intégrés au 22 décembre 2026, sur 26 candidatures déclarées. Les positions sont des estimations provisoires, en cours de sourçage par scrutin et programme, et non encore validées par les campagnes.",
   "contact": "francine.o@live.com",
   "depot": "https://github.com/francineo/vote-eclaire-2027",
   "election": {
@@ -31,21 +31,20 @@
   "seuilAnonymatClasse": 5,
   "dureeSessionClasseJours": 7,
   "autresCandidats": [
-    "Xavier Bertrand",
-    "Dominique de Villepin",
     "Gilles Platret",
-    "Delphine Batho",
-    "Nathalie Arthaud",
-    "Nicolas Dupont-Aignan",
-    "Florian Philippot",
-    "Natacha Polony",
-    "Hollande (décision attendue fin décembre)"
+    "Francis Lalanne",
+    "Juan Branco",
+    "Olivier Becht",
+    "Clara Egger",
+    "Antoine Mikolajczak",
+    "Teddy Riner"
   ],
   "evolutions": [
     "Les Écologistes n'ont plus de candidat propre : leurs militants ont voté à 67 % (13 déc. 2026) pour rejoindre la coalition de Jean-Luc Mélenchon ; Marine Tondelier s'est désistée.",
     "Le PS et ses alliés sont représentés par Raphaël Glucksmann, vainqueur de la primaire sociale-démocrate des 9-10 octobre 2026.",
     "À droite, LR présente Bruno Retailleau tandis que David Lisnard (Nouvelle Énergie) a quitté le parti fin mars 2026 pour se présenter.",
     "Au centre, Gabriel Attal (Renaissance) et Édouard Philippe (Horizons) sont tous deux candidats.",
-    "Marine Le Pen, condamnée en appel le 7 juillet 2026 mais toujours éligible, est la candidate du RN."
+    "Marine Le Pen, condamnée en appel le 7 juillet 2026 mais toujours éligible, est la candidate du RN.",
+    "Dix candidatures supplémentaires ont été intégrées : Xavier Bertrand, Dominique de Villepin, Delphine Batho, Nathalie Arthaud, Nicolas Dupont-Aignan, Florian Philippot, François Asselineau, Natacha Polony, Anasse Kazib et Selma Labib. François Ruffin a retiré sa candidature fin novembre."
   ]
 }

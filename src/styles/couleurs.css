@@ -14,3 +14,13 @@
 [data-c='retailleau'] { --c: #1d4ed8; }              /* Les Républicains : bleu */
 [data-c='le-pen'] { --c: #172554; }                  /* RN : bleu marine */
 [data-c='zemmour'] { --c: #6b21a8; }                 /* Reconquête : violet */
+[data-c='bertrand'] { --c: #6366f1; }  /* Nous France */
+[data-c='villepin'] { --c: #b45309; }  /* La France humaniste */
+[data-c='batho'] { --c: #16a34a; }  /* Génération écologie */
+[data-c='arthaud'] { --c: #ea580c; }  /* Lutte ouvrière */
+[data-c='dupont-aignan'] { --c: #64748b; }  /* Debout la France */
+[data-c='philippot'] { --c: #84cc16; }  /* Les Patriotes */
+[data-c='asselineau'] { --c: #57534e; }  /* Union populaire républicaine */
+[data-c='polony'] { --c: #a78bfa; }  /* Nous sommes la France */
+[data-c='kazib'] { --c: #fb7185; --ct: #111; }  /* Révolution permanente */
+[data-c='labib'] { --c: #e879f9; --ct: #111; }  /* NPA-Révolutionnaires */
