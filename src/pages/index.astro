@@ -9,8 +9,11 @@ import { site, questions, candidats } from '../lib/data';
   <section class="hero">
     <h1>Trouvez les candidats les plus <em>proches de vos idées</em></h1>
     <p>{site.slogan}</p>
-    <p class="muted">{questions.length} questions · environ 12 minutes · aucune donnée collectée</p>
-    <p><a class="btn light" href={u('/questionnaire')}>Commencer le questionnaire</a></p>
+    <p class="muted">{questions.length} questions · 12 min en version complète, 6 min en version courte · aucune donnée collectée</p>
+    <p class="row">
+      <a class="btn light" href={u('/questionnaire')}>Questionnaire complet ({questions.length})</a>
+      <a class="btn light sec" href={u('/questionnaire?mode=court')}>Version courte ({questions.filter((q) => q.essentielle).length})</a>
+    </p>
     <div class="tags-strip" aria-hidden="true">{candidats.map((c) => <i data-c={c.id} />)}</div>
   </section>
 

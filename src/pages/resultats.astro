@@ -8,5 +8,5 @@ const votes = votesJson as VotesData;
 ---
 <Base titre="Résultats">
   <h1>Vos résultats</h1>
-  <Resultats client:load candidats={candidats} questions={questions} positions={positions} themes={themes} seuil={site.seuilFiabilite} urlSite={site.url} votes={votes} />
+  <Resultats client:load candidats={candidats} questions={questions} positions={positions} themes={themes} seuil={site.seuilFiabilite} urlSite={site.url} votes={votes} silence={site.periodesSilence} />
 </Base>

@@ -6,7 +6,9 @@ import { ecrire, effacer, lire } from '../lib/storage';
 
 const ICONES: Record<Valeur, string> = { 2: '✓✓', 1: '✓', 0: '–', [-1]: '✕', [-2]: '✕✕' };
 
-export default function Questionnaire({ questions, themes }: { questions: Question[]; themes: Theme[] }) {
+export default function Questionnaire({ questions: toutes, themes }: { questions: Question[]; themes: Theme[] }) {
+  const [court, setCourt] = useState(false);
+  const questions = court ? toutes.filter((x) => x.essentielle) : toutes;
   const [reponses, setReponses] = useState<Reponses>({});
   const [i, setI] = useState(0);
   const [reprise, setReprise] = useState(false);
@@ -14,7 +16,11 @@ export default function Questionnaire({ questions, themes }: { questions: Questi
   useEffect(() => {
     const r = lire();
     setReponses(r);
-    const prochaine = questions.findIndex((q) => !r[q.id]);
+    const horsCourte = toutes.some((x) => r[x.id] && !x.essentielle);
+    const court = new URLSearchParams(location.search).get('mode') === 'court' && !horsCourte;
+    setCourt(court);
+    const liste = court ? toutes.filter((x) => x.essentielle) : toutes;
+    const prochaine = liste.findIndex((q) => !r[q.id]);
     if (Object.keys(r).length > 0) setReprise(true);
     setI(prochaine === -1 ? 0 : prochaine);
   }, []);
@@ -61,12 +67,12 @@ export default function Questionnaire({ questions, themes }: { questions: Questi
         <span class="chip">{theme}</span>
         <span class="muted">Question {i + 1} sur {questions.length}</span>
       </p>
-      <h2 key={q.id} class="slide">{q.affirmation}</h2>
+      <h2 key={`t-${q.id}`} class="slide">{q.affirmation}</h2>
       <details>
         <summary>En savoir plus</summary>
         <p>{q.explication}</p>
       </details>
-      <div key={q.id} class="choices slide" role="group" aria-label="Votre réponse">
+      <div key={`c-${q.id}`} class="choices slide" role="group" aria-label="Votre réponse">
         {VALEURS.map((v, k) => (
           <button type="button" data-v={v} aria-pressed={r?.valeur === v} onClick={() => repondre(v)}>
             <span class="ico" aria-hidden="true">{ICONES[v]}</span>

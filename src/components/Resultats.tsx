@@ -1,6 +1,6 @@
 import { u } from '../lib/url';
 import { useEffect, useState } from 'preact/hooks';
-import type { Candidat, Position, Question, Reponses, Theme } from '../lib/types';
+import type { Candidat, Position, Question, Reponses, Theme, Valeur } from '../lib/types';
 import {
   calculerScores,
   estFiable,
@@ -11,7 +11,7 @@ import {
   valeursCandidat,
   valeursReponses,
 } from '../lib/scoring';
-import { libelleValeur } from '../lib/data';
+import { LIBELLES_VALEUR, libelleValeur } from '../lib/data';
 import { lire } from '../lib/storage';
 import PartageSite from './PartageSite';
 import { creerImagePartage } from '../lib/partage';
@@ -27,6 +27,7 @@ interface Props {
   seuil: number;
   urlSite: string;
   votes: VotesData;
+  silence: { debut: string; fin: string; libelle: string }[];
 }
 
 function Carte({ candidats, questions, positions, reponses }: Pick<Props, 'candidats' | 'questions' | 'positions'> & { reponses: Reponses }) {
@@ -64,7 +65,7 @@ function Carte({ candidats, questions, positions, reponses }: Pick<Props, 'candi
   );
 }
 
-export default function Resultats({ candidats, questions, positions, themes, seuil, urlSite, votes }: Props) {
+export default function Resultats({ candidats, questions, positions, themes, seuil, urlSite, votes, silence }: Props) {
   const [reponses, setReponses] = useState<Reponses | null>(null);
   const [copie, setCopie] = useState(false);
   const [ouvert, setOuvert] = useState('');
@@ -82,6 +83,16 @@ export default function Resultats({ candidats, questions, positions, themes, seu
   const pct = (s: number | null) => (s === null ? null : Math.round(s * 100));
   const repondues = questions.filter((q) => reponses[q.id]?.valeur != null);
   const podium = scores.slice(0, 3);
+  const maintenant = Date.now();
+  const enSilence = silence.find((p) => Date.parse(p.debut) <= maintenant && maintenant <= Date.parse(p.fin));
+
+  const posPremier = valeursCandidat(podium[0].candidat, positions);
+  const ecarts = repondues
+    .map((q) => ({ q, v: reponses[q.id].valeur as Valeur, c: posPremier[q.id], poids: reponses[q.id].important ? 2 : 1 }))
+    .filter((x): x is typeof x & { c: Valeur } => x.c !== null && x.c !== undefined)
+    .map((x) => ({ ...x, ecart: Math.abs(x.v - x.c) * x.poids }));
+  const convergences = ecarts.filter((x) => x.ecart === 0 && x.v !== 0).sort((a, b) => b.poids - a.poids).slice(0, 3);
+  const divergences = [...ecarts].filter((x) => x.ecart >= 2).sort((a, b) => b.ecart - a.ecart).slice(0, 3);
 
   const texte = () =>
     `Mon top 3 sur Vote éclairé 2027 : ${podium.map((s, i) => `${i + 1}. ${cand(s.candidat).nom} (${pct(s.score)} %)`).join(', ')}. Fais le test : ${urlSite}`;
@@ -135,6 +146,28 @@ export default function Resultats({ candidats, questions, positions, themes, seu
         ))}
       </div>
 
+      <section class="card">
+        <h2>Pourquoi {cand(podium[0].candidat).nom} arrive en tête ?</h2>
+        <div class="why">
+          <div>
+            <h3>Vos points communs</h3>
+            {convergences.length === 0 && <p class="muted">Aucune réponse identique relevée.</p>}
+            <ul>{convergences.map((x) => <li><span class="tag ok">✓</span> {x.q.affirmation} <span class="muted">({LIBELLES_VALEUR[x.v]})</span></li>)}</ul>
+          </div>
+          <div>
+            <h3>Vos principaux désaccords</h3>
+            {divergences.length === 0 && <p class="muted">Aucun désaccord marqué.</p>}
+            <ul>{divergences.map((x) => <li><span class="tag ko">≠</span> {x.q.affirmation} <span class="muted">(vous : {LIBELLES_VALEUR[x.v]} · lui/elle : {LIBELLES_VALEUR[x.c]})</span></li>)}</ul>
+          </div>
+        </div>
+      </section>
+
+      {enSilence ? (
+        <section class="card partage">
+          <h2>Partage suspendu</h2>
+          <p class="muted">{enSilence.libelle} : le partage des résultats est désactivé pendant la période de réserve électorale. Vos résultats restent consultables ici.</p>
+        </section>
+      ) : (
       <section class="card partage">
         <h2>Partager mon résultat</h2>
         <p class="muted">Une image avec votre top 3, le logo et le lien du site. Vos réponses ne sont jamais partagées.</p>
@@ -154,6 +187,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
         <hr />
         <PartageSite urlSite={urlSite} titre="Ou partager le site sans mon résultat" />
       </section>
+      )}
 
       <section class="card">
         <h2>Classement complet</h2>

@@ -314,3 +314,13 @@ a.cand::after { content: 'Voir la fiche →'; margin-top: auto; font-weight: 600
 .scroll { overflow-x: auto; margin: 0.5rem 0 1rem; }
 .scroll table { min-width: 560px; }
 .scroll td, .scroll th { text-align: left; vertical-align: top; }
+
+.why { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.why h3 { margin: 0 0 0.4rem; font-size: 1rem; }
+.why ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+.tag { display: inline-grid; place-items: center; width: 1.4rem; height: 1.4rem; border-radius: 50%; color: #fff; font-weight: 800; font-size: 0.8rem; margin-right: 0.3rem; }
+.tag.ok { background: #15803d; }
+.tag.ko { background: #b91c1c; }
+@media (max-width: 640px) { .why { grid-template-columns: minmax(0, 1fr); } }
+.hero .btn.light.sec { background: transparent; color: #fff; border: 2px solid var(--jaune); }
+.hero .row { gap: 0.5rem; }

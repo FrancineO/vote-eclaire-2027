@@ -14,6 +14,7 @@ export interface Question {
   affirmation: string;
   explication: string;
   axe: { id: AxeId; sens: 1 | -1 } | null;
+  essentielle?: boolean;
 }
 
 export interface Axe {

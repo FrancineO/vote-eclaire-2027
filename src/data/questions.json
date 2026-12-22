@@ -1,403 +1,423 @@
 [
- {
-  "id": "q01",
-  "theme": "economie",
-  "ordre": 1,
-  "affirmation": "Il faut rétablir l'impôt sur la fortune (ISF).",
-  "explication": "En 2018, l'ISF a été remplacé par l'impôt sur la fortune immobilière (IFI), qui ne porte plus que sur le patrimoine immobilier. Les placements financiers n'y sont plus soumis.",
-  "axe": {
-   "id": "economique",
-   "sens": -1
+  {
+    "id": "q01",
+    "theme": "economie",
+    "ordre": 1,
+    "affirmation": "Il faut rétablir l'impôt sur la fortune (ISF).",
+    "explication": "En 2018, l'ISF a été remplacé par l'impôt sur la fortune immobilière (IFI), qui ne porte plus que sur le patrimoine immobilier. Les placements financiers n'y sont plus soumis.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "essentielle": true
+  },
+  {
+    "id": "q04",
+    "theme": "travail",
+    "ordre": 2,
+    "affirmation": "L'âge légal de départ à la retraite doit revenir à 62 ans ou moins.",
+    "explication": "La réforme des retraites de 2023 relève progressivement l'âge légal de 62 à 64 ans. Sa montée en charge a été suspendue par la loi de financement de la Sécurité sociale pour 2026 ; son avenir reste en débat.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "essentielle": true
+  },
+  {
+    "id": "q07",
+    "theme": "ecologie",
+    "ordre": 3,
+    "affirmation": "La France doit construire de nouveaux réacteurs nucléaires.",
+    "explication": "Le nucléaire produit environ deux tiers de l'électricité en France. En 2022, l'État a annoncé un programme de construction de six nouveaux réacteurs (EPR2), avec une option pour huit supplémentaires.",
+    "axe": null,
+    "essentielle": true
+  },
+  {
+    "id": "q10",
+    "theme": "immigration",
+    "ordre": 4,
+    "affirmation": "Le nombre de titres de séjour délivrés chaque année aux étrangers doit être réduit.",
+    "explication": "La France délivre plus de 300 000 premiers titres de séjour par an, principalement pour des motifs familiaux, d'études, économiques ou humanitaires (ministère de l'Intérieur).",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "essentielle": true
+  },
+  {
+    "id": "q13",
+    "theme": "securite",
+    "ordre": 5,
+    "affirmation": "Pour les courtes peines, il faut privilégier les alternatives à la prison (travail d'intérêt général, bracelet électronique…).",
+    "explication": "Les prisons françaises sont surpeuplées : le taux d'occupation moyen dépasse 120 %. Les peines de moins d'un mois de prison ferme sont interdites depuis 2020, et celles de moins d'un an doivent en principe être aménagées.",
+    "axe": {
+      "id": "societal",
+      "sens": -1
+    },
+    "essentielle": true
+  },
+  {
+    "id": "q16",
+    "theme": "sante",
+    "ordre": 6,
+    "affirmation": "Les jeunes médecins doivent être obligés d'exercer quelques années dans les zones qui manquent de médecins.",
+    "explication": "Les médecins libéraux choisissent librement leur lieu d'installation. De nombreux territoires, ruraux comme urbains, manquent de médecins (« déserts médicaux »). Des aides incitatives existent déjà.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "essentielle": true
+  },
+  {
+    "id": "q19",
+    "theme": "education",
+    "ordre": 7,
+    "affirmation": "L'accès aux réseaux sociaux doit être interdit aux moins de 15 ans.",
+    "explication": "Les réseaux sociaux fixent en principe un âge minimum de 13 ans, difficile à contrôler. Plusieurs pays, dont l'Australie, ont adopté une interdiction pour les mineurs ; en France, un texte en ce sens a été débattu au Parlement.",
+    "axe": null,
+    "essentielle": true
+  },
+  {
+    "id": "q22",
+    "theme": "europe",
+    "ordre": 8,
+    "affirmation": "La France doit pouvoir s'affranchir des règles européennes lorsqu'elles vont contre ses intérêts nationaux.",
+    "explication": "En adhérant à l'Union européenne, la France s'est engagée à appliquer le droit européen, qui prime sur les lois nationales. Un État qui ne le respecte pas peut être condamné par la Cour de justice de l'UE.",
+    "axe": null,
+    "essentielle": true
+  },
+  {
+    "id": "q25",
+    "theme": "institutions",
+    "ordre": 9,
+    "affirmation": "Il faut instaurer le référendum d'initiative citoyenne (RIC).",
+    "explication": "Le RIC permettrait à des citoyens de déclencher un référendum en réunissant un nombre de signatures. Aujourd'hui, le référendum d'initiative partagée (RIP) exige le soutien d'un cinquième des parlementaires et d'un dixième des électeurs ; il n'a jamais abouti.",
+    "axe": null,
+    "essentielle": true
+  },
+  {
+    "id": "q28",
+    "theme": "societe",
+    "ordre": 10,
+    "affirmation": "L'aide active à mourir (suicide assisté ou euthanasie) doit être autorisée sous conditions strictes.",
+    "explication": "La loi Claeys-Leonetti (2016) autorise une sédation profonde et continue jusqu'au décès pour certains malades en fin de vie, mais pas l'aide active à mourir. Une proposition de loi sur ce sujet est examinée au Parlement depuis 2025.",
+    "axe": {
+      "id": "societal",
+      "sens": -1
+    },
+    "essentielle": true
+  },
+  {
+    "id": "q31",
+    "theme": "logement",
+    "ordre": 11,
+    "affirmation": "Les loyers doivent être plafonnés par la loi dans les zones où les logements sont chers.",
+    "explication": "Un encadrement des loyers est expérimenté depuis 2019 dans plusieurs grandes villes volontaires. Il fixe un loyer maximum au mètre carré selon le quartier et le type de logement.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "essentielle": true
+  },
+  {
+    "id": "q02",
+    "theme": "economie",
+    "ordre": 12,
+    "affirmation": "L'État doit réduire le nombre de fonctionnaires pour diminuer la dépense publique.",
+    "explication": "La dépense publique représente plus de la moitié de la richesse produite chaque année en France (PIB), l'un des niveaux les plus élevés d'Europe. La France compte environ 5,7 millions d'agents publics (État, collectivités, hôpitaux).",
+    "axe": {
+      "id": "economique",
+      "sens": 1
+    }
+  },
+  {
+    "id": "q05",
+    "theme": "travail",
+    "ordre": 13,
+    "affirmation": "Le SMIC doit être augmenté au-delà de sa revalorisation automatique.",
+    "explication": "Le SMIC est revalorisé automatiquement chaque année en fonction de l'inflation et de l'évolution des salaires. Le gouvernement peut décider d'une hausse supplémentaire, appelée « coup de pouce ».",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    }
+  },
+  {
+    "id": "q08",
+    "theme": "ecologie",
+    "ordre": 14,
+    "affirmation": "Il faut taxer davantage le transport aérien (kérosène, billets d'avion).",
+    "explication": "Le kérosène des vols internationaux n'est pas taxé, en vertu d'accords internationaux. Une taxe sur les billets d'avion existe en France ; elle a été augmentée en 2025.",
+    "axe": null,
+    "essentielle": true
+  },
+  {
+    "id": "q11",
+    "theme": "immigration",
+    "ordre": 15,
+    "affirmation": "Les étrangers non européens résidant légalement en France doivent pouvoir voter aux élections municipales.",
+    "explication": "Depuis 1992, les citoyens de l'Union européenne qui résident en France peuvent voter aux élections municipales et européennes. Ce droit n'existe pas pour les autres étrangers.",
+    "axe": {
+      "id": "societal",
+      "sens": -1
+    }
+  },
+  {
+    "id": "q14",
+    "theme": "securite",
+    "ordre": 16,
+    "affirmation": "La consommation de cannabis doit être légalisée et encadrée par l'État.",
+    "explication": "La consommation de cannabis est interdite en France. Depuis 2020, elle peut être sanctionnée par une amende forfaitaire de 200 €. Plusieurs pays (Canada, Allemagne, certains États américains…) l'ont légalisée.",
+    "axe": {
+      "id": "societal",
+      "sens": -1
+    }
+  },
+  {
+    "id": "q18",
+    "theme": "sante",
+    "ordre": 17,
+    "affirmation": "L'aide médicale d'État (AME) doit être maintenue dans sa forme actuelle.",
+    "explication": "L'AME prend en charge les soins des étrangers en situation irrégulière qui résident en France depuis plus de trois mois et disposent de faibles ressources. Certains proposent de la limiter aux soins urgents.",
+    "axe": {
+      "id": "societal",
+      "sens": -1
+    }
+  },
+  {
+    "id": "q20",
+    "theme": "education",
+    "ordre": 18,
+    "affirmation": "Le financement public des écoles privées sous contrat doit être réduit.",
+    "explication": "Environ 17 % des élèves sont scolarisés dans le privé sous contrat, très majoritairement catholique. L'État y rémunère les enseignants en échange du respect des programmes nationaux.",
+    "axe": null
+  },
+  {
+    "id": "q23",
+    "theme": "europe",
+    "ordre": 19,
+    "affirmation": "La France doit continuer à livrer des armes à l'Ukraine.",
+    "explication": "Depuis l'invasion russe de février 2022, la France fournit à l'Ukraine une aide militaire (canons, missiles, véhicules, formation) ainsi qu'une aide humanitaire et financière.",
+    "axe": null,
+    "essentielle": true
+  },
+  {
+    "id": "q26",
+    "theme": "institutions",
+    "ordre": 20,
+    "affirmation": "Les députés doivent être élus à la proportionnelle.",
+    "explication": "Les députés sont élus au scrutin majoritaire à deux tours, circonscription par circonscription. Avec la proportionnelle, les sièges seraient répartis selon le pourcentage de voix obtenu par chaque liste.",
+    "axe": null
+  },
+  {
+    "id": "q29",
+    "theme": "societe",
+    "ordre": 21,
+    "affirmation": "Les parents qui accompagnent les sorties scolaires ne doivent pas porter de signe religieux visible.",
+    "explication": "Depuis 2004, les élèves des écoles publiques ne peuvent pas porter de signes religieux ostensibles. Les enseignants et agents publics sont soumis à la neutralité. Les parents accompagnateurs n'y sont pas soumis aujourd'hui.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    }
+  },
+  {
+    "id": "q03",
+    "theme": "economie",
+    "ordre": 22,
+    "affirmation": "Les cotisations sociales payées par les entreprises doivent être baissées.",
+    "explication": "Les cotisations patronales financent la Sécurité sociale (retraites, santé, famille…). Des allègements existent déjà, surtout sur les salaires proches du SMIC ; ils sont compensés en partie par l'État.",
+    "axe": {
+      "id": "economique",
+      "sens": 1
+    }
+  },
+  {
+    "id": "q06",
+    "theme": "travail",
+    "ordre": 23,
+    "affirmation": "La durée légale du travail de 35 heures par semaine doit être supprimée ou augmentée.",
+    "explication": "La durée légale est fixée à 35 heures depuis 2000. Ce n'est pas un maximum : au-delà, les heures supplémentaires sont mieux payées. Des accords d'entreprise permettent déjà d'aménager le temps de travail.",
+    "axe": {
+      "id": "economique",
+      "sens": 1
+    },
+    "essentielle": true
+  },
+  {
+    "id": "q09",
+    "theme": "ecologie",
+    "ordre": 24,
+    "affirmation": "Les normes environnementales imposées aux agriculteurs doivent être allégées.",
+    "explication": "Les agriculteurs doivent respecter des règles françaises et européennes (pesticides, eau, haies, jachères…). Elles ont été au cœur des mobilisations agricoles de 2024, et certaines ont depuis été assouplies.",
+    "axe": {
+      "id": "economique",
+      "sens": 1
+    }
+  },
+  {
+    "id": "q12",
+    "theme": "immigration",
+    "ordre": 25,
+    "affirmation": "Le droit du sol doit être restreint ou supprimé.",
+    "explication": "Un enfant né en France de parents étrangers peut devenir français, au plus tôt à 13 ans et automatiquement à 18 ans, s'il a résidé en France pendant au moins 5 ans depuis ses 11 ans. Des règles plus strictes s'appliquent à Mayotte.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "essentielle": true
+  },
+  {
+    "id": "q15",
+    "theme": "securite",
+    "ordre": 26,
+    "affirmation": "La police doit pouvoir utiliser la reconnaissance faciale dans l'espace public.",
+    "explication": "La reconnaissance faciale en temps réel dans l'espace public est aujourd'hui interdite en France. Une vidéosurveillance « algorithmique », sans reconnaissance faciale, a été expérimentée à partir des Jeux olympiques de 2024.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    }
+  },
+  {
+    "id": "q24",
+    "theme": "europe",
+    "ordre": 27,
+    "affirmation": "Il faut créer une armée européenne commune.",
+    "explication": "La défense reste une compétence nationale. L'UE finance des projets communs d'armement et dispose de petites forces de réaction rapide, mais pas d'une armée commune.",
+    "axe": null
+  },
+  {
+    "id": "q30",
+    "theme": "societe",
+    "ordre": 28,
+    "affirmation": "Il faut instaurer un service national obligatoire pour tous les jeunes.",
+    "explication": "Le service militaire obligatoire a été suspendu en 1997. Le service national universel (SNU), lancé en 2019, repose sur le volontariat. En 2025, un nouveau service militaire volontaire a été annoncé.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    }
+  },
+  {
+    "id": "q32",
+    "theme": "economie",
+    "ordre": 29,
+    "affirmation": "Pour réduire le déficit public, il faut d'abord faire des économies sur les dépenses plutôt que créer de nouveaux impôts.",
+    "explication": "Le déficit public de la France dépasse 5 % du PIB et la dette atteint plus de 110 % du PIB. Un déficit peut être réduit en baissant les dépenses, en augmentant les recettes (impôts), ou en combinant les deux.",
+    "axe": {
+      "id": "economique",
+      "sens": 1
+    }
+  },
+  {
+    "id": "q38",
+    "theme": "immigration",
+    "ordre": 30,
+    "affirmation": "Les personnes sans papiers qui travaillent depuis plusieurs années en France doivent pouvoir être régularisées.",
+    "explication": "Une régularisation exceptionnelle est possible au cas par cas, notamment pour des travailleurs dans des métiers en tension. Les critères sont fixés par circulaire ou par la loi, et font l'objet de débats récurrents.",
+    "axe": {
+      "id": "societal",
+      "sens": -1
+    }
+  },
+  {
+    "id": "q34",
+    "theme": "securite",
+    "ordre": 31,
+    "affirmation": "Les mineurs de plus de 16 ans qui commettent des délits graves doivent être jugés comme des adultes.",
+    "explication": "Les mineurs sont jugés par une justice spécialisée et bénéficient en principe d'une atténuation de peine (« excuse de minorité »). Des textes récents ont durci les règles pour certains mineurs récidivistes.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "essentielle": true
+  },
+  {
+    "id": "q33",
+    "theme": "europe",
+    "ordre": 32,
+    "affirmation": "La France doit s'opposer aux accords de libre-échange comme celui avec les pays du Mercosur.",
+    "explication": "Les accords de libre-échange suppriment des droits de douane entre l'Union européenne et d'autres pays. L'accord avec le Mercosur (Amérique du Sud), négocié depuis plus de vingt ans, est contesté notamment par une partie des agriculteurs français.",
+    "axe": null
+  },
+  {
+    "id": "q40",
+    "theme": "societe",
+    "ordre": 33,
+    "affirmation": "Les entreprises qui ne respectent pas l'égalité salariale entre femmes et hommes doivent être sanctionnées plus durement.",
+    "explication": "Les femmes gagnent en moyenne environ 15 % de moins que les hommes en France (écart de salaires global). Depuis 2019, les entreprises de plus de 50 salariés doivent publier un index d'égalité professionnelle et peuvent être sanctionnées en cas de non-respect.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "essentielle": true
+  },
+  {
+    "id": "q42",
+    "theme": "economie",
+    "ordre": 34,
+    "affirmation": "Il faut instaurer un impôt minimum de 2 % par an sur les patrimoines supérieurs à 100 millions d'euros.",
+    "explication": "Cette proposition, dite « taxe Zucman », vise les très grandes fortunes, y compris leurs actifs professionnels. Elle a été débattue à l'Assemblée nationale en 2025 ; ses partisans y voient un moyen d'accroître les recettes, ses opposants craignent un départ des capitaux.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "essentielle": true
+  },
+  {
+    "id": "q39",
+    "theme": "immigration",
+    "ordre": 35,
+    "affirmation": "Les étrangers condamnés pour un délit grave doivent être expulsés de France, même s'ils y vivent depuis longtemps.",
+    "explication": "Une expulsion peut être prononcée par le juge ou par le préfet. Elle est limitée pour certaines catégories protégées (arrivés enfants, liens familiaux forts), en application du droit français et européen.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    }
+  },
+  {
+    "id": "q35",
+    "theme": "europe",
+    "ordre": 36,
+    "affirmation": "La France doit porter son budget de la défense à 3 % de sa richesse nationale (PIB).",
+    "explication": "Le budget de la défense représente environ 2 % du PIB. Les pays de l'OTAN se sont engagés à consacrer progressivement des montants nettement plus élevés à la défense dans les années à venir.",
+    "axe": null,
+    "essentielle": true
+  },
+  {
+    "id": "q41",
+    "theme": "societe",
+    "ordre": 37,
+    "affirmation": "Les personnes transgenres doivent pouvoir changer de sexe à l'état civil sans avoir à prouver un traitement médical.",
+    "explication": "Depuis 2016, le changement de sexe à l'état civil se fait devant un tribunal, sans obligation d'opération, mais en justifiant d'une situation de fait (apparence, reconnaissance sociale…). Certains pays autorisent une simple déclaration.",
+    "axe": {
+      "id": "societal",
+      "sens": -1
+    },
+    "essentielle": true
+  },
+  {
+    "id": "q43",
+    "theme": "economie",
+    "ordre": 38,
+    "affirmation": "Les droits de succession doivent être supprimés ou fortement réduits.",
+    "explication": "Les droits de succession dépendent du lien de parenté : en ligne directe, chaque enfant bénéficie d'un abattement de 100 000 € par parent, puis un barème progressif s'applique. Les héritages entre conjoints sont exonérés.",
+    "axe": {
+      "id": "economique",
+      "sens": 1
+    }
+  },
+  {
+    "id": "q36",
+    "theme": "europe",
+    "ordre": 39,
+    "affirmation": "La France doit suspendre ses ventes d'armes à Israël tant que la guerre à Gaza se poursuit.",
+    "explication": "La France exporte du matériel militaire sous licence de l'État. Plusieurs pays ont restreint leurs ventes d'armes à Israël depuis le début de la guerre à Gaza, en octobre 2023 ; d'autres, dont la France, les ont maintenues sous conditions, en excluant les armes pouvant être utilisées contre des civils.",
+    "axe": null
+  },
+  {
+    "id": "q37",
+    "theme": "europe",
+    "ordre": 40,
+    "affirmation": "La France doit quitter le commandement intégré de l'OTAN.",
+    "explication": "La France a quitté le commandement intégré de l'OTAN en 1966 et l'a réintégré en 2009, tout en restant hors du groupe des plans nucléaires. Elle reste membre de l'alliance.",
+    "axe": null
   }
- },
- {
-  "id": "q04",
-  "theme": "travail",
-  "ordre": 2,
-  "affirmation": "L'âge légal de départ à la retraite doit revenir à 62 ans ou moins.",
-  "explication": "La réforme des retraites de 2023 relève progressivement l'âge légal de 62 à 64 ans. Sa montée en charge a été suspendue par la loi de financement de la Sécurité sociale pour 2026 ; son avenir reste en débat.",
-  "axe": {
-   "id": "economique",
-   "sens": -1
-  }
- },
- {
-  "id": "q07",
-  "theme": "ecologie",
-  "ordre": 3,
-  "affirmation": "La France doit construire de nouveaux réacteurs nucléaires.",
-  "explication": "Le nucléaire produit environ deux tiers de l'électricité en France. En 2022, l'État a annoncé un programme de construction de six nouveaux réacteurs (EPR2), avec une option pour huit supplémentaires.",
-  "axe": null
- },
- {
-  "id": "q10",
-  "theme": "immigration",
-  "ordre": 4,
-  "affirmation": "Le nombre de titres de séjour délivrés chaque année aux étrangers doit être réduit.",
-  "explication": "La France délivre plus de 300 000 premiers titres de séjour par an, principalement pour des motifs familiaux, d'études, économiques ou humanitaires (ministère de l'Intérieur).",
-  "axe": {
-   "id": "societal",
-   "sens": 1
-  }
- },
- {
-  "id": "q13",
-  "theme": "securite",
-  "ordre": 5,
-  "affirmation": "Pour les courtes peines, il faut privilégier les alternatives à la prison (travail d'intérêt général, bracelet électronique…).",
-  "explication": "Les prisons françaises sont surpeuplées : le taux d'occupation moyen dépasse 120 %. Les peines de moins d'un mois de prison ferme sont interdites depuis 2020, et celles de moins d'un an doivent en principe être aménagées.",
-  "axe": {
-   "id": "societal",
-   "sens": -1
-  }
- },
- {
-  "id": "q16",
-  "theme": "sante",
-  "ordre": 6,
-  "affirmation": "Les jeunes médecins doivent être obligés d'exercer quelques années dans les zones qui manquent de médecins.",
-  "explication": "Les médecins libéraux choisissent librement leur lieu d'installation. De nombreux territoires, ruraux comme urbains, manquent de médecins (« déserts médicaux »). Des aides incitatives existent déjà.",
-  "axe": {
-   "id": "economique",
-   "sens": -1
-  }
- },
- {
-  "id": "q19",
-  "theme": "education",
-  "ordre": 7,
-  "affirmation": "L'accès aux réseaux sociaux doit être interdit aux moins de 15 ans.",
-  "explication": "Les réseaux sociaux fixent en principe un âge minimum de 13 ans, difficile à contrôler. Plusieurs pays, dont l'Australie, ont adopté une interdiction pour les mineurs ; en France, un texte en ce sens a été débattu au Parlement.",
-  "axe": null
- },
- {
-  "id": "q22",
-  "theme": "europe",
-  "ordre": 8,
-  "affirmation": "La France doit pouvoir s'affranchir des règles européennes lorsqu'elles vont contre ses intérêts nationaux.",
-  "explication": "En adhérant à l'Union européenne, la France s'est engagée à appliquer le droit européen, qui prime sur les lois nationales. Un État qui ne le respecte pas peut être condamné par la Cour de justice de l'UE.",
-  "axe": null
- },
- {
-  "id": "q25",
-  "theme": "institutions",
-  "ordre": 9,
-  "affirmation": "Il faut instaurer le référendum d'initiative citoyenne (RIC).",
-  "explication": "Le RIC permettrait à des citoyens de déclencher un référendum en réunissant un nombre de signatures. Aujourd'hui, le référendum d'initiative partagée (RIP) exige le soutien d'un cinquième des parlementaires et d'un dixième des électeurs ; il n'a jamais abouti.",
-  "axe": null
- },
- {
-  "id": "q28",
-  "theme": "societe",
-  "ordre": 10,
-  "affirmation": "L'aide active à mourir (suicide assisté ou euthanasie) doit être autorisée sous conditions strictes.",
-  "explication": "La loi Claeys-Leonetti (2016) autorise une sédation profonde et continue jusqu'au décès pour certains malades en fin de vie, mais pas l'aide active à mourir. Une proposition de loi sur ce sujet est examinée au Parlement depuis 2025.",
-  "axe": {
-   "id": "societal",
-   "sens": -1
-  }
- },
- {
-  "id": "q31",
-  "theme": "logement",
-  "ordre": 11,
-  "affirmation": "Les loyers doivent être plafonnés par la loi dans les zones où les logements sont chers.",
-  "explication": "Un encadrement des loyers est expérimenté depuis 2019 dans plusieurs grandes villes volontaires. Il fixe un loyer maximum au mètre carré selon le quartier et le type de logement.",
-  "axe": {
-   "id": "economique",
-   "sens": -1
-  }
- },
- {
-  "id": "q02",
-  "theme": "economie",
-  "ordre": 12,
-  "affirmation": "L'État doit réduire le nombre de fonctionnaires pour diminuer la dépense publique.",
-  "explication": "La dépense publique représente plus de la moitié de la richesse produite chaque année en France (PIB), l'un des niveaux les plus élevés d'Europe. La France compte environ 5,7 millions d'agents publics (État, collectivités, hôpitaux).",
-  "axe": {
-   "id": "economique",
-   "sens": 1
-  }
- },
- {
-  "id": "q05",
-  "theme": "travail",
-  "ordre": 13,
-  "affirmation": "Le SMIC doit être augmenté au-delà de sa revalorisation automatique.",
-  "explication": "Le SMIC est revalorisé automatiquement chaque année en fonction de l'inflation et de l'évolution des salaires. Le gouvernement peut décider d'une hausse supplémentaire, appelée « coup de pouce ».",
-  "axe": {
-   "id": "economique",
-   "sens": -1
-  }
- },
- {
-  "id": "q08",
-  "theme": "ecologie",
-  "ordre": 14,
-  "affirmation": "Il faut taxer davantage le transport aérien (kérosène, billets d'avion).",
-  "explication": "Le kérosène des vols internationaux n'est pas taxé, en vertu d'accords internationaux. Une taxe sur les billets d'avion existe en France ; elle a été augmentée en 2025.",
-  "axe": null
- },
- {
-  "id": "q11",
-  "theme": "immigration",
-  "ordre": 15,
-  "affirmation": "Les étrangers non européens résidant légalement en France doivent pouvoir voter aux élections municipales.",
-  "explication": "Depuis 1992, les citoyens de l'Union européenne qui résident en France peuvent voter aux élections municipales et européennes. Ce droit n'existe pas pour les autres étrangers.",
-  "axe": {
-   "id": "societal",
-   "sens": -1
-  }
- },
- {
-  "id": "q14",
-  "theme": "securite",
-  "ordre": 16,
-  "affirmation": "La consommation de cannabis doit être légalisée et encadrée par l'État.",
-  "explication": "La consommation de cannabis est interdite en France. Depuis 2020, elle peut être sanctionnée par une amende forfaitaire de 200 €. Plusieurs pays (Canada, Allemagne, certains États américains…) l'ont légalisée.",
-  "axe": {
-   "id": "societal",
-   "sens": -1
-  }
- },
- {
-  "id": "q18",
-  "theme": "sante",
-  "ordre": 17,
-  "affirmation": "L'aide médicale d'État (AME) doit être maintenue dans sa forme actuelle.",
-  "explication": "L'AME prend en charge les soins des étrangers en situation irrégulière qui résident en France depuis plus de trois mois et disposent de faibles ressources. Certains proposent de la limiter aux soins urgents.",
-  "axe": {
-   "id": "societal",
-   "sens": -1
-  }
- },
- {
-  "id": "q20",
-  "theme": "education",
-  "ordre": 18,
-  "affirmation": "Le financement public des écoles privées sous contrat doit être réduit.",
-  "explication": "Environ 17 % des élèves sont scolarisés dans le privé sous contrat, très majoritairement catholique. L'État y rémunère les enseignants en échange du respect des programmes nationaux.",
-  "axe": null
- },
- {
-  "id": "q23",
-  "theme": "europe",
-  "ordre": 19,
-  "affirmation": "La France doit continuer à livrer des armes à l'Ukraine.",
-  "explication": "Depuis l'invasion russe de février 2022, la France fournit à l'Ukraine une aide militaire (canons, missiles, véhicules, formation) ainsi qu'une aide humanitaire et financière.",
-  "axe": null
- },
- {
-  "id": "q26",
-  "theme": "institutions",
-  "ordre": 20,
-  "affirmation": "Les députés doivent être élus à la proportionnelle.",
-  "explication": "Les députés sont élus au scrutin majoritaire à deux tours, circonscription par circonscription. Avec la proportionnelle, les sièges seraient répartis selon le pourcentage de voix obtenu par chaque liste.",
-  "axe": null
- },
- {
-  "id": "q29",
-  "theme": "societe",
-  "ordre": 21,
-  "affirmation": "Les parents qui accompagnent les sorties scolaires ne doivent pas porter de signe religieux visible.",
-  "explication": "Depuis 2004, les élèves des écoles publiques ne peuvent pas porter de signes religieux ostensibles. Les enseignants et agents publics sont soumis à la neutralité. Les parents accompagnateurs n'y sont pas soumis aujourd'hui.",
-  "axe": {
-   "id": "societal",
-   "sens": 1
-  }
- },
- {
-  "id": "q03",
-  "theme": "economie",
-  "ordre": 22,
-  "affirmation": "Les cotisations sociales payées par les entreprises doivent être baissées.",
-  "explication": "Les cotisations patronales financent la Sécurité sociale (retraites, santé, famille…). Des allègements existent déjà, surtout sur les salaires proches du SMIC ; ils sont compensés en partie par l'État.",
-  "axe": {
-   "id": "economique",
-   "sens": 1
-  }
- },
- {
-  "id": "q06",
-  "theme": "travail",
-  "ordre": 23,
-  "affirmation": "La durée légale du travail de 35 heures par semaine doit être supprimée ou augmentée.",
-  "explication": "La durée légale est fixée à 35 heures depuis 2000. Ce n'est pas un maximum : au-delà, les heures supplémentaires sont mieux payées. Des accords d'entreprise permettent déjà d'aménager le temps de travail.",
-  "axe": {
-   "id": "economique",
-   "sens": 1
-  }
- },
- {
-  "id": "q09",
-  "theme": "ecologie",
-  "ordre": 24,
-  "affirmation": "Les normes environnementales imposées aux agriculteurs doivent être allégées.",
-  "explication": "Les agriculteurs doivent respecter des règles françaises et européennes (pesticides, eau, haies, jachères…). Elles ont été au cœur des mobilisations agricoles de 2024, et certaines ont depuis été assouplies.",
-  "axe": {
-   "id": "economique",
-   "sens": 1
-  }
- },
- {
-  "id": "q12",
-  "theme": "immigration",
-  "ordre": 25,
-  "affirmation": "Le droit du sol doit être restreint ou supprimé.",
-  "explication": "Un enfant né en France de parents étrangers peut devenir français, au plus tôt à 13 ans et automatiquement à 18 ans, s'il a résidé en France pendant au moins 5 ans depuis ses 11 ans. Des règles plus strictes s'appliquent à Mayotte.",
-  "axe": {
-   "id": "societal",
-   "sens": 1
-  }
- },
- {
-  "id": "q15",
-  "theme": "securite",
-  "ordre": 26,
-  "affirmation": "La police doit pouvoir utiliser la reconnaissance faciale dans l'espace public.",
-  "explication": "La reconnaissance faciale en temps réel dans l'espace public est aujourd'hui interdite en France. Une vidéosurveillance « algorithmique », sans reconnaissance faciale, a été expérimentée à partir des Jeux olympiques de 2024.",
-  "axe": {
-   "id": "societal",
-   "sens": 1
-  }
- },
- {
-  "id": "q24",
-  "theme": "europe",
-  "ordre": 27,
-  "affirmation": "Il faut créer une armée européenne commune.",
-  "explication": "La défense reste une compétence nationale. L'UE finance des projets communs d'armement et dispose de petites forces de réaction rapide, mais pas d'une armée commune.",
-  "axe": null
- },
- {
-  "id": "q30",
-  "theme": "societe",
-  "ordre": 28,
-  "affirmation": "Il faut instaurer un service national obligatoire pour tous les jeunes.",
-  "explication": "Le service militaire obligatoire a été suspendu en 1997. Le service national universel (SNU), lancé en 2019, repose sur le volontariat. En 2025, un nouveau service militaire volontaire a été annoncé.",
-  "axe": {
-   "id": "societal",
-   "sens": 1
-  }
- },
- {
-  "id": "q32",
-  "theme": "economie",
-  "ordre": 29,
-  "affirmation": "Pour réduire le déficit public, il faut d'abord faire des économies sur les dépenses plutôt que créer de nouveaux impôts.",
-  "explication": "Le déficit public de la France dépasse 5 % du PIB et la dette atteint plus de 110 % du PIB. Un déficit peut être réduit en baissant les dépenses, en augmentant les recettes (impôts), ou en combinant les deux.",
-  "axe": {
-   "id": "economique",
-   "sens": 1
-  }
- },
- {
-  "id": "q38",
-  "theme": "immigration",
-  "ordre": 30,
-  "affirmation": "Les personnes sans papiers qui travaillent depuis plusieurs années en France doivent pouvoir être régularisées.",
-  "explication": "Une régularisation exceptionnelle est possible au cas par cas, notamment pour des travailleurs dans des métiers en tension. Les critères sont fixés par circulaire ou par la loi, et font l'objet de débats récurrents.",
-  "axe": {
-   "id": "societal",
-   "sens": -1
-  }
- },
- {
-  "id": "q34",
-  "theme": "securite",
-  "ordre": 31,
-  "affirmation": "Les mineurs de plus de 16 ans qui commettent des délits graves doivent être jugés comme des adultes.",
-  "explication": "Les mineurs sont jugés par une justice spécialisée et bénéficient en principe d'une atténuation de peine (« excuse de minorité »). Des textes récents ont durci les règles pour certains mineurs récidivistes.",
-  "axe": {
-   "id": "societal",
-   "sens": 1
-  }
- },
- {
-  "id": "q33",
-  "theme": "europe",
-  "ordre": 32,
-  "affirmation": "La France doit s'opposer aux accords de libre-échange comme celui avec les pays du Mercosur.",
-  "explication": "Les accords de libre-échange suppriment des droits de douane entre l'Union européenne et d'autres pays. L'accord avec le Mercosur (Amérique du Sud), négocié depuis plus de vingt ans, est contesté notamment par une partie des agriculteurs français.",
-  "axe": null
- },
- {
-  "id": "q40",
-  "theme": "societe",
-  "ordre": 33,
-  "affirmation": "Les entreprises qui ne respectent pas l'égalité salariale entre femmes et hommes doivent être sanctionnées plus durement.",
-  "explication": "Les femmes gagnent en moyenne environ 15 % de moins que les hommes en France (écart de salaires global). Depuis 2019, les entreprises de plus de 50 salariés doivent publier un index d'égalité professionnelle et peuvent être sanctionnées en cas de non-respect.",
-  "axe": {
-   "id": "economique",
-   "sens": -1
-  }
- },
- {
-  "id": "q42",
-  "theme": "economie",
-  "ordre": 34,
-  "affirmation": "Il faut instaurer un impôt minimum de 2 % par an sur les patrimoines supérieurs à 100 millions d'euros.",
-  "explication": "Cette proposition, dite « taxe Zucman », vise les très grandes fortunes, y compris leurs actifs professionnels. Elle a été débattue à l'Assemblée nationale en 2025 ; ses partisans y voient un moyen d'accroître les recettes, ses opposants craignent un départ des capitaux.",
-  "axe": {
-   "id": "economique",
-   "sens": -1
-  }
- },
- {
-  "id": "q39",
-  "theme": "immigration",
-  "ordre": 35,
-  "affirmation": "Les étrangers condamnés pour un délit grave doivent être expulsés de France, même s'ils y vivent depuis longtemps.",
-  "explication": "Une expulsion peut être prononcée par le juge ou par le préfet. Elle est limitée pour certaines catégories protégées (arrivés enfants, liens familiaux forts), en application du droit français et européen.",
-  "axe": {
-   "id": "societal",
-   "sens": 1
-  }
- },
- {
-  "id": "q35",
-  "theme": "europe",
-  "ordre": 36,
-  "affirmation": "La France doit porter son budget de la défense à 3 % de sa richesse nationale (PIB).",
-  "explication": "Le budget de la défense représente environ 2 % du PIB. Les pays de l'OTAN se sont engagés à consacrer progressivement des montants nettement plus élevés à la défense dans les années à venir.",
-  "axe": null
- },
- {
-  "id": "q41",
-  "theme": "societe",
-  "ordre": 37,
-  "affirmation": "Les personnes transgenres doivent pouvoir changer de sexe à l'état civil sans avoir à prouver un traitement médical.",
-  "explication": "Depuis 2016, le changement de sexe à l'état civil se fait devant un tribunal, sans obligation d'opération, mais en justifiant d'une situation de fait (apparence, reconnaissance sociale…). Certains pays autorisent une simple déclaration.",
-  "axe": {
-   "id": "societal",
-   "sens": -1
-  }
- },
- {
-  "id": "q43",
-  "theme": "economie",
-  "ordre": 38,
-  "affirmation": "Les droits de succession doivent être supprimés ou fortement réduits.",
-  "explication": "Les droits de succession dépendent du lien de parenté : en ligne directe, chaque enfant bénéficie d'un abattement de 100 000 € par parent, puis un barème progressif s'applique. Les héritages entre conjoints sont exonérés.",
-  "axe": {
-   "id": "economique",
-   "sens": 1
-  }
- },
- {
-  "id": "q36",
-  "theme": "europe",
-  "ordre": 39,
-  "affirmation": "La France doit suspendre ses ventes d'armes à Israël tant que la guerre à Gaza se poursuit.",
-  "explication": "La France exporte du matériel militaire sous licence de l'État. Plusieurs pays ont restreint leurs ventes d'armes à Israël depuis le début de la guerre à Gaza, en octobre 2023 ; d'autres, dont la France, les ont maintenues sous conditions, en excluant les armes pouvant être utilisées contre des civils.",
-  "axe": null
- },
- {
-  "id": "q37",
-  "theme": "europe",
-  "ordre": 40,
-  "affirmation": "La France doit quitter le commandement intégré de l'OTAN.",
-  "explication": "La France a quitté le commandement intégré de l'OTAN en 1966 et l'a réintégré en 2009, tout en restant hors du groupe des plans nucléaires. Elle reste membre de l'alliance.",
-  "axe": null
- }
 ]

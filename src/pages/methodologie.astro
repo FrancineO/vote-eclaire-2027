@@ -8,6 +8,7 @@ const axeDe = (id: string) => questions.filter((q) => q.axe?.id === id);
   <h1>Méthodologie</h1>
   <h2>Sélection des questions</h2>
   <p>Les {questions.length} affirmations portent sur des sujets du débat public, clivants entre les mouvements, formulées sans connotation. Chaque question comporte une explication neutre.</p>
+  <p>Une <strong>version courte</strong> de {questions.filter((q) => q.essentielle).length} questions est proposée : elle retient au moins une question par thème, avec les sujets les plus discriminants. Le calcul est identique ; les questions non posées sont simplement ignorées.</p>
   <h2>Choix des candidats</h2>
   <p>Sont intégrés les candidats déclarés, portés par un parti représenté à l'Assemblée nationale ou crédités d'intentions de vote significatives dans les sondages. Les autres candidatures déclarées ({site.autresCandidats.join(', ')}) ne sont pas encore intégrées. La liste est mise à jour à chaque évolution, avec sa source.</p>
   <h2>Couleurs</h2>
