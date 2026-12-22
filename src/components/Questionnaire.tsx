@@ -52,7 +52,7 @@ export default function Questionnaire({ questions, themes }: { questions: Questi
   });
 
   return (
-    <div class="card">
+    <div class="card quest">
       {reprise && i > 0 && (
         <p class="warn">Vos réponses précédentes ont été retrouvées. Vous reprenez à la question {i + 1}.</p>
       )}
