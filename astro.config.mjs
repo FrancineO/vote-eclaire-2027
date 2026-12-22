@@ -5,7 +5,7 @@ import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   // Déploiement provisoire sur GitHub Pages ; remplacer par le domaine définitif (et retirer `base`).
-  site: 'https://francineoo.github.io',
+  site: 'https://francineo.github.io',
   base: '/vote-eclaire-2027',
   output: 'static',
   trailingSlash: 'never',

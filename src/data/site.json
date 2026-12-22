@@ -1,11 +1,11 @@
 {
   "nom": "Vote éclairé 2027",
   "slogan": "Comparez vos idées aux programmes des candidats à l'élection présidentielle 2027.",
-  "url": "https://francineoo.github.io/vote-eclaire-2027",
+  "url": "https://francineo.github.io/vote-eclaire-2027",
   "modeDemo": true,
   "messageDemo": "Version bêta : 9 candidats déclarés au 22 décembre 2026. Les positions sont des estimations provisoires, en cours de sourçage par scrutin et programme, et non encore validées par les campagnes.",
   "contact": "contact@vote-eclaire-2027.fr",
-  "depot": "https://github.com/francineoo/vote-eclaire-2027",
+  "depot": "https://github.com/francineo/vote-eclaire-2027",
   "election": {
     "nom": "Élection présidentielle 2027",
     "tour": 1,
