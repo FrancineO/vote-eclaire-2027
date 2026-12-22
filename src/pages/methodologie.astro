@@ -1,4 +1,5 @@
 ---
+import { u } from '../lib/url';
 import Base from '../layouts/Base.astro';
 import { axes, questions, site } from '../lib/data';
 const axeDe = (id: string) => questions.filter((q) => q.axe?.id === id);
@@ -13,6 +14,7 @@ const axeDe = (id: string) => questions.filter((q) => q.axe?.id === id);
   <p>Chaque candidat a une couleur distincte pour faciliter la lecture, choisie selon la convention habituelle (rouges et rose à gauche, jaune et turquoise au centre, bleus à droite, bleu marine et violet à l'extrême droite). Elle n'a aucune valeur de recommandation, et les barres de position sont volontairement neutres (pas de vert/rouge pour « bien/mal »).</p>
   <h2>Positions des candidats</h2>
   <p>Les positions sont déterminées, par ordre de priorité, à partir du programme officiel, des déclarations publiques récentes et des votes des députés à l'Assemblée nationale. Chaque position est une valeur de −2 à +2 (ou « inconnue »), accompagnée d'une justification et de sources.</p>
+  <p>Le détail des sources, candidat par candidat, et la liste des scrutins utilisés sont sur la page <a href={u('/sources')}>Sources des positions</a>.</p>
   <p class="warn">Les positions actuelles sont <strong>provisoires</strong> : elles n'ont pas encore été validées par les équipes des mouvements et doivent être rattachées à des scrutins et passages de programme précis.</p>
   <h2>Algorithme</h2>
   <pre>accord(q, c) = 1 − |réponse − position| / 4

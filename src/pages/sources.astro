@@ -1,0 +1,76 @@
+---
+import { u } from '../lib/url';
+import Base from '../layouts/Base.astro';
+import { candidats, questions, positions, site } from '../lib/data';
+import votesJson from '../data/votes.json';
+import type { VotesData } from '../lib/votes';
+import { CANDIDAT_DU_GROUPE } from '../lib/votes';
+
+const votes = votesJson as VotesData;
+const groupeDe = Object.fromEntries(Object.entries(CANDIDAT_DU_GROUPE).map(([g, c]) => [c, g]));
+const nbPositions = (id: string) => positions.filter((p) => p.candidat === id && p.valeur !== null).length;
+const lienQ = (id: string) => questions.find((q) => q.id === id);
+---
+<Base titre="Sources des positions">
+  <h1>D'où viennent les positions des candidats ?</h1>
+  <p class="warn">Transparence : à ce stade (version bêta), les {positions.length} positions sont des <strong>estimations éditoriales</strong> de l'auteur du site, établies à partir des sources ci-dessous. Elles ne sont <strong>pas encore rattachées une à une</strong> à un passage de programme ou à un vote précis, et n'ont <strong>pas été validées</strong> par les campagnes. Seules les {votes.liens.length} questions de la section 3 s'appuient en plus sur un scrutin comparable de l'Assemblée.</p>
+
+  <h2>1. Les types de sources utilisés</h2>
+  <ol>
+    <li><strong>Programme et site officiel</strong> du mouvement ou du candidat (lien dans chaque fiche).</li>
+    <li><strong>Déclarations publiques</strong> récentes : interviews, discours de candidature, tribunes. La candidature de chacun est sourcée par un article de <a href="https://lcp.fr">LCP – Assemblée nationale</a>.</li>
+    <li><strong>Votes à l'Assemblée nationale</strong> (17ᵉ législature), issus de l'<a href="https://data.assemblee-nationale.fr/travaux-parlementaires/votes">open data de l'Assemblée</a>, pour les groupes parlementaires dont le candidat est issu.</li>
+    <li><strong>Pas de sondage ni de média partisan</strong> : aucune position n'est déduite de la réputation ou de l'étiquette « gauche » / « droite ».</li>
+  </ol>
+  <p>En cas de désaccord entre sources, l'ordre de priorité est : programme officiel, puis déclarations récentes, puis votes (un vote de groupe n'engage pas forcément le candidat).</p>
+
+  <h2>2. Source par candidat</h2>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Candidat</th><th>Mouvement</th><th>Programme / site</th><th>Candidature</th><th>Groupe à l'Assemblée</th><th>Positions renseignées</th></tr></thead>
+      <tbody>
+        {candidats.map((c) => (
+          <tr>
+            <th scope="row"><a href={u(`/candidats/${c.id}`)}>{c.nom}</a></th>
+            <td>{c.parti}</td>
+            <td>{c.liens.programme ? <a href={c.liens.programme}>Programme</a> : <a href={c.liens.site}>Site</a>}</td>
+            <td>{c.liens.candidature ? <a href={c.liens.candidature}>Article LCP</a> : '—'}</td>
+            <td>{groupeDe[c.id] ?? 'Aucun groupe dédié : pas de vote comparé'}</td>
+            <td>{nbPositions(c.id)} / {questions.length}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="muted">Dernière mise à jour des fiches : voir chaque page candidat. Les propositions résumées dans les fiches sont des reformulations courtes des axes de campagne annoncés.</p>
+
+  <h2>3. Les votes de l'Assemblée utilisés</h2>
+  <p>Chaque scrutin est rattaché à une question. Le lien est « direct » quand le texte voté porte précisément sur l'affirmation, « proche » quand il s'en approche seulement. Le détail par groupe est visible dans le détail de vos résultats.</p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Question</th><th>Scrutin</th><th>Date</th><th>Lien</th></tr></thead>
+      <tbody>
+        {votes.liens.map((l) => {
+          const s = votes.scrutins[String(l.scrutin)];
+          return (
+            <tr>
+              <td>{lienQ(l.question)?.affirmation ?? l.question}</td>
+              <td><a href={s.url}>n° {s.numero}</a> : {s.titre} ({s.sort})</td>
+              <td>{s.date}</td>
+              <td>{l.lien === 'direct' ? 'Direct' : 'Proche'}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+  <p class="muted">Données : Assemblée nationale, scrutins publics de la 17ᵉ législature, licence ouverte Etalab. Composition des groupes : fichiers « organes » de l'open data. Un député appartient à son groupe à la date du scrutin.</p>
+
+  <h2>4. Ce qui reste à faire</h2>
+  <ul>
+    <li>Rattacher chaque position à une citation de programme ou à un scrutin précis (champ « sources » de chaque position).</li>
+    <li>Étendre les scrutins comparables aux {questions.length - votes.liens.length} questions qui n'en ont pas.</li>
+    <li>Soumettre les positions aux équipes de campagne pour validation.</li>
+  </ul>
+  <p>Une position vous paraît inexacte ? Écrivez à <a href={`mailto:${site.contact}`}>{site.contact}</a> ou ouvrez une <a href={`${site.depot}/issues`}>issue</a>, en indiquant la source : elle sera corrigée. Toutes les données sont ouvertes dans la page <a href={u('/donnees')}>Données</a>.</p>
+</Base>

@@ -310,3 +310,7 @@ a.cand::after { content: 'Voir la fiche →'; margin-top: auto; font-weight: 600
 .partage-site h3 { margin: 0 0 0.3rem; }
 .partage-site .row { gap: 0.5rem; flex-wrap: wrap; }
 .partage hr { border: 0; border-top: 1px solid var(--border); margin: 1.2rem 0; }
+
+.scroll { overflow-x: auto; margin: 0.5rem 0 1rem; }
+.scroll table { min-width: 560px; }
+.scroll td, .scroll th { text-align: left; vertical-align: top; }
