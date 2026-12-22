@@ -323,7 +323,7 @@ a.cand::after { content: 'Voir la fiche →'; margin-top: auto; font-weight: 600
 .pastille.ko { background: #b91c1c; }
 @media (max-width: 640px) { .why { grid-template-columns: minmax(0, 1fr); } }
 .hero .btn.light.sec { background: transparent; color: #fff; border: 2px solid var(--jaune); }
-.hero .row { gap: 0.5rem; }
+.hero .row { gap: 0.5rem; justify-content: center; }
 
 a.cand .tag { white-space: normal; overflow: visible; text-overflow: clip; border-radius: 14px; line-height: 1.25; padding: 0.15rem 0.7rem; }
 

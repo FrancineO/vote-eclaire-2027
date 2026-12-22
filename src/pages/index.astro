@@ -13,7 +13,7 @@ const courte = questions.filter((q) => q.essentielle).length;
     <p>{site.slogan}</p>
     <p class="muted">Test de {courte}, {standard} ou {questions.length} questions au choix · aucune donnée collectée</p>
     <p class="row">
-      <a class="btn light" href={u('/questionnaire')}>Faire le test</a>
+      <a class="btn light" href={u('/questionnaire')}>Trouver qui me ressemble</a>
     </p>
     <div class="tags-strip" aria-hidden="true">{candidats.map((c) => <i data-c={c.id} />)}</div>
   </section>
