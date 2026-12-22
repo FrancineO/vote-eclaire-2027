@@ -1,0 +1,31 @@
+---
+import { u } from '../lib/url';
+import Base from '../layouts/Base.astro';
+import { site } from '../lib/data';
+---
+<Base titre="Soutenir le projet">
+  <h1>Soutenir le projet</h1>
+  <p>{site.nom} est gratuit, et il le restera. Si vous le trouvez utile, vous pouvez contribuer à ses frais et au temps passé à le maintenir.</p>
+  <p><a class="btn" href={site.soutien} rel="noopener" target="_blank">Soutenir sur Liberapay</a></p>
+
+  <h2>À quoi servent les dons ?</h2>
+  <ul>
+    <li>L'hébergement et le nom de domaine.</li>
+    <li>Le temps consacré à vérifier les positions des candidats, à les sourcer et à corriger les erreurs signalées.</li>
+    <li>L'ajout de nouveaux candidats déclarés et la mise à jour des programmes.</li>
+  </ul>
+
+  <h2>Notre indépendance</h2>
+  <p>Le site n'est lié à aucun parti ni candidat. <strong>Les dons n'influencent ni les questions, ni les positions, ni le classement.</strong> Nous n'acceptons aucun financement d'un parti, d'un candidat ou d'une campagne. Les données sont publiques, la <a href={u('/methodologie')}>méthode</a> est documentée et le <a href={site.depot}>code est ouvert</a>.</p>
+
+  <h2>Transparence</h2>
+  <p>Les dons sont gérés via <a href={site.soutien} rel="noopener">Liberapay</a>, qui affiche publiquement le montant reçu. Les montants reçus et leur utilisation seront publiés sur cette page.</p>
+
+  <h2>Autres façons d'aider</h2>
+  <ul>
+    <li><a href={`mailto:${site.contact}`}>Signaler une erreur</a> sur une position ou une source.</li>
+    <li>Partager le site autour de vous, sans afficher vos résultats.</li>
+    <li>Contribuer au <a href={site.depot}>code ou aux données</a>.</li>
+  </ul>
+  <p class="muted">Un don est un geste volontaire. Aucun reçu fiscal n'est délivré.</p>
+</Base>
