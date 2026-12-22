@@ -217,3 +217,54 @@ a.cand::after { content: 'Voir la fiche →'; margin-top: auto; font-weight: 600
 .legende-hemi { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; font-size: 0.85rem; margin: 0 0 0.75rem; }
 .legende-hemi i.seat { display: inline-block; width: 12px; height: 12px; border-radius: 50%; vertical-align: -1px; margin-right: 4px; }
 .hemi h3, details h3 { font-size: 1rem; margin: 0.75rem 0 0.25rem; }
+
+/* Animations (désactivées si l'utilisateur préfère moins de mouvement) */
+@keyframes monter { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes glisser { from { opacity: 0; transform: translateX(22px); } to { opacity: 1; transform: none; } }
+@keyframes pop { 0% { transform: scale(1); } 45% { transform: scale(1.06); } 100% { transform: scale(1); } }
+@keyframes remplir { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes rebond { 0% { opacity: 0; transform: translateY(28px) scale(0.96); } 70% { transform: translateY(-4px) scale(1.01); } 100% { opacity: 1; transform: none; } }
+@keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(255, 214, 10, 0.6); } 50% { box-shadow: 0 0 0 10px rgba(255, 214, 10, 0); } }
+
+@media (prefers-reduced-motion: no-preference) {
+  #contenu > :not(astro-island) { animation: monter 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  #contenu > :nth-child(2) { animation-delay: 0.06s; }
+  #contenu > :nth-child(3) { animation-delay: 0.12s; }
+  #contenu > :nth-child(n+4) { animation-delay: 0.18s; }
+
+  .grid > * { animation: monter 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  .grid > *:nth-child(2) { animation-delay: 0.05s; }
+  .grid > *:nth-child(3) { animation-delay: 0.1s; }
+  .grid > *:nth-child(4) { animation-delay: 0.15s; }
+  .grid > *:nth-child(5) { animation-delay: 0.2s; }
+  .grid > *:nth-child(6) { animation-delay: 0.25s; }
+  .grid > *:nth-child(7) { animation-delay: 0.3s; }
+  .grid > *:nth-child(8) { animation-delay: 0.35s; }
+  .grid > *:nth-child(n+9) { animation-delay: 0.4s; }
+
+  .card, a.cand { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+  a.cand:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15); }
+  a.cand:active { transform: translateY(-1px); }
+  .btn { transition: transform 0.15s, box-shadow 0.15s, background-color 0.15s; }
+  .btn:active:not(:disabled) { transform: scale(0.97); }
+  .hero .btn, .btn.light { animation: pulse 2.6s ease-in-out 1.2s 3; }
+
+  /* Questionnaire */
+  .slide { animation: glisser 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  .choices button { transition: transform 0.15s, background-color 0.2s, box-shadow 0.2s; }
+  .choices button:hover { transform: translateY(-2px); }
+  .choices button[aria-pressed='true'] { animation: pop 0.3s ease; }
+  progress { transition: all 0.4s ease; }
+  progress::-webkit-progress-value { transition: width 0.4s ease; }
+  progress::-moz-progress-bar { transition: width 0.4s ease; }
+
+  /* Résultats */
+  .podium > .card { animation: rebond 0.7s cubic-bezier(0.2, 0.8, 0.3, 1) both; }
+  .podium > .card:nth-child(1) { animation-delay: 0.35s; }
+  .podium > .card:nth-child(2) { animation-delay: 0.15s; }
+  .podium > .card:nth-child(3) { animation-delay: 0.05s; }
+  .bar .fill { transform-box: fill-box; transform-origin: left center; animation: remplir 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.2s both; }
+  .meter i.on { animation: pop 0.4s ease 0.3s both; }
+  .map .dot, .hemi .seat { transform-box: fill-box; transform-origin: center; animation: pop 0.5s ease both; }
+  details[open] > :not(summary) { animation: monter 0.3s ease both; }
+}

@@ -61,12 +61,12 @@ export default function Questionnaire({ questions, themes }: { questions: Questi
         <span class="chip">{theme}</span>
         <span class="muted">Question {i + 1} sur {questions.length}</span>
       </p>
-      <h2>{q.affirmation}</h2>
+      <h2 key={q.id} class="slide">{q.affirmation}</h2>
       <details>
         <summary>En savoir plus</summary>
         <p>{q.explication}</p>
       </details>
-      <div class="choices" role="group" aria-label="Votre réponse">
+      <div key={q.id} class="choices slide" role="group" aria-label="Votre réponse">
         {VALEURS.map((v, k) => (
           <button type="button" data-v={v} aria-pressed={r?.valeur === v} onClick={() => repondre(v)}>
             <span class="ico" aria-hidden="true">{ICONES[v]}</span>
