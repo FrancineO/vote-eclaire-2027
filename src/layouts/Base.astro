@@ -1,4 +1,5 @@
 ---
+import { u } from '../lib/url';
 import '../styles/global.css';
 import '../styles/couleurs.css';
 import Logo from '../components/Logo.astro';
@@ -6,9 +7,10 @@ import { site } from '../lib/data';
 interface Props { titre?: string }
 const { titre } = Astro.props;
 const title = titre ? `${titre} · ${site.nom}` : site.nom;
-const canonique = new URL(Astro.url.pathname, site.url).href;
-const image = new URL('/og-image.png', site.url).href;
+const canonique = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '').replace(/\/index$/, '/'), site.url).href;
+const image = new URL(u('/og-image.png'), site.url).href;
 const chemin = Astro.url.pathname.replace(/\/$/, '');
+const actif = (href: string) => chemin === u(href);
 const nav = [
   ['/questionnaire', 'Questionnaire'],
   ['/candidats', 'Candidats'],
@@ -23,10 +25,10 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="theme-color" content="#111111" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" href={u('/favicon.svg')} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={u('/apple-touch-icon.png')} />
     <link rel="canonical" href={canonique} />
-    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="manifest" href={u('/manifest.webmanifest')} />
     <meta name="description" content={site.slogan} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="fr_FR" />
@@ -43,9 +45,9 @@ const nav = [
     <a class="skip" href="#contenu">Aller au contenu</a>
     <header class="site">
       <div class="in">
-        <a class="brand" href="/"><Logo /><span>Vote éclairé <b>2027</b></span></a>
+        <a class="brand" href={u('/')}><Logo /><span>Vote éclairé <b>2027</b></span></a>
         <nav aria-label="Navigation principale">
-          {nav.map(([href, label]) => <a href={href} aria-current={chemin === href ? 'page' : undefined}>{label}</a>)}
+          {nav.map(([href, label]) => <a href={u(href)} aria-current={actif(href) ? 'page' : undefined}>{label}</a>)}
         </nav>
       </div>
     </header>
@@ -53,7 +55,7 @@ const nav = [
     <main id="contenu"><slot /></main>
     <footer>
       <p>Cet outil ne donne pas de consigne de vote. Vos réponses restent dans votre navigateur. Les couleurs sont un repère visuel et n'expriment aucune préférence.</p>
-      <p><a href="/methodologie">Méthodologie</a> · <a href="/a-propos">À propos</a> · <a href="/donnees">Données</a> · <a href="/confidentialite">Confidentialité</a> · <a href="/mentions-legales">Mentions légales</a></p>
+      <p><a href={u('/methodologie')}>Méthodologie</a> · <a href={u('/a-propos')}>À propos</a> · <a href={u('/donnees')}>Données</a> · <a href={u('/confidentialite')}>Confidentialité</a> · <a href={u('/mentions-legales')}>Mentions légales</a></p>
     </footer>
   </body>
 </html>

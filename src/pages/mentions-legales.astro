@@ -1,4 +1,5 @@
 ---
+import { u } from '../lib/url';
 import Base from '../layouts/Base.astro';
 import { site } from '../lib/data';
 ---
@@ -10,5 +11,5 @@ import { site } from '../lib/data';
   <p><strong>Données parlementaires :</strong> les votes affichés proviennent des données ouvertes de l'Assemblée nationale (licence ouverte Etalab 2.0).</p>
   <p><strong>Neutralité :</strong> ce site n'est affilié à aucun parti ni candidat et ne constitue pas une consigne de vote. Pour demander une correction ou exercer un droit de réponse : <a href={`mailto:${site.contact}`}>{site.contact}</a>.</p>
   <p><strong>Licences :</strong> code sous licence MIT ; données sous licence ouverte (Etalab 2.0 ou ODbL, à confirmer).</p>
-  <p>Voir aussi la <a href="/confidentialite">politique de confidentialité</a>.</p>
+  <p>Voir aussi la <a href={u('/confidentialite')}>politique de confidentialité</a>.</p>
 </Base>

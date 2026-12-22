@@ -1,3 +1,4 @@
+import { u } from './url';
 export interface LignePartage {
   id: string;
   nom: string;
@@ -55,7 +56,7 @@ export async function creerImagePartage(top: LignePartage[], urlSite: string): P
   ctx.fillRect(0, 0, W, 14);
   ctx.fillRect(0, H - 14, W, 14);
 
-  const logo = await charger('/favicon.svg');
+  const logo = await charger(u('/favicon.svg'));
   if (logo) ctx.drawImage(logo, 70, 70, 96, 96);
   ctx.fillStyle = '#fff';
   ctx.textBaseline = 'middle';

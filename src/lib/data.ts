@@ -1,4 +1,5 @@
 import type { Axe, Candidat, Position, Question, Theme, Valeur } from './types';
+import { u } from './url';
 import themesJson from '../data/themes.json';
 import questionsJson from '../data/questions.json';
 import candidatsJson from '../data/candidats.json';
@@ -13,7 +14,7 @@ export const axes = axesJson as Axe[];
 export const positions = positionsJson as Position[];
 
 /** Ordre alphabétique (par nom de famille) : ordre neutre par défaut, avant mélange côté client. */
-export const candidats = [...(candidatsJson as Candidat[])].sort((a, b) =>
+export const candidats = (candidatsJson as Candidat[]).map((c) => ({ ...c, photo: c.photo && u(c.photo), logo: c.logo && u(c.logo) })).sort((a, b) =>
   a.nomFamille.localeCompare(b.nomFamille, 'fr'),
 );
 

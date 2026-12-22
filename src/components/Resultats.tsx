@@ -1,3 +1,4 @@
+import { u } from '../lib/url';
 import { useEffect, useState } from 'preact/hooks';
 import type { Candidat, Position, Question, Reponses, Theme } from '../lib/types';
 import {
@@ -57,7 +58,7 @@ function Carte({ candidats, questions, positions, reponses }: Pick<Props, 'candi
           </g>
         )}
       </svg>
-      <p class="muted">Une représentation en 2 axes est une simplification. <a href="/methodologie">Voir la méthode</a>.</p>
+      <p class="muted">Une représentation en 2 axes est une simplification. <a href={u('/methodologie')}>Voir la méthode</a>.</p>
     </section>
   );
 }
@@ -72,7 +73,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
 
   if (!reponses) return <p>Chargement…</p>;
   if (nombreReponses(reponses) === 0) {
-    return <p>Aucune réponse enregistrée. <a class="btn" href="/questionnaire">Répondre au questionnaire</a></p>;
+    return <p>Aucune réponse enregistrée. <a class="btn" href={u('/questionnaire')}>Répondre au questionnaire</a></p>;
   }
 
   const scores = trierScores(calculerScores(candidats.map((c) => c.id), questions, positions, reponses));
@@ -156,14 +157,14 @@ export default function Resultats({ candidats, questions, positions, themes, seu
         {scores.map((s, i) => (
           <div class="rank" data-c={s.candidat}>
             <span class="n">{i + 1}</span>
-            <a class="name" href={`/candidats/${s.candidat}`}>{cand(s.candidat).nom}</a>
+            <a class="name" href={u(`/candidats/${s.candidat}`)}>{cand(s.candidat).nom}</a>
             <strong>{pct(s.score) === null ? '—' : `${pct(s.score)} %`}</strong>
             <Barre pct={pct(s.score) ?? 0} c={s.candidat} />
           </div>
         ))}
         <div class="row">
-          <a class="btn sec" href="/questionnaire">Modifier mes réponses</a>
-          <a class="btn sec" href={`/comparer?c=${podium.map((s) => s.candidat).join(',')}`}>Comparer mon top 3</a>
+          <a class="btn sec" href={u('/questionnaire')}>Modifier mes réponses</a>
+          <a class="btn sec" href={u(`/comparer?c=${podium.map((s) => s.candidat).join(',')}`)}>Comparer mon top 3</a>
         </div>
       </section>
 

@@ -4,8 +4,9 @@ import preact from '@astrojs/preact';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  // À remplacer par le nom de domaine définitif.
-  site: 'https://vote-eclaire-2027.fr',
+  // Déploiement provisoire sur GitHub Pages ; remplacer par le domaine définitif (et retirer `base`).
+  site: 'https://francineoo.github.io',
+  base: '/vote-eclaire-2027',
   output: 'static',
   trailingSlash: 'never',
   build: { format: 'file' },

@@ -1,4 +1,5 @@
 ---
+import { u } from '../lib/url';
 import Avatar from '../components/Avatar.astro';
 import Base from '../layouts/Base.astro';
 import { site, questions, candidats } from '../lib/data';
@@ -8,7 +9,7 @@ import { site, questions, candidats } from '../lib/data';
     <h1>Trouvez les candidats les plus <em>proches de vos idées</em></h1>
     <p>{site.slogan}</p>
     <p class="muted">{questions.length} questions · environ 12 minutes · aucune donnée collectée</p>
-    <p><a class="btn light" href="/questionnaire">Commencer le questionnaire</a></p>
+    <p><a class="btn light" href={u('/questionnaire')}>Commencer le questionnaire</a></p>
     <div class="tags-strip" aria-hidden="true">{candidats.map((c) => <i data-c={c.id} />)}</div>
   </section>
 
@@ -16,7 +17,7 @@ import { site, questions, candidats } from '../lib/data';
   <p class="muted">Classés par ordre alphabétique. Chaque couleur identifie un mouvement.</p>
   <div class="grid">
     {candidats.map((c) => (
-      <a class="card cand" data-c={c.id} href={`/candidats/${c.id}`}>
+      <a class="card cand" data-c={c.id} href={u(`/candidats/${c.id}`)}>
         <div class="row"><Avatar c={c} /><div><strong>{c.nom}</strong><br /><span class="tag">{c.parti}</span></div>{c.logo && <img class="logo-parti" src={c.logo} alt={`Logo ${c.parti}`} loading="lazy" />}</div>
       </a>
     ))}

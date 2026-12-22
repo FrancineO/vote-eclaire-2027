@@ -1,3 +1,4 @@
+import { u } from '../lib/url';
 import { useEffect, useState } from 'preact/hooks';
 import type { Question, Reponses, Theme, Valeur } from '../lib/types';
 import { LIBELLES_VALEUR, VALEURS } from '../lib/data';
@@ -30,7 +31,7 @@ export default function Questionnaire({ questions, themes }: { questions: Questi
   }
   function avancer() {
     if (!dernier) setI(i + 1);
-    else location.href = '/resultats';
+    else location.href = u('/resultats');
   }
   function repondre(v: Valeur) {
     maj(v);
