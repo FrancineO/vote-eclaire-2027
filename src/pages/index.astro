@@ -17,7 +17,7 @@ import { site, questions, candidats } from '../lib/data';
     <div class="tags-strip" aria-hidden="true">{candidats.map((c) => <i data-c={c.id} />)}</div>
   </section>
 
-  <h2>Les {candidats.length} candidats déclarés</h2>
+  <h2>Les {candidats.length} candidats intégrés</h2>
   <p class="muted">Classés par ordre alphabétique. Chaque couleur identifie un mouvement.</p>
   <div class="grid">
     {candidats.map((c) => (

@@ -6,7 +6,7 @@ import { candidats, site } from '../../lib/data';
 ---
 <Base titre="Candidats">
   <h1>Candidats à l'élection présidentielle 2027</h1>
-  <p class="muted">Candidatures déclarées au 22 décembre 2026. Autres candidats déclarés, non encore intégrés : {site.autresCandidats.join(', ')}.</p>
+  <p class="muted">Candidats intégrés au 22 décembre 2026, parmi une vingtaine de candidatures déclarées. Autres candidatures déclarées, non encore intégrées (François Ruffin a retiré la sienne fin novembre) : {site.autresCandidats.join(', ')}.</p>
   <div class="grid">
     {candidats.map((c) => (
       <a class="card cand" data-c={c.id} href={u(`/candidats/${c.id}`)}>
