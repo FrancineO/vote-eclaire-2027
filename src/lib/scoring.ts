@@ -12,9 +12,12 @@ export interface ScoreCandidat {
   inconnues: number;
 }
 
-/** Accord entre deux valeurs de l'échelle −2..+2 : 1 = identique, 0 = opposé. */
-export function accord(utilisateur: Valeur, candidat: Valeur): number {
-  return 1 - Math.abs(utilisateur - candidat) / ECART_MAX;
+export type Methode = 'lineaire' | 'quadratique';
+
+/** Accord entre deux valeurs de l'échelle −2..+2 : 1 = identique, 0 = opposé. La méthode quadratique pénalise davantage les gros écarts. */
+export function accord(utilisateur: Valeur, candidat: Valeur, methode: Methode = 'lineaire'): number {
+  const ecart = Math.abs(utilisateur - candidat) / ECART_MAX;
+  return methode === 'quadratique' ? 1 - ecart * ecart : 1 - ecart;
 }
 
 function indexerPositions(positions: Position[]): Map<string, Valeur | null> {
@@ -31,6 +34,7 @@ export function calculerScores(
   questions: Pick<Question, 'id'>[],
   positions: Position[],
   reponses: Reponses,
+  methode: Methode = 'lineaire',
 ): ScoreCandidat[] {
   const index = indexerPositions(positions);
   return candidats.map((candidat) => {
@@ -47,7 +51,7 @@ export function calculerScores(
         continue;
       }
       const poids = r.important ? 2 : 1;
-      somme += poids * accord(r.valeur, pos);
+      somme += poids * accord(r.valeur, pos, methode);
       poidsTotal += poids;
       comparees++;
     }
@@ -115,12 +119,13 @@ export function scoresParTheme(
   questions: Pick<Question, 'id' | 'theme'>[],
   positions: Position[],
   reponses: Reponses,
+  methode: Methode = 'lineaire',
 ): Record<string, number | null> {
   const themes = [...new Set(questions.map((q) => q.theme))];
   return Object.fromEntries(
     themes.map((t) => [
       t,
-      calculerScores([candidat], questions.filter((q) => q.theme === t), positions, reponses)[0].score,
+      calculerScores([candidat], questions.filter((q) => q.theme === t), positions, reponses, methode)[0].score,
     ]),
   );
 }

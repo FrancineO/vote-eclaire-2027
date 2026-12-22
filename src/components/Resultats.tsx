@@ -3,6 +3,7 @@ import { useEffect, useState } from 'preact/hooks';
 import type { Candidat, Position, Question, Reponses, Theme, Valeur } from '../lib/types';
 import {
   calculerScores,
+  type Methode,
   estFiable,
   nombreReponses,
   positionCarte,
@@ -68,17 +69,25 @@ function Carte({ candidats, questions, positions, reponses }: Pick<Props, 'candi
 export default function Resultats({ candidats, questions, positions, themes, seuil, urlSite, votes, silence }: Props) {
   const [reponses, setReponses] = useState<Reponses | null>(null);
   const [copie, setCopie] = useState(false);
+  const [methode, setMethode] = useState<Methode>('lineaire');
   const [ouvert, setOuvert] = useState('');
   const [apercu, setApercu] = useState<{ url: string; blob: Blob } | null>(null);
   const [occupe, setOccupe] = useState(false);
-  useEffect(() => setReponses(lire()), []);
+  useEffect(() => {
+    setReponses(lire());
+    if (localStorage.getItem('vote-eclaire-2027:methode') === 'quadratique') setMethode('quadratique');
+  }, []);
+  function changerMethode(m: Methode) {
+    setMethode(m);
+    localStorage.setItem('vote-eclaire-2027:methode', m);
+  }
 
   if (!reponses) return <p>Chargement…</p>;
   if (nombreReponses(reponses) === 0) {
     return <p>Aucune réponse enregistrée. <a class="btn" href={u('/questionnaire')}>Répondre au questionnaire</a></p>;
   }
 
-  const scores = trierScores(calculerScores(candidats.map((c) => c.id), questions, positions, reponses));
+  const scores = trierScores(calculerScores(candidats.map((c) => c.id), questions, positions, reponses, methode));
   const cand = (id: string) => candidats.find((c) => c.id === id)!;
   const pct = (s: number | null) => (s === null ? null : Math.round(s * 100));
   const repondues = questions.filter((q) => reponses[q.id]?.valeur != null);
@@ -131,6 +140,10 @@ export default function Resultats({ candidats, questions, positions, themes, seu
       {!estFiable(reponses, seuil) && (
         <p class="warn">Résultat peu fiable : moins de {seuil} questions répondues.</p>
       )}
+      <label class="methode">
+        <input type="checkbox" checked={methode === 'quadratique'} onChange={(e) => changerMethode((e.target as HTMLInputElement).checked ? 'quadratique' : 'lineaire')} />
+        Option : pénaliser davantage les gros désaccords <a href={u('/methodologie')}>(en savoir plus)</a>
+      </label>
       <div class="podium">
         {podium.map((s, i) => (
           <div class="card" data-c={s.candidat}>
@@ -222,7 +235,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
                 <tr>
                   <th scope="row">{t.libelle}</th>
                   {scores.map((s) => {
-                    const v = pct(scoresParTheme(s.candidat, qs, positions, reponses)[t.id] ?? null);
+                    const v = pct(scoresParTheme(s.candidat, qs, positions, reponses, methode)[t.id] ?? null);
                     return <td class="v">{v === null ? '—' : `${v} %`}</td>;
                   })}
                 </tr>

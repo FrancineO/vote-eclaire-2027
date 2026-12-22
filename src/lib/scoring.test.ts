@@ -18,6 +18,8 @@ describe('accord', () => {
     expect(accord(2, 2)).toBe(1);
     expect(accord(2, -2)).toBe(0);
     expect(accord(0, 2)).toBe(0.5);
+    expect(accord(0, 2, 'quadratique')).toBe(0.75);
+    expect(accord(2, -2, 'quadratique')).toBe(0);
   });
 });
 

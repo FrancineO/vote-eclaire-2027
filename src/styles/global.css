@@ -337,3 +337,6 @@ a.cand .tag { white-space: normal; overflow: visible; text-overflow: clip; borde
 .choix:hover { background: var(--jaune); transform: translateY(-1px); }
 .choix strong { font-size: 1.1rem; }
 @media (min-width: 700px) { .choix-longueur { grid-template-columns: repeat(3, 1fr); } }
+
+.methode { display: flex; gap: 0.5rem; align-items: center; margin: 0.5rem 0; font-size: 0.9rem; }
+.methode input { width: 1.2rem; height: 1.2rem; accent-color: var(--noir); }
