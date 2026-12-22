@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../lib/data';
+---
+<Base titre="À propos">
+  <h1>À propos</h1>
+  <p>{site.nom} est un projet personnel et bénévole, sans financement politique, qui aide chacun à comparer ses opinions aux positions déclarées des mouvements politiques.</p>
+  <p>Le code et les données sont ouverts : <a href={site.depot}>dépôt</a> · <a href="/donnees">données ouvertes</a> · <a href="/methodologie">méthodologie</a>.</p>
+  <p>Contact : <a href={`mailto:${site.contact}`}>{site.contact}</a></p>
+</Base>

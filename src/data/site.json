@@ -1,0 +1,50 @@
+{
+  "nom": "Vote éclairé 2027",
+  "slogan": "Comparez vos idées aux programmes des candidats à l'élection présidentielle 2027.",
+  "url": "https://vote-eclaire-2027.fr",
+  "modeDemo": true,
+  "messageDemo": "Version bêta : 9 candidats déclarés au 22 décembre 2026. Les positions sont des estimations provisoires, en cours de sourçage par scrutin et programme, et non encore validées par les campagnes.",
+  "contact": "contact@vote-eclaire-2027.fr",
+  "depot": "https://github.com/a-definir/vote-eclaire-2027",
+  "election": {
+    "nom": "Élection présidentielle 2027",
+    "tour": 1,
+    "remarque": "1er tour le 18 avril 2027, 2nd tour le 2 mai 2027."
+  },
+  "fonctionnalites": {
+    "statistiques": true,
+    "classe": true
+  },
+  "periodesSilence": [
+    {
+      "debut": "2027-04-17T00:00:00+02:00",
+      "fin": "2027-04-18T20:00:00+02:00",
+      "libelle": "Veille et jour du 1er tour"
+    },
+    {
+      "debut": "2027-05-01T00:00:00+02:00",
+      "fin": "2027-05-02T20:00:00+02:00",
+      "libelle": "Veille et jour du 2nd tour"
+    }
+  ],
+  "seuilFiabilite": 10,
+  "seuilAnonymatClasse": 5,
+  "dureeSessionClasseJours": 7,
+  "autresCandidats": [
+    "François Ruffin",
+    "Xavier Bertrand",
+    "Delphine Batho",
+    "Nathalie Arthaud",
+    "Nicolas Dupont-Aignan",
+    "Florian Philippot",
+    "Natacha Polony",
+    "Hollande (décision attendue fin décembre)"
+  ],
+  "evolutions": [
+    "Les Écologistes n'ont plus de candidat propre : leurs militants ont voté à 67 % (13 déc. 2026) pour rejoindre la coalition de Jean-Luc Mélenchon ; Marine Tondelier s'est désistée.",
+    "Le PS et ses alliés sont représentés par Raphaël Glucksmann, vainqueur de la primaire sociale-démocrate des 9-10 octobre 2026.",
+    "À droite, LR présente Bruno Retailleau tandis que David Lisnard (Nouvelle Énergie) a quitté le parti fin mars 2026 pour se présenter.",
+    "Au centre, Gabriel Attal (Renaissance) et Édouard Philippe (Horizons) sont tous deux candidats.",
+    "Marine Le Pen, condamnée en appel le 7 juillet 2026 mais toujours éligible, est la candidate du RN."
+  ]
+}

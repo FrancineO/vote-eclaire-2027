@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import { axes, questions, site } from '../lib/data';
+const axeDe = (id: string) => questions.filter((q) => q.axe?.id === id);
+---
+<Base titre="Méthodologie">
+  <h1>Méthodologie</h1>
+  <h2>Sélection des questions</h2>
+  <p>Les {questions.length} affirmations portent sur des sujets du débat public, clivants entre les mouvements, formulées sans connotation. Chaque question comporte une explication neutre.</p>
+  <h2>Choix des candidats</h2>
+  <p>Sont intégrés les candidats déclarés, portés par un parti représenté à l'Assemblée nationale ou crédités d'intentions de vote significatives dans les sondages. Les autres candidatures déclarées ({site.autresCandidats.join(', ')}) ne sont pas encore intégrées. La liste est mise à jour à chaque évolution, avec sa source.</p>
+  <h2>Couleurs</h2>
+  <p>Chaque candidat a une couleur distincte pour faciliter la lecture, choisie selon la convention habituelle (rouges et rose à gauche, jaune et turquoise au centre, bleus à droite, bleu marine et violet à l'extrême droite). Elle n'a aucune valeur de recommandation, et les barres de position sont volontairement neutres (pas de vert/rouge pour « bien/mal »).</p>
+  <h2>Positions des candidats</h2>
+  <p>Les positions sont déterminées, par ordre de priorité, à partir du programme officiel, des déclarations publiques récentes et des votes des députés à l'Assemblée nationale. Chaque position est une valeur de −2 à +2 (ou « inconnue »), accompagnée d'une justification et de sources.</p>
+  <p class="warn">Les positions actuelles sont <strong>provisoires</strong> : elles n'ont pas encore été validées par les équipes des mouvements et doivent être rattachées à des scrutins et passages de programme précis.</p>
+  <h2>Algorithme</h2>
+  <pre>accord(q, c) = 1 − |réponse − position| / 4
+poids(q)     = 2 si « important », sinon 1
+score(c)     = Σ poids × accord / Σ poids</pre>
+  <p>Les questions passées sont ignorées. Si la position d'un mouvement est inconnue, la question est exclue du calcul de ce mouvement seulement. Sous {site.seuilFiabilite} réponses, le résultat est signalé comme peu fiable. Le calcul s'effectue entièrement dans votre navigateur.</p>
+  <h2>Carte politique 2D</h2>
+  <p>Chaque question est rattachée à au plus un axe, avec un sens. La coordonnée est la moyenne des valeurs sur les questions de l'axe, ramenée entre −1 et +1. C'est une simplification.</p>
+  {axes.map((a) => (
+    <section>
+      <h3>{a.libelle} : {a.negatif} ↔ {a.positif}</h3>
+      <p class="muted">{a.description}</p>
+      <ul>{axeDe(a.id).map((q) => <li>{q.affirmation} ({q.axe!.sens > 0 ? '+' : '−'})</li>)}</ul>
+    </section>
+  ))}
+  <h2>Limites et contestation</h2>
+  <p>L'outil mesure une proximité sur ces sujets uniquement et ne constitue pas une consigne de vote. Pour signaler une erreur : <a href={`mailto:${site.contact}`}>{site.contact}</a> ou une issue sur <a href={site.depot}>le dépôt</a>.</p>
+</Base>

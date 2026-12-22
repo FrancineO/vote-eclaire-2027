@@ -1,0 +1,66 @@
+export type Valeur = -2 | -1 | 0 | 1 | 2;
+export type AxeId = 'economique' | 'societal';
+
+export interface Theme {
+  id: string;
+  libelle: string;
+  ordre: number;
+}
+
+export interface Question {
+  id: string;
+  theme: string;
+  ordre: number;
+  affirmation: string;
+  explication: string;
+  axe: { id: AxeId; sens: 1 | -1 } | null;
+}
+
+export interface Axe {
+  id: AxeId;
+  libelle: string;
+  negatif: string;
+  positif: string;
+  description: string;
+}
+
+export interface Candidat {
+  id: string;
+  nom: string;
+  nomFamille: string;
+  parti: string;
+  photo: string | null;
+  photoCredit: string | null;
+  logo: string | null;
+  logoCredit: string | null;
+  bio: string;
+  propositions: string[];
+  liens: { site?: string; programme?: string; [cle: string]: string | undefined };
+  statut: 'declare' | 'officiel' | 'qualifie_2nd_tour';
+  misAJour: string;
+}
+
+export interface Source {
+  titre: string;
+  url: string;
+  date: string;
+}
+
+export interface Position {
+  candidat: string;
+  question: string;
+  /** null = position inconnue */
+  valeur: Valeur | null;
+  justification: string;
+  sources: Source[];
+  valideParCampagne: boolean;
+  misAJour: string;
+}
+
+/** Réponse de l'utilisateur. `valeur: null` = question passée. */
+export interface Reponse {
+  valeur: Valeur | null;
+  important: boolean;
+}
+
+export type Reponses = Record<string, Reponse>;

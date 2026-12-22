@@ -1,0 +1,456 @@
+# Spécifications – Site d'aide au vote · Présidentielle 2027
+
+> **Nom de travail :** « Boussole 2027 » (à définir)
+> **Porteur :** particulier, projet personnel bénévole
+> **Budget cible :** ≈ 15 € / an (nom de domaine uniquement)
+> **Version du document :** 1.0 – décembre 2026
+
+---
+
+## 1. Contexte et objectifs
+
+### 1.1 Contexte
+L'élection présidentielle française aura lieu au printemps 2027 (1er tour prévu en avril, 2nd tour deux semaines plus tard). De nombreux électeurs, notamment les jeunes et les indécis, connaissent mal les programmes des candidats.
+
+### 1.2 Objectif
+Permettre à chaque électeur de **comparer ses propres opinions aux positions des candidats**, de façon **neutre, transparente, sourcée et anonyme**.
+
+Le site **ne donne pas de consigne de vote** : il fournit un point de départ pour s'informer.
+
+### 1.3 Principes fondateurs (non négociables)
+| Principe | Traduction concrète |
+|---|---|
+| **Neutralité** | Même nombre de questions, même traitement, même mise en page pour chaque candidat. Ordre d'affichage aléatoire. |
+| **Transparence** | Code source ouvert (GitHub), méthodologie publique, chaque position sourcée, historique des modifications public (Git). |
+| **Confidentialité** | Aucune réponse individuelle ne quitte le navigateur. Pas de compte, pas de traceur publicitaire. |
+| **Accessibilité** | Conformité RGAA 4.1 / WCAG 2.1 AA visée. Mobile first. |
+| **Indépendance** | Aucun financement politique. Déclaration d'absence de conflit d'intérêts du porteur sur la page « À propos ». |
+
+### 1.4 Hors périmètre
+- Pas de publication d'intentions de vote ni de « classement » des candidats par popularité.
+- Pas de forum, commentaires ou contenus générés par les utilisateurs.
+- Pas d'application mobile native (le site web responsive suffit).
+
+---
+
+## 2. Publics cibles
+
+| Persona | Besoin | Implication |
+|---|---|---|
+| **Primo-votant (18-25 ans)** | Comprendre rapidement « qui pense quoi » | Parcours court (< 10 min), langage simple, partage social |
+| **Électeur indécis** | Comparer en détail 2-3 candidats | Comparateur, détail par question, sources |
+| **Enseignant (lycée, EMC)** | Animer une séance sur le débat démocratique | Mode classe, résultats agrégés anonymes de la classe |
+| **Journaliste / curieux** | Vérifier la méthode | Page méthodologie, données ouvertes (JSON) |
+
+---
+
+## 3. Périmètre fonctionnel
+
+### Priorisation
+- **P1 – MVP** (indispensable au lancement)
+- **P2** (souhaitable au lancement)
+- **P3** (si le temps le permet)
+
+| # | Fonctionnalité | Priorité |
+|---|---|---|
+| F1 | Questionnaire | P1 |
+| F2 | Score de proximité et résultats | P1 |
+| F3 | Fiches candidats | P1 |
+| F4 | Comparateur de programmes | P1 |
+| F5 | Pages Méthodologie / À propos / Mentions légales | P1 |
+| F6 | Carte politique 2D | P2 |
+| F7 | Partage sur les réseaux sociaux | P2 |
+| F8 | Statistiques agrégées anonymes | P2 |
+| F9 | Mode enseignant / classe | P3 |
+
+---
+
+### F1 – Questionnaire (P1)
+
+**Description :** l'utilisateur répond à une série d'affirmations politiques.
+
+- **Nombre de questions :** 40 (fourchette acceptable : 25-40).
+- **Thèmes (exemple, à arbitrer) :** Économie & fiscalité, Travail & retraites, Écologie & énergie, Immigration, Sécurité & justice, Santé, Éducation, Europe & international, Institutions & démocratie, Société.
+- **Échelle de réponse (5 niveaux) :**
+  `Tout à fait d'accord (+2)` · `Plutôt d'accord (+1)` · `Neutre (0)` · `Plutôt pas d'accord (−1)` · `Pas du tout d'accord (−2)`
+- **Options :**
+  - « Passer la question » (exclue du calcul) ;
+  - case « Ce sujet est important pour moi » → poids ×2.
+- **Aide contextuelle :** bouton « En savoir plus » sous chaque affirmation (2-3 lignes explicatives neutres, sans arguments orientés).
+- **Navigation :** barre de progression, retour à la question précédente, reprise possible (réponses stockées en `localStorage` uniquement, effaçables).
+- **Ordre des questions :** fixe (identique pour tous) mais thèmes mélangés pour éviter l'effet de fatigue sur un seul sujet.
+
+**Critères d'acceptation :**
+- Le questionnaire se complète en moins de 10 minutes sur mobile.
+- Aucune requête réseau contenant les réponses n'est émise (vérifiable dans les outils développeur).
+- Un bouton « Effacer mes réponses » supprime toutes les données locales.
+
+---
+
+### F2 – Score de proximité et résultats (P1)
+
+**Algorithme (publié sur la page Méthodologie) :**
+
+Pour chaque question *q* répondue (non passée) par l'utilisateur, et pour laquelle le candidat *c* a une position connue :
+
+```
+accord(q, c)  = 1 − |réponse_utilisateur(q) − position_candidat(q, c)| / 4
+poids(q)      = 2 si "important", sinon 1
+
+score(c) = Σ [poids(q) × accord(q, c)] / Σ poids(q)      → affiché en %
+```
+
+- Si un candidat n'a **pas de position connue** sur une question, celle-ci est exclue de **son** calcul et signalée (« Position non connue »).
+- Si l'utilisateur a répondu à moins de 10 questions, avertissement « Résultat peu fiable ».
+
+**Affichage des résultats :**
+- Liste des candidats avec leur % de proximité (barres horizontales).
+- **Avertissement visible :** « Ce résultat n'est pas une consigne de vote. Il mesure la proximité entre vos réponses et les positions déclarées des candidats sur ces 30 sujets uniquement. »
+- Détail par thème (proximité par thème pour chaque candidat).
+- Détail par question : votre réponse vs. position de chaque candidat + **justification et lien vers la source**.
+- Liens vers les fiches candidats et le comparateur.
+
+**Critères d'acceptation :**
+- Le calcul est entièrement exécuté côté client (JavaScript).
+- Des tests unitaires couvrent l'algorithme (cas : questions passées, poids, position inconnue, égalité).
+
+---
+
+### F3 – Fiches candidats (P1)
+
+Pour chaque candidat officiel :
+- Nom, photo (libre de droits ou fournie par l'équipe de campagne), parti / soutiens.
+- Biographie factuelle courte (≤ 500 caractères, même format pour tous).
+- Positions sur les 30 questions avec justification et sources.
+- 5 propositions phares (citées du programme, pas reformulées).
+- Liens officiels : site de campagne, programme PDF, réseaux sociaux.
+- Date de dernière mise à jour + lien vers l'historique (commit GitHub).
+
+**Règles :** gabarit strictement identique pour tous ; ordre de la liste des candidats **aléatoire à chaque visite** (ou alphabétique, à trancher).
+
+---
+
+### F4 – Comparateur de programmes (P1)
+
+- Sélection de 2 à 4 candidats.
+- Affichage en colonnes par thème : position (pictogramme + libellé) + justification courte + source.
+- Filtre par thème.
+- URL partageable (ex. `/comparer?c=a,b&theme=ecologie`) – ne contient **aucune** donnée sur l'utilisateur.
+
+---
+
+### F5 – Pages institutionnelles (P1)
+
+- **Méthodologie :** choix des questions, méthode de détermination des positions, algorithme, limites de l'outil, procédure de contestation.
+- **À propos :** qui porte le projet, indépendance, absence de financement, contact.
+- **Mentions légales & confidentialité :** éditeur, hébergeur, traitement des données (cf. §6).
+- **Données ouvertes :** téléchargement du fichier JSON des questions et positions (licence ODbL ou Etalab 2.0).
+- **Signaler une erreur :** formulaire ou lien vers une issue GitHub / adresse e-mail.
+
+---
+
+### F6 – Carte politique 2D (P2)
+
+- Deux axes :
+  - **X – Économique :** interventionnisme ↔ libéralisme ;
+  - **Y – Sociétal :** progressisme / libertés ↔ conservatisme / autorité.
+- Chaque question est rattachée à 0 ou 1 axe, avec un sens (+1 / −1).
+- Position sur un axe = moyenne des réponses sur les questions de cet axe, normalisée entre −1 et +1.
+- Les candidats sont placés avec le même calcul appliqué à leurs positions → cohérence garantie.
+- L'utilisateur voit son point parmi ceux des candidats.
+- **Avertissement :** « Une représentation en 2 axes est une simplification. »
+- L'affectation des questions aux axes est publiée dans la méthodologie.
+
+---
+
+### F7 – Partage sur les réseaux sociaux (P2)
+
+- Génération d'une **image côté client** (Canvas / SVG → PNG) : « Mon top 3 sur Boussole 2027 » + URL du site.
+- L'utilisateur choisit ce qu'il partage (top 3, ou seulement « J'ai fait le test »).
+- Boutons de partage natifs (Web Share API sur mobile) ou copie du lien – **pas de widgets tiers** (Facebook, X…) qui déposent des traceurs.
+- Aucune réponse détaillée n'est encodée dans l'URL partagée.
+- Balises Open Graph / Twitter Card sur toutes les pages (image générique).
+
+---
+
+### F8 – Statistiques agrégées anonymes (P2)
+
+**Objectif :** mesurer l'usage du site et, éventuellement, la répartition des réponses par question.
+
+**Deux niveaux distincts :**
+
+1. **Mesure d'audience** (pages vues, questionnaires terminés) – Cloudflare Web Analytics ou Plausible/Umami auto-hébergé, **sans cookie**, exempté de consentement CNIL.
+2. **Répartition des réponses par question** (ex. « 62 % des utilisateurs sont d'accord avec l'affirmation 12 ») :
+   - **Opt-in explicite** à la fin du questionnaire (case non pré-cochée) ;
+   - envoi de **compteurs uniquement** (question → réponse), sans identifiant, sans IP conservée, sans horodatage fin ;
+   - les scores de proximité par candidat ne sont **jamais** collectés ni publiés.
+
+> ⚠️ **Point juridique (cf. §6.3) :** la publication de statistiques du type « X % des utilisateurs sont proches du candidat Y » pourrait être assimilée à un **sondage** au sens de la loi n° 77-808 du 19 juillet 1977 (échantillon non représentatif, interdiction la veille et le jour du scrutin, contrôle de la Commission des sondages). **Décision :** ne publier que des statistiques par question (opinions sur des sujets), jamais par candidat, et suspendre toute publication la veille et le jour du scrutin. À faire valider.
+
+---
+
+### F9 – Mode enseignant / classe (P3)
+
+- L'enseignant crée une session → un **code à 6 caractères** est généré (sans compte, sans e-mail).
+- Les élèves saisissent le code avant le questionnaire.
+- À la fin, l'élève peut (opt-in) envoyer ses réponses **anonymes** à la session.
+- L'enseignant voit un tableau de bord agrégé : répartition des réponses par question (pas de résultats individuels, pas de scores par candidat). Affichage seulement si ≥ 5 participants (anti-réidentification).
+- Expiration automatique des sessions après 7 jours, données supprimées.
+- Fiche pédagogique téléchargeable (PDF) : déroulé de séance d'EMC, questions de débat.
+
+---
+
+## 4. Contenu éditorial et méthodologie
+
+C'est **le facteur clé de crédibilité** du projet. Pour un projet individuel, la neutralité doit être compensée par une transparence maximale.
+
+### 4.1 Sélection des questions
+- Critères : sujet présent dans le débat public, **clivant entre candidats**, compréhensible sans expertise, formulé sans biais.
+- Règles de rédaction :
+  - une seule idée par affirmation ;
+  - pas de négation ni de double négation ;
+  - pas de termes connotés (« assistanat », « ultra-riches »…) ;
+  - équilibre entre affirmations « de gauche » et « de droite » pour éviter le biais d'acquiescement.
+- **Relecture externe :** soumettre les questions à 3-5 relecteurs de sensibilités politiques différentes (amis, enseignants, étudiants en science politique) + publication de la version bêta pour commentaires (GitHub Issues).
+
+### 4.2 Détermination des positions des candidats
+- **Sources, par ordre de priorité :**
+  1. Programme officiel ;
+  2. Déclarations publiques récentes (interviews, débats) ;
+  3. Votes parlementaires (si le candidat est ou a été parlementaire).
+- Chaque position = valeur (−2 à +2 ou « inconnue ») + justification (1-2 phrases) + au moins une source (URL + date).
+- **Validation par les équipes de campagne :** envoi par e-mail du tableau des positions à chaque QG ; délai de réponse de 7 jours ; les corrections argumentées et sourcées sont intégrées ; mention « Position validée par l'équipe de campagne » ou « Non validée » affichée.
+- **Contestations :** procédure publique (issue GitHub ou e-mail), réponse sous 72 h, chaque modification tracée dans l'historique Git.
+
+### 4.3 Liste des candidats
+- **Avant la liste officielle :** pas de mise en ligne publique (ou version bêta avec candidats déclarés + mention explicite).
+- **Lancement officiel :** dès la publication par le Conseil constitutionnel de la liste des candidats ayant obtenu les 500 parrainages (généralement mi-mars).
+- **2nd tour :** basculer le site sur les 2 finalistes dès le soir du 1er tour (bandeau + filtre).
+
+---
+
+## 5. Exigences non fonctionnelles
+
+| Domaine | Exigence |
+|---|---|
+| **Performance** | Site 100 % statique servi par CDN. LCP < 2 s en 4G. Poids de page < 500 Ko. Score Lighthouse ≥ 90 partout. |
+| **Montée en charge** | Absorber des pics (soirs de débat télévisé) sans coût : le CDN gratuit sert les fichiers statiques sans limite pratique. |
+| **Accessibilité** | RGAA 4.1 / WCAG 2.1 AA : navigation clavier, contrastes, lecteurs d'écran, alternative textuelle aux graphiques (carte 2D, barres). |
+| **Responsive** | Mobile first, testé sur iOS Safari, Android Chrome, Firefox, Edge desktop. |
+| **Langue** | Français. Langage clair (niveau collège). |
+| **SEO** | Pages candidats et comparateur indexables, sitemap, données structurées. |
+| **Sécurité** | Pas de back-office exposé (contenu dans Git). En-têtes HTTP de sécurité (CSP stricte, HSTS). 2FA sur GitHub et Cloudflare. Branche `main` protégée. Protection DDoS du CDN. |
+| **Disponibilité** | Objectif 99,9 % pendant la campagne (assuré par le CDN). |
+| **Maintenabilité** | Contenu séparé du code (fichiers JSON/YAML), validation automatique du schéma des données en CI. |
+
+---
+
+## 6. Cadre légal et conformité
+
+### 6.1 RGPD / CNIL
+- Les opinions politiques sont des **données sensibles** (art. 9 RGPD) → principe retenu : **ne pas les collecter**.
+- Questionnaire et calcul 100 % côté client ; stockage local uniquement (`localStorage`), effaçable.
+- Statistiques (F8/F9) : opt-in explicite, données agrégées non rattachables à une personne, pas d'IP stockée. Une **AIPD (analyse d'impact)** simplifiée est recommandée si F8/F9 sont activées.
+- Politique de confidentialité claire et courte.
+
+### 6.2 Cookies et traceurs
+- Aucun cookie de mesure, publicité ou réseau social. Analytics sans cookie → **pas de bandeau de consentement nécessaire**.
+- Polices et scripts auto-hébergés (pas de Google Fonts distant).
+
+### 6.3 Droit électoral
+- **Loi du 19 juillet 1977 (sondages) :** ne pas publier de résultats agrégés par candidat (cf. F8).
+- **Veille et jour du scrutin :** le site reste accessible (c'est un outil d'information), mais aucune nouvelle publication, aucune statistique, aucune communication sur les réseaux sociaux à partir du vendredi minuit.
+- **Égalité de traitement :** même si l'ARCOM ne s'applique pas à un site personnel, s'inspirer du principe d'équité pour se protéger des contestations.
+
+### 6.4 Mentions légales (LCEN)
+- Un particulier peut garder l'anonymat vis-à-vis du public en communiquant ses coordonnées à l'hébergeur, mais **la transparence sur l'identité du porteur renforce la crédibilité** : à arbitrer.
+- Mentionner l'hébergeur (nom, adresse, téléphone).
+
+### 6.5 Propriété intellectuelle
+- Photos : utiliser celles fournies par les équipes de campagne (avec accord) ou sous licence libre (Wikimedia Commons, en citant l'auteur).
+- Citations de programmes : courtes et sourcées (droit de citation).
+- Code sous licence libre (MIT ou AGPL), données sous licence ouverte (Etalab 2.0 / ODbL).
+
+---
+
+## 7. Architecture technique (option « coût minimal »)
+
+### 7.1 Vue d'ensemble
+
+```
+            ┌─────────────────────────────────────────────┐
+            │  Dépôt GitHub (public)                      │
+            │  - code Astro                               │
+            │  - /data/*.json (questions, candidats,      │
+            │    positions, sources)                      │
+            └───────────────┬─────────────────────────────┘
+                            │ push → build automatique
+                            ▼
+            ┌─────────────────────────────────────────────┐
+            │  Cloudflare Pages (gratuit)                 │
+            │  Site statique + CDN mondial + HTTPS        │
+            └───────────────┬─────────────────────────────┘
+                            │ (P2/P3 uniquement, opt-in)
+                            ▼
+            ┌─────────────────────────────────────────────┐
+            │  Cloudflare Workers + D1 (offre gratuite)   │
+            │  - POST /stats   (compteurs anonymes)       │
+            │  - /classe/*     (sessions enseignant)      │
+            └─────────────────────────────────────────────┘
+```
+
+### 7.2 Choix technologiques
+
+| Besoin | Choix | Coût | Justification |
+|---|---|---|---|
+| Framework | **Astro** + îlots interactifs (Preact ou Svelte) | 0 € | Génère du HTML statique ultra-léger, excellent SEO et accessibilité |
+| Style | Tailwind CSS ou CSS natif | 0 € | Rapide, léger |
+| Contenu | Fichiers **JSON/YAML dans Git** (+ optionnellement Decap CMS pour éditer via une interface) | 0 € | Pas de base de données ni de back-office à sécuriser ; historique public des modifications |
+| Hébergement | **Cloudflare Pages** | 0 € | Bande passante illimitée, CDN, anti-DDoS, HTTPS |
+| API stats / classe | **Cloudflare Workers + D1** (SQLite) | 0 € (100 000 requêtes/jour gratuites) | Suffisant pour un projet personnel ; plafond à surveiller |
+| Mesure d'audience | **Cloudflare Web Analytics** | 0 € | Sans cookie, sans consentement |
+| Graphiques | SVG fait main ou bibliothèque légère (ex. Chart.css) | 0 € | Accessibilité maîtrisée |
+| Image de partage | Canvas API (navigateur) | 0 € | Aucune donnée envoyée à un serveur |
+| CI / tests | **GitHub Actions** (validation des données, tests unitaires Vitest, tests a11y axe-core, Lighthouse CI) | 0 € | Gratuit pour les dépôts publics |
+| Nom de domaine | `.fr` chez un registrar français (OVH, Gandi…) | ≈ 7-15 € / an | Seul coût réel |
+
+> **Alternatives gratuites équivalentes :** GitHub Pages ou Netlify pour le statique, Supabase pour la base de données. Cloudflare est préféré car il regroupe statique + API + base + analytics avec des plafonds gratuits élevés.
+> **Point d'attention souveraineté :** Cloudflare est une société américaine. Si l'hébergement en France est un critère, alternative : Scaleway / OVHcloud (quelques €/mois).
+
+### 7.3 Modèle de données (fichiers JSON)
+
+```jsonc
+// data/themes.json
+[{ "id": "ecologie", "label": "Écologie & énergie", "ordre": 2 }]
+
+// data/questions.json
+[{
+  "id": "q12",
+  "theme": "ecologie",
+  "affirmation": "La France doit construire de nouveaux réacteurs nucléaires.",
+  "explication": "La France tire environ 65 % de son électricité du nucléaire…",
+  "axe": { "id": "economique", "sens": 0 }   // ou null si non rattachée
+}]
+
+// data/candidats.json
+[{
+  "id": "candidat-a",
+  "nom": "…", "parti": "…", "photo": "/img/candidat-a.webp",
+  "photo_credit": "…",
+  "bio": "…",
+  "propositions": ["…"],
+  "liens": { "site": "…", "programme": "…" },
+  "statut": "officiel"     // declare | officiel | qualifie_2nd_tour
+}]
+
+// data/positions.json
+[{
+  "candidat": "candidat-a",
+  "question": "q12",
+  "valeur": 2,              // −2..+2 ou null (inconnue)
+  "justification": "Le programme prévoit la construction de 6 EPR2…",
+  "sources": [{ "titre": "Programme p. 14", "url": "…", "date": "2027-02-10" }],
+  "valide_par_campagne": true,
+  "mis_a_jour": "2027-03-15"
+}]
+```
+
+**Contrôle qualité automatique (CI) :** chaque candidat a une entrée de position pour chaque question ; chaque position non nulle a au moins une source ; les URL sont valides ; schéma JSON respecté.
+
+### 7.4 Plan des pages
+
+```
+/                         Accueil (présentation + bouton « Commencer »)
+/questionnaire            F1
+/resultats                F2 (+ F6 carte 2D + F7 partage)
+/candidats                Liste (ordre aléatoire)
+/candidats/[id]           F3 Fiche candidat
+/comparer                 F4 Comparateur
+/classe                   F9 Créer / rejoindre une session
+/classe/[code]            F9 Tableau de bord enseignant
+/methodologie             F5
+/a-propos                 F5
+/donnees                  F5 Open data
+/mentions-legales         F5
+/confidentialite          F5
+```
+
+---
+
+## 8. Design et expérience utilisateur
+
+- **Charte graphique neutre :** éviter les couleurs associées aux partis (rouge, bleu marine, vert, orange…). Palette suggérée : gris anthracite + une couleur d'accent non partisane (ex. violet ou turquoise), à vérifier.
+- **Candidats :** pas de couleur propre à chaque candidat ; distinction par nom + photo uniquement.
+- **Ton :** tutoiement ou vouvoiement à arbitrer (vouvoiement recommandé pour le grand public, tutoiement possible pour la cible jeune).
+- **Écran d'accueil :** promesse claire (« 30 questions, 8 minutes, aucune donnée collectée ») + bouton unique.
+- **Maquettes à produire :** accueil, question (mobile), résultats, fiche candidat, comparateur (outil gratuit : Figma, Penpot).
+
+---
+
+## 9. Planning prévisionnel
+
+> Hypothèse : 1er tour mi-avril 2027, liste officielle publiée mi-mars 2027, ~10 h / semaine de travail bénévole.
+
+| Période | Étape | Livrables |
+|---|---|---|
+| **Déc. 2026** | Cadrage | Ce document validé, nom du projet, nom de domaine réservé |
+| **Janv. 2027** | Contenu v1 + maquettes | Liste des 30 questions (bêta), maquettes, dépôt GitHub initialisé |
+| **Janv. – févr. 2027** | Développement MVP (P1) | F1 à F5 fonctionnels avec des candidats fictifs |
+| **Févr. 2027** | Relecture des questions | Questions finales après relecture pluraliste |
+| **Févr. – mars 2027** | Saisie des positions + P2 | Positions des candidats déclarés, F6-F8 |
+| **Mi-mars 2027** | Validation par les équipes de campagne | E-mails envoyés, corrections intégrées |
+| **Fin mars 2027** | **Lancement public** | Site en ligne avec les candidats officiels |
+| **Avril 2027** | Exploitation 1er tour | Corrections, communication, F9 si prêt |
+| **Soir du 1er tour** | Bascule 2nd tour | Filtre sur les 2 finalistes |
+| **Mai 2027** | Exploitation 2nd tour puis archivage | Site archivé en lecture seule, bilan publié |
+
+---
+
+## 10. Budget
+
+| Poste | Coût annuel |
+|---|---|
+| Nom de domaine `.fr` | ≈ 7-15 € |
+| Hébergement, CDN, API, base de données, analytics | 0 € (offres gratuites) |
+| Outils (GitHub, Figma/Penpot, VS Code) | 0 € |
+| **Total** | **≈ 15 € / an** |
+
+**Risque de dépassement :** si l'API de statistiques dépasse 100 000 requêtes/jour, passer au forfait Workers payant (≈ 5 $/mois) ou désactiver temporairement F8.
+
+---
+
+## 11. Risques et parades
+
+| Risque | Impact | Parade |
+|---|---|---|
+| Accusation de partialité | Critique | Transparence totale (open source, sources, historique Git), relecture pluraliste, validation par les QG, procédure de contestation |
+| Position d'un candidat erronée | Élevé | Sources obligatoires, CI de contrôle, correction sous 72 h |
+| Programmes publiés tardivement | Élevé | Utiliser les déclarations publiques en attendant ; mention « position provisoire » |
+| Charge de travail trop importante pour une personne | Élevé | Prioriser P1 ; ouvrir aux contributions (GitHub) ; reporter P3 |
+| Pic de trafic | Moyen | Site statique sur CDN (aucun impact) |
+| Requalification en « sondage » | Moyen | Aucune statistique par candidat publiée (cf. F8) |
+| Manipulation des statistiques (spam) | Faible | Limitation de débit par IP (non stockée) dans le Worker, Cloudflare Turnstile |
+| Défiguration / piratage | Moyen | Pas de back-office, 2FA, branche protégée, revue de chaque commit |
+
+---
+
+## 12. Indicateurs de succès
+
+- Nombre de questionnaires terminés ; taux de complétion (objectif > 70 %).
+- Part de visiteurs mobile, temps moyen de complétion.
+- Nombre de sessions « classe » créées.
+- Nombre de contestations reçues / corrigées (et **zéro contestation fondée restée sans réponse**).
+- Reprises médias / réseaux sociaux.
+
+---
+
+## 13. Décisions à prendre
+
+- [ ] Nom du projet et nom de domaine
+- [ ] Ordre des candidats : aléatoire ou alphabétique
+- [ ] Tutoiement ou vouvoiement
+- [ ] Identité du porteur affichée publiquement ou non
+- [ ] Hébergement Cloudflare (gratuit) ou français (payant)
+- [ ] Liste définitive des thèmes et des 30 questions
+- [ ] Activation de F8 (stats) au lancement ou plus tard
+- [ ] Validation juridique du point « sondages » (§6.3) – éventuellement via une association de juristes ou la Commission des sondages

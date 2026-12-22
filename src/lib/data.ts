@@ -1,0 +1,50 @@
+import type { Axe, Candidat, Position, Question, Theme, Valeur } from './types';
+import themesJson from '../data/themes.json';
+import questionsJson from '../data/questions.json';
+import candidatsJson from '../data/candidats.json';
+import positionsJson from '../data/positions.json';
+import axesJson from '../data/axes.json';
+import siteJson from '../data/site.json';
+
+export const site = siteJson;
+export const themes = [...(themesJson as Theme[])].sort((a, b) => a.ordre - b.ordre);
+export const questions = [...(questionsJson as Question[])].sort((a, b) => a.ordre - b.ordre);
+export const axes = axesJson as Axe[];
+export const positions = positionsJson as Position[];
+
+/** Ordre alphabétique (par nom de famille) : ordre neutre par défaut, avant mélange côté client. */
+export const candidats = [...(candidatsJson as Candidat[])].sort((a, b) =>
+  a.nomFamille.localeCompare(b.nomFamille, 'fr'),
+);
+
+export const themeParId = new Map(themes.map((t) => [t.id, t]));
+export const questionParId = new Map(questions.map((q) => [q.id, q]));
+export const candidatParId = new Map(candidats.map((c) => [c.id, c]));
+
+export function positionDe(candidat: string, question: string): Position | undefined {
+  return positions.find((p) => p.candidat === candidat && p.question === question);
+}
+
+export const LIBELLES_VALEUR: Record<Valeur, string> = {
+  2: "Tout à fait d'accord",
+  1: "Plutôt d'accord",
+  0: 'Neutre',
+  [-1]: "Plutôt pas d'accord",
+  [-2]: "Pas du tout d'accord",
+};
+
+export const VALEURS: Valeur[] = [2, 1, 0, -1, -2];
+
+export function libelleValeur(valeur: Valeur | null | undefined): string {
+  if (valeur === null || valeur === undefined) return 'Position non connue';
+  return LIBELLES_VALEUR[valeur];
+}
+
+export function initiales(nom: string): string {
+  return nom
+    .split(/\s+/)
+    .map((p) => p[0] ?? '')
+    .join('')
+    .slice(0, 2)
+    .toUpperCase();
+}

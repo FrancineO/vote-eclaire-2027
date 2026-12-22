@@ -1,0 +1,55 @@
+import fs from 'node:fs';
+
+const lire = (f) => JSON.parse(fs.readFileSync(new URL(`../src/data/${f}.json`, import.meta.url), 'utf8'));
+const candidats = lire('candidats');
+const questions = lire('questions');
+const themes = lire('themes');
+const positions = lire('positions');
+const axes = lire('axes');
+
+const erreurs = [];
+const err = (m) => erreurs.push(m);
+
+const themeIds = new Set(themes.map((t) => t.id));
+const axeIds = new Set(axes.map((a) => a.id));
+const candIds = new Set(candidats.map((c) => c.id));
+const qIds = new Set(questions.map((q) => q.id));
+
+if (candIds.size !== candidats.length) err('Identifiants de candidats en double');
+if (qIds.size !== questions.length) err('Identifiants de questions en double');
+
+for (const q of questions) {
+  if (!themeIds.has(q.theme)) err(`${q.id}: thème inconnu ${q.theme}`);
+  if (q.axe && (!axeIds.has(q.axe.id) || ![1, -1].includes(q.axe.sens))) err(`${q.id}: axe invalide`);
+}
+for (const c of candidats) {
+  if (c.bio.length > 500) err(`${c.id}: bio > 500 caractères`);
+  if (c.propositions.length !== 5) err(`${c.id}: 5 propositions attendues`);
+}
+
+const css = fs.readFileSync(new URL('../src/styles/couleurs.css', import.meta.url), 'utf8');
+for (const c of candidats) if (!css.includes(`[data-c='${c.id}']`)) err(`${c.id}: couleur manquante dans couleurs.css`);
+if (questions.length < 25 || questions.length > 40) err('Entre 25 et 40 questions attendues');
+
+const vus = new Set();
+for (const p of positions) {
+  const cle = `${p.candidat}|${p.question}`;
+  if (vus.has(cle)) err(`Position en double ${cle}`);
+  vus.add(cle);
+  if (!candIds.has(p.candidat)) err(`${cle}: candidat inconnu`);
+  if (!qIds.has(p.question)) err(`${cle}: question inconnue`);
+  if (p.valeur !== null && ![-2, -1, 0, 1, 2].includes(p.valeur)) err(`${cle}: valeur invalide`);
+  if (p.valeur !== null) {
+    if (!p.sources?.length) err(`${cle}: source manquante`);
+    for (const s of p.sources ?? []) {
+      try { new URL(s.url); } catch { err(`${cle}: URL invalide ${s.url}`); }
+    }
+  }
+}
+for (const c of candIds) for (const q of qIds) if (!vus.has(`${c}|${q}`)) err(`Position manquante ${c}|${q}`);
+
+if (erreurs.length) {
+  console.error(erreurs.map((e) => `✗ ${e}`).join('\n'));
+  process.exit(1);
+}
+console.log(`Données valides : ${candidats.length} candidats, ${questions.length} questions, ${positions.length} positions.`);

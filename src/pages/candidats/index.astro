@@ -1,0 +1,17 @@
+---
+import Avatar from '../../components/Avatar.astro';
+import Base from '../../layouts/Base.astro';
+import { candidats, site } from '../../lib/data';
+---
+<Base titre="Candidats">
+  <h1>Candidats à l'élection présidentielle 2027</h1>
+  <p class="muted">Candidatures déclarées au 22 décembre 2026. Autres candidats déclarés, non encore intégrés : {site.autresCandidats.join(', ')}.</p>
+  <div class="grid">
+    {candidats.map((c) => (
+      <a class="card cand" data-c={c.id} href={`/candidats/${c.id}`}>
+        <div class="row"><Avatar c={c} /><div><strong>{c.nom}</strong><br /><span class="tag">{c.parti}</span></div>{c.logo && <img class="logo-parti" src={c.logo} alt={`Logo ${c.parti}`} loading="lazy" />}</div>
+        <p class="muted">{c.bio}</p>
+      </a>
+    ))}
+  </div>
+</Base>

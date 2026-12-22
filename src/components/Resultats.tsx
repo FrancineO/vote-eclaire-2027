@@ -1,0 +1,236 @@
+import { useEffect, useState } from 'preact/hooks';
+import type { Candidat, Position, Question, Reponses, Theme } from '../lib/types';
+import {
+  calculerScores,
+  estFiable,
+  nombreReponses,
+  positionCarte,
+  scoresParTheme,
+  trierScores,
+  valeursCandidat,
+  valeursReponses,
+} from '../lib/scoring';
+import { libelleValeur } from '../lib/data';
+import { lire } from '../lib/storage';
+import { creerImagePartage } from '../lib/partage';
+import { Barre, Meter } from './ui';
+import Hemicycle from './Hemicycle';
+import type { VotesData } from '../lib/votes';
+
+interface Props {
+  candidats: Candidat[];
+  questions: Question[];
+  positions: Position[];
+  themes: Theme[];
+  seuil: number;
+  urlSite: string;
+  votes: VotesData;
+}
+
+function Carte({ candidats, questions, positions, reponses }: Pick<Props, 'candidats' | 'questions' | 'positions'> & { reponses: Reponses }) {
+  const S = 300;
+  const px = (v: number) => ((v + 1) / 2) * S;
+  const moi = positionCarte(questions, valeursReponses(reponses));
+  const points = candidats
+    .map((c) => ({ c, ...positionCarte(questions, valeursCandidat(c.id, positions)) }))
+    .filter((p) => p.x !== null && p.y !== null);
+  return (
+    <section class="card map">
+      <h2>Carte politique</h2>
+      <svg viewBox={`-30 -20 ${S + 60} ${S + 50}`} role="img" aria-label="Carte politique à deux axes" width="100%">
+        <rect class="grille" width={S} height={S} />
+        <line x1={S / 2} y1="0" x2={S / 2} y2={S} />
+        <line x1="0" y1={S / 2} x2={S} y2={S / 2} />
+        <text x={S / 2} y={S + 14} text-anchor="middle" font-size="10">← Plus d'État · Plus de libéralisme →</text>
+        <text x={S / 2} y="-6" text-anchor="middle" font-size="10">↑ Conservatisme / autorité</text>
+        <text x={S / 2} y={S + 26} text-anchor="middle" font-size="10">↓ Libertés individuelles</text>
+        {points.map((p) => (
+          <g data-c={p.c.id}>
+            <circle class="dot" cx={px(p.x!)} cy={S - px(p.y!)} r="6" />
+            <text x={px(p.x!) + 8} y={S - px(p.y!) + 3} font-size="9">{p.c.nomFamille}</text>
+          </g>
+        ))}
+        {moi.x !== null && moi.y !== null && (
+          <g>
+            <circle class="moi" cx={px(moi.x)} cy={S - px(moi.y)} r="8" />
+            <text x={px(moi.x) + 10} y={S - px(moi.y) + 3} font-size="11" font-weight="700">Vous</text>
+          </g>
+        )}
+      </svg>
+      <p class="muted">Une représentation en 2 axes est une simplification. <a href="/methodologie">Voir la méthode</a>.</p>
+    </section>
+  );
+}
+
+export default function Resultats({ candidats, questions, positions, themes, seuil, urlSite, votes }: Props) {
+  const [reponses, setReponses] = useState<Reponses | null>(null);
+  const [copie, setCopie] = useState(false);
+  const [ouvert, setOuvert] = useState('');
+  const [apercu, setApercu] = useState<{ url: string; blob: Blob } | null>(null);
+  const [occupe, setOccupe] = useState(false);
+  useEffect(() => setReponses(lire()), []);
+
+  if (!reponses) return <p>Chargement…</p>;
+  if (nombreReponses(reponses) === 0) {
+    return <p>Aucune réponse enregistrée. <a class="btn" href="/questionnaire">Répondre au questionnaire</a></p>;
+  }
+
+  const scores = trierScores(calculerScores(candidats.map((c) => c.id), questions, positions, reponses));
+  const cand = (id: string) => candidats.find((c) => c.id === id)!;
+  const pct = (s: number | null) => (s === null ? null : Math.round(s * 100));
+  const repondues = questions.filter((q) => reponses[q.id]?.valeur != null);
+  const podium = scores.slice(0, 3);
+
+  const texte = () =>
+    `Mon top 3 sur Vote éclairé 2027 : ${podium.map((s, i) => `${i + 1}. ${cand(s.candidat).nom} (${pct(s.score)} %)`).join(', ')}. Fais le test : ${urlSite}`;
+
+  async function partager() {
+    setOccupe(true);
+    try {
+      const blob = await creerImagePartage(
+        podium.map((s) => ({ id: s.candidat, nom: cand(s.candidat).nom, parti: cand(s.candidat).parti, photo: cand(s.candidat).photo, pct: pct(s.score) ?? 0 })),
+        urlSite,
+      );
+      if (apercu) URL.revokeObjectURL(apercu.url);
+      setApercu({ url: URL.createObjectURL(blob), blob });
+      const fichier = new File([blob], 'mon-top-3-vote-eclaire-2027.png', { type: 'image/png' });
+      if (navigator.canShare?.({ files: [fichier] })) {
+        await navigator.share({ files: [fichier], text: texte(), url: urlSite });
+      }
+    } catch {
+      /* partage annulé par l'utilisateur */
+    } finally {
+      setOccupe(false);
+    }
+  }
+
+  async function copier() {
+    try {
+      await navigator.clipboard.writeText(texte());
+      setCopie(true);
+    } catch {
+      prompt('Copiez ce texte :', texte());
+    }
+  }
+
+  return (
+    <div>
+      {!estFiable(reponses, seuil) && (
+        <p class="warn">Résultat peu fiable : moins de {seuil} questions répondues.</p>
+      )}
+      <div class="podium">
+        {podium.map((s, i) => (
+          <div class="card" data-c={s.candidat}>
+            <div class="avatar lg" aria-hidden="true">
+              {cand(s.candidat).photo ? <img src={cand(s.candidat).photo!} alt="" width="72" height="72" /> : cand(s.candidat).nomFamille[0]}
+            </div>
+            <div class="muted">{i + 1}{i === 0 ? 'er' : 'e'}</div>
+            <div class="pct">{pct(s.score) ?? '—'} %</div>
+            <strong>{cand(s.candidat).nom}</strong>
+            <br />
+            <span class="muted">{cand(s.candidat).parti}</span>
+          </div>
+        ))}
+      </div>
+
+      <section class="card partage">
+        <h2>Partager mon résultat</h2>
+        <p class="muted">Une image avec votre top 3, le logo et le lien du site. Vos réponses ne sont jamais partagées.</p>
+        <div class="row">
+          <button class="btn" type="button" disabled={occupe} onClick={partager}>{occupe ? 'Création…' : 'Créer mon image à partager'}</button>
+          <button class="btn sec" type="button" onClick={copier}>{copie ? 'Texte copié ✓' : 'Copier le texte'}</button>
+        </div>
+        {apercu && (
+          <div class="apercu">
+            <img src={apercu.url} alt="Aperçu de l'image de partage : mon top 3" width="270" height="338" />
+            <div>
+              <a class="btn sec" href={apercu.url} download="mon-top-3-vote-eclaire-2027.png">Télécharger l'image</a>
+              <p class="muted">Ajoutez-la ensuite à votre publication Instagram, WhatsApp, X ou Facebook.</p>
+            </div>
+          </div>
+        )}
+      </section>
+
+      <section class="card">
+        <h2>Classement complet</h2>
+        {scores.map((s, i) => (
+          <div class="rank" data-c={s.candidat}>
+            <span class="n">{i + 1}</span>
+            <a class="name" href={`/candidats/${s.candidat}`}>{cand(s.candidat).nom}</a>
+            <strong>{pct(s.score) === null ? '—' : `${pct(s.score)} %`}</strong>
+            <Barre pct={pct(s.score) ?? 0} c={s.candidat} />
+          </div>
+        ))}
+        <div class="row">
+          <a class="btn sec" href="/questionnaire">Modifier mes réponses</a>
+          <a class="btn sec" href={`/comparer?c=${podium.map((s) => s.candidat).join(',')}`}>Comparer mon top 3</a>
+        </div>
+      </section>
+
+      <h2>Proximité par thème</h2>
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Thème</th>
+              {scores.map((s) => <th scope="col" data-c={s.candidat}>{cand(s.candidat).nomFamille}</th>)}
+            </tr>
+          </thead>
+          <tbody>
+            {themes.map((t) => {
+              const qs = questions.filter((q) => q.theme === t.id);
+              if (!qs.some((q) => reponses[q.id]?.valeur != null)) return null;
+              return (
+                <tr>
+                  <th scope="row">{t.libelle}</th>
+                  {scores.map((s) => {
+                    const v = pct(scoresParTheme(s.candidat, qs, positions, reponses)[t.id] ?? null);
+                    return <td class="v">{v === null ? '—' : `${v} %`}</td>;
+                  })}
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Détail question par question</h2>
+      {repondues.map((q) => (
+        <details open={ouvert === q.id} onToggle={(e) => e.currentTarget.open ? setOuvert(q.id) : ouvert === q.id && setOuvert('')}>
+          <summary>{q.affirmation} — <strong>vous : {libelleValeur(reponses[q.id].valeur)}</strong></summary>
+          {ouvert === q.id && (() => {
+            const lien = votes.liens.find((l) => l.question === q.id);
+            const scrutin = lien && votes.scrutins[lien.scrutin];
+            return scrutin && lien ? (
+              <>
+                <h3>Ce que les députés ont voté</h3>
+                <Hemicycle scrutin={scrutin} lien={lien} noms={Object.fromEntries(candidats.map((c) => [c.id, c.nomFamille]))} />
+                <h3>Positions estimées des candidats</h3>
+              </>
+            ) : (
+              <p class="muted">Aucun scrutin de l'Assemblée comparable n'a été retenu pour cette question.</p>
+            );
+          })()}
+          {ouvert === q.id && (
+            <ul>
+              {scores.map((s) => {
+                const p = positions.find((x) => x.candidat === s.candidat && x.question === q.id);
+                return (
+                  <li data-c={s.candidat}>
+                    <Meter valeur={p?.valeur} /> <strong>{cand(s.candidat).nomFamille}</strong> : {libelleValeur(p?.valeur)}
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </details>
+      ))}
+
+      <Carte candidats={candidats} questions={questions} positions={positions} reponses={reponses} />
+      <p class="warn">
+        Ce résultat n'est pas une consigne de vote. Il mesure la proximité entre vos réponses et les positions
+        provisoires des candidats sur ces {questions.length} sujets uniquement.
+      </p>
+    </div>
+  );
+}

@@ -1,0 +1,27 @@
+{
+  "name": "vote-eclaire-2027",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Site d'aide au vote neutre et open source pour l'élection présidentielle 2027",
+  "license": "MIT",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "npm run validate:data && astro check && astro build",
+    "preview": "astro preview",
+    "test": "vitest run",
+    "validate:data": "node scripts/validate-data.mjs",
+    "check:publication": "node scripts/check-publication.mjs"
+  },
+  "dependencies": {
+    "@astrojs/preact": "^6.1.7",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.5.0",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

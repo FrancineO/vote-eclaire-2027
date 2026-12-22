@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import Comparateur from '../components/Comparateur';
+import { candidats, themes, questions, positions } from '../lib/data';
+---
+<Base titre="Comparer">
+  <h1>Comparateur</h1>
+  <p class="muted">Choisissez 2 à 4 candidats et, si vous le souhaitez, un thème. Le lien de la page est partageable.</p>
+  <Comparateur client:load candidats={candidats} themes={themes} questions={questions} positions={positions} />
+</Base>

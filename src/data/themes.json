@@ -1,0 +1,13 @@
+[
+  { "id": "economie", "libelle": "Économie & fiscalité", "ordre": 1 },
+  { "id": "travail", "libelle": "Travail & retraites", "ordre": 2 },
+  { "id": "ecologie", "libelle": "Écologie & énergie", "ordre": 3 },
+  { "id": "immigration", "libelle": "Immigration", "ordre": 4 },
+  { "id": "securite", "libelle": "Sécurité & justice", "ordre": 5 },
+  { "id": "sante", "libelle": "Santé & social", "ordre": 6 },
+  { "id": "education", "libelle": "Éducation & jeunesse", "ordre": 7 },
+  { "id": "europe", "libelle": "Europe & international", "ordre": 8 },
+  { "id": "institutions", "libelle": "Institutions & démocratie", "ordre": 9 },
+  { "id": "societe", "libelle": "Société", "ordre": 10 },
+  { "id": "logement", "libelle": "Logement", "ordre": 11 }
+]

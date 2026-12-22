@@ -1,0 +1,236 @@
+[
+  {
+    "id": "melenchon",
+    "nom": "Jean-Luc Mélenchon",
+    "nomFamille": "Mélenchon",
+    "parti": "La France insoumise (avec Les Écologistes)",
+    "photo": "/photos/melenchon.jpg",
+    "photoCredit": "jlm2017.fr — CC BY 4.0 — Wikimedia Commons",
+    "bio": "Fondateur de La France insoumise, candidat pour la quatrième fois (21,95 % au 1er tour en 2022). Les militants Écologistes ont approuvé le 13 décembre 2026, à 67 %, un accord de coalition avec LFI : leur candidate Marine Tondelier s'est désistée.",
+    "propositions": [
+      "Planification écologique pilotée par l'État.",
+      "Abroger la réforme des retraites et revenir à un départ à 60 ans.",
+      "Augmenter le SMIC et les salaires.",
+      "Rétablir l'impôt sur la fortune et renforcer la fiscalité des hauts patrimoines.",
+      "Passer à une VIe République (assemblée constituante, référendum d'initiative citoyenne)."
+    ],
+    "liens": {
+      "site": "https://lafranceinsoumise.fr",
+      "candidature": "https://lcp.fr/actualites/presidentielle-jean-luc-melenchon-officialise-sa-candidature-pour-2027-435851",
+      "photo": "https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_%28cropped%29.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:LFI_Logo_2024.svg"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": "/logos/melenchon.png",
+    "logoCredit": "Logo de La France insoumise — Public domain (marque déposée) — Wikimedia Commons"
+  },
+  {
+    "id": "glucksmann",
+    "nom": "Raphaël Glucksmann",
+    "nomFamille": "Glucksmann",
+    "parti": "Place publique (primaire sociale-démocrate)",
+    "photo": "/photos/glucksmann.jpg",
+    "photoCredit": "European Union 2024 - Source : EP — European Parliament — Wikimedia Commons",
+    "bio": "Eurodéputé, cofondateur de Place publique. Vainqueur dès le premier tour de la primaire sociale-démocrate des 9 et 10 octobre 2026, devant Olivier Faure, Ségolène Royal, Emmanuel Maurel et Jérôme Guedj.",
+    "propositions": [
+      "Réindustrialisation et transition écologique à l'échelle européenne.",
+      "Renforcer la défense européenne et le soutien à l'Ukraine.",
+      "Taxer davantage les très hauts patrimoines.",
+      "Réinvestir dans les services publics (santé, école).",
+      "Protéger l'industrie européenne par une politique commerciale plus ferme."
+    ],
+    "liens": {
+      "site": "https://placepublique.eu",
+      "candidature": "https://lcp.fr/actualites/primaire-socialiste-vainqueur-des-le-1er-tour-raphael-glucksmann-sera-le-candidat-de-la",
+      "photo": "https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Logo_Place_publique.svg"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": "/logos/glucksmann.png",
+    "logoCredit": "Logo de Place publique — Public domain (marque déposée) — Wikimedia Commons"
+  },
+  {
+    "id": "roussel",
+    "nom": "Fabien Roussel",
+    "nomFamille": "Roussel",
+    "parti": "Parti communiste français",
+    "photo": "/photos/roussel.jpg",
+    "photoCredit": "Zouhair NAKARA — CC BY-SA 4.0 — Wikimedia Commons",
+    "bio": "Secrétaire national du PCF et député du Nord, déjà candidat en 2022. Il a officialisé sa candidature le 6 septembre 2026, après un vote des militants qui l'a validée à 72 %.",
+    "propositions": [
+      "Augmenter les salaires et le SMIC.",
+      "Retraite à 60 ans.",
+      "Défendre l'industrie et les services publics.",
+      "Relancer et maintenir le nucléaire civil.",
+      "Sécurité et laïcité exigeantes."
+    ],
+    "liens": {
+      "site": "https://www.pcf.fr",
+      "candidature": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389",
+      "photo": "https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Logo_%E2%80%93_Parti_communiste_fran%C3%A7ais_%282018%29.svg"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": "/logos/roussel.png",
+    "logoCredit": "Logo de Parti communiste français — Public domain (marque déposée) — Wikimedia Commons"
+  },
+  {
+    "id": "attal",
+    "nom": "Gabriel Attal",
+    "nomFamille": "Attal",
+    "parti": "Renaissance",
+    "photo": "/photos/attal.jpg",
+    "photoCredit": "Ismail Aissoub — CC BY 4.0 — Wikimedia Commons",
+    "bio": "Ancien Premier ministre. A officialisé sa candidature le 22 mai 2026 autour de priorités liées à l'école, aux salaires, aux frontières et à l'intelligence artificielle. Il partage l'espace central avec Édouard Philippe (Horizons).",
+    "propositions": [
+      "Priorité à l'école et à l'autorité.",
+      "Faire mieux rémunérer le travail (salaires).",
+      "Renforcer le contrôle des frontières.",
+      "Faire de la France un pays de pointe en intelligence artificielle.",
+      "Protéger les mineurs en ligne (réseaux sociaux)."
+    ],
+    "liens": {
+      "site": "https://www.parti-renaissance.fr",
+      "candidature": "https://lcp.fr/actualites/presidentielle-2027-gabriel-attal-officialise-sa-candidature-436721",
+      "photo": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_%28close_crop%29.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Renaissance-logotype-officiel.svg"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": "/logos/attal.png",
+    "logoCredit": "Logo de Renaissance — CC BY-SA 4.0 (marque déposée) — Wikimedia Commons"
+  },
+  {
+    "id": "philippe",
+    "nom": "Édouard Philippe",
+    "nomFamille": "Philippe",
+    "parti": "Horizons",
+    "photo": "/photos/philippe.jpg",
+    "photoCredit": "Wasasaq8 — CC0 — Wikimedia Commons",
+    "bio": "Ancien Premier ministre et président de Horizons. Candidat déclaré dès septembre 2024, il veut s'attaquer aux « quatre ou cinq grands blocages » du pays. Il est en concurrence avec Gabriel Attal pour représenter le centre.",
+    "propositions": [
+      "Réformer en profondeur le financement des retraites et le travail.",
+      "Réduire la dépense publique et le déficit.",
+      "Simplifier l'action publique et décentraliser.",
+      "Maintenir le soutien à l'Ukraine et renforcer la défense.",
+      "Poursuivre le nucléaire et la transition énergétique."
+    ],
+    "liens": {
+      "site": "https://www.horizonsleparti.fr",
+      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373",
+      "photo": "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_3x4_crop.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Logo_Parti_Politique_Horizons_-_2021.svg"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": "/logos/philippe.png",
+    "logoCredit": "Logo de Horizons — Public domain (marque déposée) — Wikimedia Commons"
+  },
+  {
+    "id": "retailleau",
+    "nom": "Bruno Retailleau",
+    "nomFamille": "Retailleau",
+    "parti": "Les Républicains",
+    "photo": "/photos/retailleau.jpg",
+    "photoCredit": "Anthonymontardyfr — CC BY 4.0 — Wikimedia Commons",
+    "bio": "Sénateur de la Vendée, président de LR et ancien ministre de l'Intérieur. Désigné candidat par les adhérents LR à la mi-avril 2026. Sa candidature a suscité deux dissidences à droite : David Lisnard et Xavier Bertrand.",
+    "propositions": [
+      "Rétablir l'autorité et la sécurité.",
+      "Maîtriser l'immigration, y compris par la voie constitutionnelle.",
+      "Réduire la dépense publique et alléger la fiscalité.",
+      "Défendre agriculteurs et ruralité.",
+      "Refuser le retour en arrière sur les retraites."
+    ],
+    "liens": {
+      "site": "https://republicains.fr",
+      "candidature": "https://lcp.fr/actualites/presidentielle-bruno-retailleau-choisi-comme-candidat-officiel-des-republicains-435440",
+      "photo": "https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_%28cropped%29.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Les_R%C3%A9publicains_-_logo_%28France%2C_2023%29.svg"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": "/logos/retailleau.png",
+    "logoCredit": "Logo de Les Républicains — Public domain (marque déposée) — Wikimedia Commons"
+  },
+  {
+    "id": "lisnard",
+    "nom": "David Lisnard",
+    "nomFamille": "Lisnard",
+    "parti": "Nouvelle Énergie",
+    "photo": "/photos/lisnard.jpg",
+    "photoCredit": "Grégor Sauvagère — CC BY-SA 4.0 — Wikimedia Commons",
+    "bio": "Maire de Cannes. A quitté LR fin mars 2026 et annoncé sa candidature avec son parti Nouvelle Énergie, sur une ligne libérale. Il figure dans le trio de tête de plusieurs sondages de décembre 2026.",
+    "propositions": [
+      "Baisser fortement les impôts et la dépense publique.",
+      "Libérer l'initiative et simplifier l'État.",
+      "Décentraliser et renforcer le rôle des maires.",
+      "Renforcer la sécurité, notamment locale.",
+      "Allonger la durée du travail."
+    ],
+    "liens": {
+      "site": "https://fr.wikipedia.org/wiki/David_Lisnard",
+      "candidature": "https://lcp.fr/actualites/je-suis-candidat-david-lisnard-quitte-lr-et-relance-le-debat-sur-une-primaire-a-droite",
+      "photo": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Nouvelle_Energie.png"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": "/logos/lisnard.png",
+    "logoCredit": "Logo de Nouvelle Énergie — CC BY-SA 4.0 (marque déposée) — Wikimedia Commons"
+  },
+  {
+    "id": "le-pen",
+    "nom": "Marine Le Pen",
+    "nomFamille": "Le Pen",
+    "parti": "Rassemblement national",
+    "photo": "/photos/le-pen.jpg",
+    "photoCredit": "Vox España — CC0 — Wikimedia Commons",
+    "bio": "Présidente du groupe RN à l'Assemblée. Condamnée en appel le 7 juillet 2026 (affaire des assistants parlementaires européens) à trois ans de prison dont un sous bracelet électronique et 45 mois d'inéligibilité dont 30 avec sursis ; elle reste éligible et a annoncé sa candidature le soir même.",
+    "propositions": [
+      "Maîtriser l'immigration, avec un référendum.",
+      "Retraite à 62 ans pour les carrières longues et mesures de pouvoir d'achat.",
+      "Relancer le nucléaire et mettre fin à l'éolien.",
+      "Faire primer le droit national sur le droit européen.",
+      "Introduire la proportionnelle et le référendum d'initiative citoyenne."
+    ],
+    "liens": {
+      "site": "https://rassemblementnational.fr",
+      "candidature": "https://lcp.fr/actualites/ce-soir-je-suis-candidate-a-l-election-presidentielle-annonce-marine-le-pen-438886",
+      "photo": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_%28cropped%29.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Logo_Rassemblement_National.svg"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": "/logos/le-pen.png",
+    "logoCredit": "Logo de Rassemblement national — Public domain (marque déposée) — Wikimedia Commons"
+  },
+  {
+    "id": "zemmour",
+    "nom": "Éric Zemmour",
+    "nomFamille": "Zemmour",
+    "parti": "Reconquête",
+    "photo": "/photos/zemmour.jpg",
+    "photoCredit": "Anh De France — CC0 — Wikimedia Commons",
+    "bio": "Fondateur de Reconquête, candidat en 2022 (environ 7 % au 1er tour). Il a officialisé sa candidature pour 2027 le 17 septembre 2026 sur BFMTV.",
+    "propositions": [
+      "Arrêter l'immigration et expulser davantage.",
+      "Supprimer le droit du sol.",
+      "Réarmer le pays et réindustrialiser.",
+      "Baisser les charges des entreprises.",
+      "Faire primer le droit national sur le droit européen."
+    ],
+    "liens": {
+      "site": "https://www.reconquete.fr",
+      "candidature": "https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871",
+      "photo": "https://commons.wikimedia.org/wiki/File:Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Reconquest_%28political_party%29.svg"
+    },
+    "statut": "declare",
+    "misAJour": "2026-12-22",
+    "logo": "/logos/zemmour.png",
+    "logoCredit": "Logo de Reconquête — Public domain (marque déposée) — Wikimedia Commons"
+  }
+]

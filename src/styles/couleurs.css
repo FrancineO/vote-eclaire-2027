@@ -1,0 +1,16 @@
+/*
+ * Couleur de chaque candidat, utilisée via l'attribut data-c (pas de style en ligne, CSP).
+ * --c : couleur ; --ct : couleur de texte lisible sur --c.
+ * Convention : gauche = rouges et rose, centre = jaune/vert d'eau, droite = bleus, extrême droite = bleu marine et violet.
+ * Chaque candidat a une teinte distincte des autres.
+ */
+[data-c] { --c: #475569; --ct: #fff; }
+[data-c='roussel'] { --c: #7f1d1d; }                 /* PCF : rouge sombre */
+[data-c='melenchon'] { --c: #dc2626; }               /* LFI : rouge */
+[data-c='glucksmann'] { --c: #be185d; }              /* Place publique / PS : rose */
+[data-c='attal'] { --c: #fbbf24; --ct: #111; }       /* Renaissance : jaune */
+[data-c='philippe'] { --c: #0e7490; }                /* Horizons : turquoise */
+[data-c='lisnard'] { --c: #38bdf8; --ct: #111; }     /* Nouvelle Énergie : bleu ciel */
+[data-c='retailleau'] { --c: #1d4ed8; }              /* Les Républicains : bleu */
+[data-c='le-pen'] { --c: #172554; }                  /* RN : bleu marine */
+[data-c='zemmour'] { --c: #6b21a8; }                 /* Reconquête : violet */

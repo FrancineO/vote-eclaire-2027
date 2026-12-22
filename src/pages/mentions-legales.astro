@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../lib/data';
+---
+<Base titre="Mentions légales">
+  <h1>Mentions légales</h1>
+  <p><strong>Éditeur :</strong> particulier, à compléter (nom, contact : <a href={`mailto:${site.contact}`}>{site.contact}</a>).</p>
+  <p><strong>Hébergeur :</strong> à compléter (nom, adresse, téléphone).</p>
+  <p><strong>Candidats, photos et logos :</strong> les photographies et logos sont issus de Wikimedia Commons ou de sources libres de réutilisation ; la licence et l'auteur de chaque fichier sont indiqués sur la fiche du candidat. Les logos sont des marques appartenant à leurs titulaires respectifs et leur présence n'implique aucun partenariat, soutien ni affiliation.</p>
+  <p><strong>Données parlementaires :</strong> les votes affichés proviennent des données ouvertes de l'Assemblée nationale (licence ouverte Etalab 2.0).</p>
+  <p><strong>Neutralité :</strong> ce site n'est affilié à aucun parti ni candidat et ne constitue pas une consigne de vote. Pour demander une correction ou exercer un droit de réponse : <a href={`mailto:${site.contact}`}>{site.contact}</a>.</p>
+  <p><strong>Licences :</strong> code sous licence MIT ; données sous licence ouverte (Etalab 2.0 ou ODbL, à confirmer).</p>
+  <p>Voir aussi la <a href="/confidentialite">politique de confidentialité</a>.</p>
+</Base>

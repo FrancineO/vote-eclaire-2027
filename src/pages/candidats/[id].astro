@@ -1,0 +1,52 @@
+---
+import Avatar from '../../components/Avatar.astro';
+import Base from '../../layouts/Base.astro';
+import Meter from '../../components/Meter.astro';
+import { candidats, themes, questions, positionDe, libelleValeur } from '../../lib/data';
+
+export function getStaticPaths() {
+  return candidats.map((c) => ({ params: { id: c.id }, props: { c } }));
+}
+const { c } = Astro.props;
+---
+<Base titre={c.nom}>
+  <p><a href="/candidats">← Tous les candidats</a></p>
+  <section class="fiche-head" data-c={c.id}>
+    <div class="row">
+      <Avatar c={c} grand />
+      <div>
+        <h1>{c.nom}</h1>
+        <p>{c.parti} · mis à jour le {c.misAJour}</p>
+      </div>
+      {c.logo && <img class="logo-parti grand" src={c.logo} alt={`Logo ${c.parti}`} />}
+    </div>
+    <p>{c.bio}</p>
+    <p>
+      {c.liens.site && <a href={c.liens.site}>Site officiel</a>}
+      {c.liens.candidature && <> · <a href={c.liens.candidature}>Source de la candidature</a></>}
+      {c.liens.programme && <> · <a href={c.liens.programme}>Programme</a></>}
+    </p>
+    {c.photoCredit && <p class="muted credit">Photo : {c.photoCredit}{c.liens.photo && <> (<a href={c.liens.photo}>source</a>)</>}{c.logoCredit && <> · {c.logoCredit}{c.liens.logo && <> (<a href={c.liens.logo}>source</a>)</>}</>}</p>}
+  </section>
+  <div class="card">
+    <h2>Axes de campagne (à sourcer)</h2>
+    <ul>{c.propositions.map((p) => <li>{p}</li>)}</ul>
+  </div>
+  <h2>Positions sur les {questions.length} sujets</h2>
+  <p class="warn">Positions provisoires : estimations en cours de sourçage, non validées par la campagne.</p>
+  {themes.map((t) => (
+    <section>
+      <h3>{t.libelle}</h3>
+      {questions.filter((q) => q.theme === t.id).map((q) => {
+        const p = positionDe(c.id, q.id);
+        return (
+          <details data-c={c.id}>
+            <summary>{q.affirmation} <Meter valeur={p?.valeur} /> <strong>{libelleValeur(p?.valeur)}</strong></summary>
+            <p>{p?.justification}</p>
+            <ul>{p?.sources.map((s) => <li><a href={s.url}>{s.titre}</a> ({s.date})</li>)}</ul>
+          </details>
+        );
+      })}
+    </section>
+  ))}
+</Base>

@@ -1,0 +1,107 @@
+import { useEffect, useState } from 'preact/hooks';
+import type { Question, Reponses, Theme, Valeur } from '../lib/types';
+import { LIBELLES_VALEUR, VALEURS } from '../lib/data';
+import { ecrire, effacer, lire } from '../lib/storage';
+
+const ICONES: Record<Valeur, string> = { 2: '✓✓', 1: '✓', 0: '–', [-1]: '✕', [-2]: '✕✕' };
+
+export default function Questionnaire({ questions, themes }: { questions: Question[]; themes: Theme[] }) {
+  const [reponses, setReponses] = useState<Reponses>({});
+  const [i, setI] = useState(0);
+  const [reprise, setReprise] = useState(false);
+
+  useEffect(() => {
+    const r = lire();
+    setReponses(r);
+    const prochaine = questions.findIndex((q) => !r[q.id]);
+    if (Object.keys(r).length > 0) setReprise(true);
+    setI(prochaine === -1 ? 0 : prochaine);
+  }, []);
+
+  const q = questions[i];
+  const r = reponses[q.id];
+  const theme = themes.find((t) => t.id === q.theme)?.libelle;
+  const dernier = i + 1 === questions.length;
+
+  function maj(valeur: Valeur | null, important = r?.important ?? false) {
+    const suivant = { ...reponses, [q.id]: { valeur, important } };
+    setReponses(suivant);
+    ecrire(suivant);
+  }
+  function avancer() {
+    if (!dernier) setI(i + 1);
+    else location.href = '/resultats';
+  }
+  function repondre(v: Valeur) {
+    maj(v);
+    setTimeout(avancer, 180);
+  }
+
+  useEffect(() => {
+    function touche(e: KeyboardEvent) {
+      const cible = e.target as HTMLElement;
+      if (cible.tagName === 'INPUT' || e.metaKey || e.ctrlKey) return;
+      const n = Number(e.key);
+      if (n >= 1 && n <= 5) repondre(VALEURS[n - 1]);
+      else if (e.key === 'ArrowRight' && r) avancer();
+      else if (e.key === 'ArrowLeft' && i > 0) setI(i - 1);
+    }
+    window.addEventListener('keydown', touche);
+    return () => window.removeEventListener('keydown', touche);
+  });
+
+  return (
+    <div class="card">
+      {reprise && i > 0 && (
+        <p class="warn">Vos réponses précédentes ont été retrouvées. Vous reprenez à la question {i + 1}.</p>
+      )}
+      <progress value={i + 1} max={questions.length} aria-label="Progression" />
+      <p class="row sp">
+        <span class="chip">{theme}</span>
+        <span class="muted">Question {i + 1} sur {questions.length}</span>
+      </p>
+      <h2>{q.affirmation}</h2>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>{q.explication}</p>
+      </details>
+      <div class="choices" role="group" aria-label="Votre réponse">
+        {VALEURS.map((v, k) => (
+          <button type="button" data-v={v} aria-pressed={r?.valeur === v} onClick={() => repondre(v)}>
+            <span class="ico" aria-hidden="true">{ICONES[v]}</span>
+            <span class="lbl">{LIBELLES_VALEUR[v]}</span>
+            <kbd>{k + 1}</kbd>
+          </button>
+        ))}
+      </div>
+      <label>
+        <input
+          type="checkbox"
+          checked={r?.important ?? false}
+          disabled={!r || r.valeur === null}
+          onChange={(e) => maj(r!.valeur, e.currentTarget.checked)}
+        />{' '}
+        Ce sujet compte double pour moi
+      </label>
+      <p class="muted kbdhint">Raccourcis : touches 1 à 5 pour répondre, flèches ← → pour naviguer.</p>
+      <div class="actions">
+        <button class="btn sec" type="button" disabled={i === 0} onClick={() => setI(i - 1)}>← Précédent</button>
+        <button class="btn sec" type="button" onClick={() => { maj(null, false); avancer(); }}>Passer</button>
+        <button class="btn" type="button" disabled={!r} onClick={avancer}>
+          {dernier ? 'Voir les résultats' : 'Suivant →'}
+        </button>
+      </div>
+      <p>
+        <button
+          class="btn sec"
+          type="button"
+          onClick={() => {
+            if (confirm('Effacer toutes vos réponses ?')) { effacer(); setReponses({}); setI(0); setReprise(false); }
+          }}
+        >
+          Recommencer
+        </button>
+      </p>
+    </div>
+  );
+}

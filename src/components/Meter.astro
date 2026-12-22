@@ -1,0 +1,6 @@
+---
+interface Props { valeur: number | null | undefined }
+const { valeur } = Astro.props;
+const on = valeur === null || valeur === undefined ? -1 : valeur + 2;
+---
+<span class="meter" aria-hidden="true">{[0, 1, 2, 3, 4].map((i) => <i class={i === on ? 'on' : ''} />)}</span>

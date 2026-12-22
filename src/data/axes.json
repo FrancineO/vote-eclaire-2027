@@ -1,0 +1,16 @@
+[
+  {
+    "id": "economique",
+    "libelle": "Axe économique",
+    "negatif": "Intervention de l'État",
+    "positif": "Libéralisme économique",
+    "description": "Rôle de l'État dans l'économie : redistribution, régulation et dépense publique (à gauche du graphique) ou marché, baisse des prélèvements et de la dépense (à droite)."
+  },
+  {
+    "id": "societal",
+    "libelle": "Axe sociétal",
+    "negatif": "Progressisme / libertés",
+    "positif": "Conservatisme / autorité",
+    "description": "Libertés individuelles, ouverture et évolution des mœurs (en bas du graphique) ou ordre, autorité et maîtrise des flux migratoires (en haut)."
+  }
+]

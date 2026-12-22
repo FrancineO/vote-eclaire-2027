@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+import Questionnaire from '../components/Questionnaire';
+import { questions, themes } from '../lib/data';
+---
+<Base titre="Questionnaire">
+  <h1>Questionnaire</h1>
+  <Questionnaire client:load questions={questions} themes={themes} />
+</Base>
