@@ -268,3 +268,11 @@ a.cand::after { content: 'Voir la fiche →'; margin-top: auto; font-weight: 600
   .map .dot, .hemi .seat { transform-box: fill-box; transform-origin: center; animation: pop 0.5s ease both; }
   details[open] > :not(summary) { animation: monter 0.3s ease both; }
 }
+
+/* Podium mobile : avatar à gauche, texte empilé à droite, identique pour les 3 cartes */
+@media (max-width: 640px) {
+  .podium .card { grid-template-columns: auto minmax(0, 1fr); align-items: start; }
+  .podium .card > * { grid-column: 2; }
+  .podium .card > .avatar { grid-column: 1; grid-row: 1 / span 5; align-self: center; }
+  .podium .pct { grid-row: auto; white-space: nowrap; }
+}
