@@ -13,6 +13,7 @@ import {
 } from '../lib/scoring';
 import { libelleValeur } from '../lib/data';
 import { lire } from '../lib/storage';
+import PartageSite from './PartageSite';
 import { creerImagePartage } from '../lib/partage';
 import { Barre, Meter } from './ui';
 import Hemicycle from './Hemicycle';
@@ -150,6 +151,8 @@ export default function Resultats({ candidats, questions, positions, themes, seu
             </div>
           </div>
         )}
+        <hr />
+        <PartageSite urlSite={urlSite} titre="Ou partager le site sans mon résultat" />
       </section>
 
       <section class="card">

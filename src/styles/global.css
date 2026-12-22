@@ -306,3 +306,7 @@ a.cand::after { content: 'Voir la fiche →'; margin-top: auto; font-weight: 600
   .quest .choices button { min-height: 42px; }
   .quest .choices .ico { width: 1.8rem; height: 1.8rem; }
 }
+
+.partage-site h3 { margin: 0 0 0.3rem; }
+.partage-site .row { gap: 0.5rem; flex-wrap: wrap; }
+.partage hr { border: 0; border-top: 1px solid var(--border); margin: 1.2rem 0; }

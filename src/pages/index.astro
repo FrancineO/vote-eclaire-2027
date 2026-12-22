@@ -1,6 +1,7 @@
 ---
 import { u } from '../lib/url';
 import Avatar from '../components/Avatar.astro';
+import PartageSite from '../components/PartageSite';
 import Base from '../layouts/Base.astro';
 import { site, questions, candidats } from '../lib/data';
 ---
@@ -28,4 +29,5 @@ import { site, questions, candidats } from '../lib/data';
     <ul class="evol">{site.evolutions.map((e) => <li>{e}</li>)}</ul>
     <p class="muted">Sources : <a href="https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373">LCP – liste des candidats</a>. Autres candidatures déclarées, pas encore intégrées : {site.autresCandidats.join(', ')}.</p>
   </div>
+  <section class="card"><PartageSite client:visible urlSite={site.url} /></section>
 </Base>
