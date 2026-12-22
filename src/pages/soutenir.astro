@@ -6,7 +6,11 @@ import { site } from '../lib/data';
 <Base titre="Soutenir le projet">
   <h1>Soutenir le projet</h1>
   <p>{site.nom} est gratuit, et il le restera. Si vous le trouvez utile, vous pouvez contribuer à ses frais et au temps passé à le maintenir.</p>
-  <p><a class="btn" href={site.soutien} rel="noopener" target="_blank">Soutenir sur Liberapay</a></p>
+  <p class="row">
+    <a class="btn" href={site.soutienUnique} rel="noopener" target="_blank">Faire un don unique</a>
+    <a class="btn sec" href={site.soutien} rel="noopener" target="_blank">Soutenir régulièrement</a>
+  </p>
+  <p class="muted">Don unique via Buy Me a Coffee ; soutien régulier via Liberapay, sans commission de la plateforme.</p>
 
   <h2>À quoi servent les dons ?</h2>
   <ul>
@@ -19,7 +23,7 @@ import { site } from '../lib/data';
   <p>Le site n'est lié à aucun parti ni candidat. <strong>Les dons n'influencent ni les questions, ni les positions, ni le classement.</strong> Nous n'acceptons aucun financement d'un parti, d'un candidat ou d'une campagne. Les données sont publiques, la <a href={u('/methodologie')}>méthode</a> est documentée et le <a href={site.depot}>code est ouvert</a>.</p>
 
   <h2>Transparence</h2>
-  <p>Les dons sont gérés via <a href={site.soutien} rel="noopener">Liberapay</a>, qui affiche publiquement le montant reçu. Les montants reçus et leur utilisation seront publiés sur cette page.</p>
+  <p>Les dons passent par <a href={site.soutienUnique} rel="noopener">Buy Me a Coffee</a> (dons uniques) et <a href={site.soutien} rel="noopener">Liberapay</a> (dons réguliers). Ces plateformes prélèvent des frais ; les montants reçus et leur utilisation seront publiés sur cette page.</p>
 
   <h2>Autres façons d'aider</h2>
   <ul>
