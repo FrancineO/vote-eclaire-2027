@@ -1,4 +1,5 @@
 import { useState } from 'preact/hooks';
+import { u as chemin } from '../lib/url';
 
 interface Props {
   urlSite: string;
@@ -9,6 +10,7 @@ const TEXTE = "Tu ne sais pas pour qui voter en 2027 ? Fais le test, c'est gratu
 
 export default function PartageSite({ urlSite, titre = 'Inviter mes proches à faire le test' }: Props) {
   const [copie, setCopie] = useState(false);
+  const [ig, setIg] = useState(false);
   const u = encodeURIComponent(urlSite);
   const t = encodeURIComponent(TEXTE);
 
@@ -25,6 +27,25 @@ export default function PartageSite({ urlSite, titre = 'Inviter mes proches à f
     }
   }
 
+  async function instagram() {
+    try {
+      const blob = await (await fetch(chemin('/og-image.png'))).blob();
+      const fichier = new File([blob], 'vote-eclaire-2027.png', { type: 'image/png' });
+      if (navigator.canShare?.({ files: [fichier] })) {
+        await navigator.share({ files: [fichier], text: `${TEXTE} ${urlSite}` });
+        return;
+      }
+    } catch {
+      /* repli ci-dessous */
+    }
+    try {
+      await navigator.clipboard.writeText(urlSite);
+      setIg(true);
+    } catch {
+      prompt('Copiez ce lien :', urlSite);
+    }
+  }
+
   return (
     <div class="partage-site">
       <h3>{titre}</h3>
@@ -34,7 +55,9 @@ export default function PartageSite({ urlSite, titre = 'Inviter mes proches à f
         <a class="btn sec" href={`https://wa.me/?text=${t}%20${u}`} target="_blank" rel="noopener noreferrer">WhatsApp</a>
         <a class="btn sec" href={`https://twitter.com/intent/tweet?text=${t}&url=${u}`} target="_blank" rel="noopener noreferrer">X</a>
         <a class="btn sec" href={`https://www.facebook.com/sharer/sharer.php?u=${u}`} target="_blank" rel="noopener noreferrer">Facebook</a>
+        <button class="btn sec" type="button" onClick={instagram}>Instagram</button>
       </div>
+      {ig && <p class="muted">Lien copié. Dans Instagram, collez-le avec le sticker « Lien » d'une story, ou dans votre bio.</p>}
     </div>
   );
 }
