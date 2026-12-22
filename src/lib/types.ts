@@ -15,6 +15,7 @@ export interface Question {
   explication: string;
   axe: { id: AxeId; sens: 1 | -1 } | null;
   essentielle?: boolean;
+  extra?: boolean;
 }
 
 export interface Axe {

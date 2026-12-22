@@ -6,9 +6,15 @@ import { ecrire, effacer, lire } from '../lib/storage';
 
 const ICONES: Record<Valeur, string> = { 2: '✓✓', 1: '✓', 0: '–', [-1]: '✕', [-2]: '✕✕' };
 
+function filtrer(toutes: Question[], mode: 'court' | 'standard' | 'extra') {
+  if (mode === 'court') return toutes.filter((x) => x.essentielle);
+  if (mode === 'extra') return toutes;
+  return toutes.filter((x) => !x.extra);
+}
+
 export default function Questionnaire({ questions: toutes, themes }: { questions: Question[]; themes: Theme[] }) {
-  const [court, setCourt] = useState(false);
-  const questions = court ? toutes.filter((x) => x.essentielle) : toutes;
+  const [mode, setMode] = useState<'court' | 'standard' | 'extra'>('standard');
+  const questions = filtrer(toutes, mode);
   const [reponses, setReponses] = useState<Reponses>({});
   const [i, setI] = useState(0);
   const [reprise, setReprise] = useState(false);
@@ -16,10 +22,12 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
   useEffect(() => {
     const r = lire();
     setReponses(r);
+    const demande = new URLSearchParams(location.search).get('mode');
     const horsCourte = toutes.some((x) => r[x.id] && !x.essentielle);
-    const court = new URLSearchParams(location.search).get('mode') === 'court' && !horsCourte;
-    setCourt(court);
-    const liste = court ? toutes.filter((x) => x.essentielle) : toutes;
+    const horsStandard = toutes.some((x) => r[x.id] && x.extra);
+    const choisi = demande === 'extra' || horsStandard ? 'extra' : demande === 'court' && !horsCourte ? 'court' : 'standard';
+    setMode(choisi);
+    const liste = filtrer(toutes, choisi);
     const prochaine = liste.findIndex((q) => !r[q.id]);
     if (Object.keys(r).length > 0) setReprise(true);
     setI(prochaine === -1 ? 0 : prochaine);

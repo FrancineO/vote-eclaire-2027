@@ -4,15 +4,18 @@ import Avatar from '../components/Avatar.astro';
 import PartageSite from '../components/PartageSite';
 import Base from '../layouts/Base.astro';
 import { site, questions, candidats } from '../lib/data';
+const standard = questions.filter((q) => !q.extra).length;
+const courte = questions.filter((q) => q.essentielle).length;
 ---
 <Base>
   <section class="hero">
     <h1>Trouvez les candidats les plus <em>proches de vos idées</em></h1>
     <p>{site.slogan}</p>
-    <p class="muted">{questions.length} questions · 12 min en version complète, 6 min en version courte · aucune donnée collectée</p>
+    <p class="muted">3 versions : {courte} questions (6 min), {standard} (12 min) ou {questions.length} (30 min) · aucune donnée collectée</p>
     <p class="row">
-      <a class="btn light" href={u('/questionnaire')}>Questionnaire complet ({questions.length})</a>
-      <a class="btn light sec" href={u('/questionnaire?mode=court')}>Version courte ({questions.filter((q) => q.essentielle).length})</a>
+      <a class="btn light" href={u('/questionnaire')}>Questionnaire complet ({standard})</a>
+      <a class="btn light sec" href={u('/questionnaire?mode=court')}>Version courte ({courte})</a>
+      <a class="btn light sec" href={u('/questionnaire?mode=extra')}>Extra complète ({questions.length})</a>
     </p>
     <div class="tags-strip" aria-hidden="true">{candidats.map((c) => <i data-c={c.id} />)}</div>
   </section>

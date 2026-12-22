@@ -419,5 +419,662 @@
     "affirmation": "La France doit quitter le commandement intégré de l'OTAN.",
     "explication": "La France a quitté le commandement intégré de l'OTAN en 1966 et l'a réintégré en 2009, tout en restant hors du groupe des plans nucléaires. Elle reste membre de l'alliance.",
     "axe": null
+  },
+  {
+    "id": "q44",
+    "theme": "economie",
+    "ordre": 101,
+    "affirmation": "L'État doit reprendre le contrôle des autoroutes et d'autres entreprises jugées stratégiques.",
+    "explication": "Les sociétés d'autoroutes ont été privatisées en 2006. L'idée est de reprendre leur contrôle, ainsi que celui d'autres entreprises stratégiques (énergie, transports).",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q45",
+    "theme": "economie",
+    "ordre": 112,
+    "affirmation": "La TVA doit être baissée sur les produits de première nécessité.",
+    "explication": "La TVA est de 5,5 % sur l'alimentation de base, 10 % sur la restauration et 20 % sur la plupart des biens. Baisser un taux coûte des recettes à l'État.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q46",
+    "theme": "economie",
+    "ordre": 123,
+    "affirmation": "Le budget de l'État doit être équilibré par une règle inscrite dans la Constitution (« règle d'or »).",
+    "explication": "Le déficit public est limité à 3 % du PIB par les règles européennes, mais la Constitution ne fixe aucun plafond. La dette publique dépasse 110 % du PIB.",
+    "axe": {
+      "id": "economique",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q47",
+    "theme": "economie",
+    "ordre": 134,
+    "affirmation": "Les aides publiques aux entreprises doivent être conditionnées à des engagements sur l'emploi et l'écologie.",
+    "explication": "Les entreprises reçoivent plusieurs dizaines de milliards d'euros d'aides publiques par an, avec des contreparties variables selon les dispositifs.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q48",
+    "theme": "travail",
+    "ordre": 102,
+    "affirmation": "Les allocations chômage doivent être plus strictement limitées dans le temps.",
+    "explication": "L'assurance chômage verse une allocation pendant une durée limitée, qui dépend de l'âge et de la durée de travail. Des réformes successives ont modifié ces conditions.",
+    "axe": {
+      "id": "economique",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q49",
+    "theme": "travail",
+    "ordre": 113,
+    "affirmation": "Le RSA doit être conditionné à une activité (travail, formation, insertion).",
+    "explication": "Une loi de 2023 prévoit que les bénéficiaires du RSA exercent une activité d'insertion d'une quinzaine d'heures par semaine, avec des sanctions possibles.",
+    "axe": {
+      "id": "economique",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q50",
+    "theme": "travail",
+    "ordre": 124,
+    "affirmation": "Les représentants des salariés doivent participer aux décisions stratégiques des entreprises (cogestion).",
+    "explication": "En Allemagne, les salariés siègent aux conseils de surveillance avec un réel pouvoir de décision. En France, leur rôle est plus limité.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q51",
+    "theme": "travail",
+    "ordre": 135,
+    "affirmation": "Le travail du dimanche doit être davantage autorisé.",
+    "explication": "Le travail dominical n'est autorisé que dans certaines zones et pour certains commerces, avec des compensations salariales qui varient.",
+    "axe": {
+      "id": "economique",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q52",
+    "theme": "travail",
+    "ordre": 145,
+    "affirmation": "Le droit de grève doit être encadré dans les transports publics, avec un service minimum garanti.",
+    "explication": "Une loi de 2007 impose aux salariés des transports de se déclarer grévistes 48 heures à l'avance. Un service minimum plus strict est régulièrement proposé.",
+    "axe": {
+      "id": "economique",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q53",
+    "theme": "travail",
+    "ordre": 154,
+    "affirmation": "Les rémunérations des dirigeants d'entreprise doivent être plafonnées par rapport au salaire le plus bas de l'entreprise.",
+    "explication": "Certains proposent d'imposer un écart maximal entre les salaires d'une entreprise (par exemple de 1 à 20). La rémunération des dirigeants du CAC 40 est très supérieure à celle des salariés.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q54",
+    "theme": "ecologie",
+    "ordre": 103,
+    "affirmation": "La France doit maintenir l'interdiction de vendre des voitures thermiques neuves en 2035.",
+    "explication": "L'Union européenne a voté en 2023 la fin de la vente de voitures neuves à moteur thermique en 2035, avec une clause de revoyure.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q55",
+    "theme": "ecologie",
+    "ordre": 114,
+    "affirmation": "Les zones à faibles émissions (ZFE), qui restreignent la circulation des véhicules polluants, doivent être supprimées.",
+    "explication": "Les ZFE limitent la circulation des véhicules les plus polluants dans les grandes agglomérations. Leur suppression a fait l'objet de débats et de votes à l'Assemblée en 2025.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q56",
+    "theme": "ecologie",
+    "ordre": 125,
+    "affirmation": "L'État doit financer massivement la rénovation thermique des logements, même au prix d'un déficit plus élevé.",
+    "explication": "La rénovation thermique vise à réduire la consommation d'énergie des logements mal isolés (« passoires thermiques »). Elle coûte cher à l'État et aux ménages.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q57",
+    "theme": "ecologie",
+    "ordre": 136,
+    "affirmation": "Les énergies renouvelables (éolien, solaire) doivent être développées plus vite, y compris en limitant les recours contre les projets.",
+    "explication": "Les projets éoliens et solaires font l'objet de nombreux recours en justice, qui allongent leurs délais de réalisation.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q58",
+    "theme": "ecologie",
+    "ordre": 146,
+    "affirmation": "L'Europe doit instaurer une taxe carbone aux frontières sur les produits importés.",
+    "explication": "Le mécanisme d'ajustement carbone aux frontières (MACF) de l'Union européenne fait payer un prix carbone à certaines importations (acier, ciment, engrais…).",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q59",
+    "theme": "ecologie",
+    "ordre": 155,
+    "affirmation": "Les pesticides les plus dangereux doivent être interdits, même sans alternative disponible pour les agriculteurs.",
+    "explication": "Certains pesticides interdits en France restent autorisés ailleurs, d'autres sont encore utilisés faute d'alternative. Le débat a été vif lors de l'examen de la loi Duplomb en 2025.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q60",
+    "theme": "ecologie",
+    "ordre": 160,
+    "affirmation": "Les pouvoirs publics doivent encourager la baisse de la consommation de viande (cantines, information, fiscalité).",
+    "explication": "Les cantines scolaires proposent déjà un menu végétarien par semaine. Réduire la consommation de viande est un levier de baisse des émissions de gaz à effet de serre.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q61",
+    "theme": "immigration",
+    "ordre": 104,
+    "affirmation": "Les demandeurs d'asile doivent pouvoir travailler plus tôt pendant l'examen de leur demande.",
+    "explication": "Aujourd'hui, les demandeurs d'asile ne peuvent travailler qu'après un délai d'attente de plusieurs mois suivant leur demande.",
+    "axe": {
+      "id": "societal",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q62",
+    "theme": "immigration",
+    "ordre": 115,
+    "affirmation": "La France doit refuser le pacte européen sur la migration et l'asile.",
+    "explication": "Adopté en 2024, ce pacte prévoit notamment une solidarité entre États membres dans l'accueil des migrants et des procédures accélérées aux frontières.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q63",
+    "theme": "immigration",
+    "ordre": 126,
+    "affirmation": "Les conditions du regroupement familial doivent être durcies.",
+    "explication": "Le regroupement familial permet à un étranger en séjour régulier de faire venir sa famille, sous conditions de revenus, de logement et d'ancienneté de séjour.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q64",
+    "theme": "immigration",
+    "ordre": 137,
+    "affirmation": "L'immigration étudiante et de travail qualifié doit être facilitée.",
+    "explication": "La France délivre des titres de séjour pour études et pour travail qualifié (« passeport talent »), avec des conditions et des quotas variables.",
+    "axe": {
+      "id": "societal",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q65",
+    "theme": "securite",
+    "ordre": 105,
+    "affirmation": "Il faut construire beaucoup plus de places de prison, quitte à augmenter fortement le budget de la justice.",
+    "explication": "Les prisons françaises connaissent une forte surpopulation carcérale : il y a plus de détenus que de places.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q66",
+    "theme": "securite",
+    "ordre": 116,
+    "affirmation": "Les caméras de vidéosurveillance doivent être massivement étendues dans l'espace public.",
+    "explication": "De nombreuses communes ont installé des caméras de vidéoprotection, en partie financées par l'État. Leur efficacité fait débat.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q67",
+    "theme": "securite",
+    "ordre": 127,
+    "affirmation": "Les policiers doivent pouvoir utiliser leur arme plus facilement face à un refus d'obtempérer.",
+    "explication": "La loi de 2017 encadre l'usage des armes par les forces de l'ordre en cas de refus d'obtempérer. Plusieurs affaires ont relancé le débat.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q68",
+    "theme": "securite",
+    "ordre": 138,
+    "affirmation": "Les peines planchers (peines minimales) doivent être rétablies pour les récidivistes.",
+    "explication": "Les peines planchers, créées en 2007, ont été supprimées en 2014. Elles imposaient des peines minimales aux récidivistes.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q69",
+    "theme": "securite",
+    "ordre": 147,
+    "affirmation": "L'armée doit pouvoir être déployée sur le territoire national pour lutter contre le narcotrafic et les émeutes.",
+    "explication": "L'armée intervient sur le territoire en appui (opération Sentinelle) mais ne mène pas de missions ordinaires de maintien de l'ordre.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q70",
+    "theme": "sante",
+    "ordre": 106,
+    "affirmation": "Les dépassements d'honoraires des médecins doivent être interdits ou plafonnés.",
+    "explication": "Une partie des médecins facture des dépassements d'honoraires, qui ne sont pas intégralement remboursés par la Sécurité sociale.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q71",
+    "theme": "sante",
+    "ordre": 117,
+    "affirmation": "L'hôpital public doit recevoir un financement nettement plus élevé, y compris par de nouveaux prélèvements.",
+    "explication": "L'hôpital public fait face à des difficultés de recrutement et de financement, notamment dans les services d'urgences.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q72",
+    "theme": "sante",
+    "ordre": 128,
+    "affirmation": "Les franchises médicales (sommes laissées à la charge des patients) doivent être augmentées.",
+    "explication": "Les franchises médicales sont des sommes restant à la charge des patients sur les médicaments et certains actes. Elles ont été relevées en 2024.",
+    "axe": {
+      "id": "economique",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q73",
+    "theme": "sante",
+    "ordre": 139,
+    "affirmation": "Les médecins diplômés hors Union européenne doivent pouvoir exercer plus facilement en France.",
+    "explication": "Des milliers de médecins diplômés hors UE exercent en France, souvent dans les hôpitaux, avec des procédures d'autorisation longues.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q74",
+    "theme": "sante",
+    "ordre": 148,
+    "affirmation": "Le tabac et l'alcool doivent être davantage taxés pour des raisons de santé publique.",
+    "explication": "Les taxes sur le tabac et l'alcool visent à réduire leur consommation et financent la santé, mais pèsent davantage sur les revenus modestes.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q75",
+    "theme": "sante",
+    "ordre": 156,
+    "affirmation": "La vaccination obligatoire doit pouvoir être étendue en cas d'épidémie.",
+    "explication": "La vaccination est obligatoire pour onze vaccins de l'enfant. Pendant l'épidémie de Covid-19, l'obligation a été limitée à certains professionnels.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q76",
+    "theme": "education",
+    "ordre": 107,
+    "affirmation": "L'uniforme doit être généralisé à l'école.",
+    "explication": "L'uniforme scolaire a été expérimenté en 2024-2025 dans plusieurs dizaines d'établissements, avec des retours contrastés.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q77",
+    "theme": "education",
+    "ordre": 118,
+    "affirmation": "Le redoublement doit être rétabli et le niveau exigé pour passer en classe supérieure relevé.",
+    "explication": "Le redoublement est devenu exceptionnel à l'école primaire et au collège. Son efficacité est discutée par la recherche.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q78",
+    "theme": "education",
+    "ordre": 129,
+    "affirmation": "Les enseignants doivent être beaucoup mieux payés, même au prix d'un effort budgétaire important.",
+    "explication": "Selon plusieurs comparaisons internationales, les enseignants français sont moins bien rémunérés que la moyenne de l'OCDE à ancienneté comparable.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q79",
+    "theme": "education",
+    "ordre": 140,
+    "affirmation": "Parcoursup, la plateforme de sélection à l'université, doit être supprimée.",
+    "explication": "Parcoursup, créé en 2018, enregistre les vœux d'orientation après le baccalauréat, avec une sélection dans de nombreuses filières.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q80",
+    "theme": "education",
+    "ordre": 149,
+    "affirmation": "Les frais d'inscription à l'université doivent être augmentés pour les étudiants non européens.",
+    "explication": "Depuis 2019, les étudiants extra-européens paient des frais d'inscription plus élevés que les autres, une mesure contestée en justice.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q81",
+    "theme": "education",
+    "ordre": 157,
+    "affirmation": "L'éducation à la sexualité et contre les discriminations (dont LGBT) doit être renforcée à l'école.",
+    "explication": "Trois séances annuelles d'éducation à la sexualité sont prévues par la loi. Leur contenu et leur mise en œuvre font débat.",
+    "axe": {
+      "id": "societal",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q82",
+    "theme": "institutions",
+    "ordre": 109,
+    "affirmation": "Le président de la République doit être limité à un seul mandat, plus long.",
+    "explication": "Le mandat présidentiel dure cinq ans depuis 2000. Depuis 2008, il n'est renouvelable qu'une seule fois consécutivement.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q83",
+    "theme": "institutions",
+    "ordre": 120,
+    "affirmation": "Le Sénat doit être supprimé ou fusionné avec une autre assemblée.",
+    "explication": "Le Sénat compte 348 sénateurs élus au suffrage indirect. Il examine les lois et peut les modifier.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q84",
+    "theme": "institutions",
+    "ordre": 131,
+    "affirmation": "Les pouvoirs du Conseil constitutionnel et des juges doivent être réduits face à la volonté du Parlement et du peuple.",
+    "explication": "Le Conseil constitutionnel contrôle la conformité des lois à la Constitution. Ses décisions s'imposent au législateur.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q85",
+    "theme": "institutions",
+    "ordre": 142,
+    "affirmation": "Le nombre de parlementaires doit être réduit.",
+    "explication": "Le Parlement compte 577 députés et 348 sénateurs.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q86",
+    "theme": "institutions",
+    "ordre": 151,
+    "affirmation": "Un élu condamné pour corruption ou détournement de fonds doit être inéligible, même si la condamnation fait l'objet d'un appel.",
+    "explication": "Une peine d'inéligibilité peut être prononcée avec exécution provisoire, c'est-à-dire appliquée avant que la décision soit définitive.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q87",
+    "theme": "institutions",
+    "ordre": 158,
+    "affirmation": "Les pouvoirs des communes et des régions doivent être élargis (décentralisation).",
+    "explication": "Les communes et les régions gèrent déjà de nombreuses compétences : écoles, transports, lycées, aides économiques.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q88",
+    "theme": "logement",
+    "ordre": 111,
+    "affirmation": "La loi SRU doit être renforcée : plus de logements sociaux, avec des sanctions plus fortes pour les communes qui n'atteignent pas leur quota.",
+    "explication": "La loi SRU impose 20 à 25 % de logements sociaux dans les communes urbaines concernées. Une partie d'entre elles n'atteint pas ce quota.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q89",
+    "theme": "logement",
+    "ordre": 122,
+    "affirmation": "Les locations touristiques de type Airbnb doivent être plus strictement limitées.",
+    "explication": "Une loi de 2024 a restreint les meublés de tourisme (fiscalité, plafond de nuitées en résidence principale, pouvoirs des maires).",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q90",
+    "theme": "logement",
+    "ordre": 133,
+    "affirmation": "Il faut réquisitionner les logements vacants pour héberger les personnes sans abri.",
+    "explication": "Plusieurs centaines de milliers de logements sont vacants en France. Le droit de propriété limite aujourd'hui leur réquisition.",
+    "axe": {
+      "id": "economique",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q91",
+    "theme": "logement",
+    "ordre": 144,
+    "affirmation": "La construction de logements doit être facilitée en assouplissant les règles d'urbanisme, y compris environnementales (zéro artificialisation nette).",
+    "explication": "Le « zéro artificialisation nette » (ZAN) vise à stopper l'étalement urbain d'ici 2050. Il limite la construction sur des terres non bâties.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q92",
+    "theme": "logement",
+    "ordre": 153,
+    "affirmation": "Les logements sociaux doivent être attribués en priorité aux Français.",
+    "explication": "L'attribution des logements sociaux repose sur des critères de ressources et de situation, sans condition de nationalité pour les étrangers en séjour régulier.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q93",
+    "theme": "logement",
+    "ordre": 159,
+    "affirmation": "Les droits de mutation (« frais de notaire ») et la taxe foncière doivent être réduits pour faciliter l'accès à la propriété.",
+    "explication": "Les droits de mutation représentent plusieurs milliers d'euros lors de l'achat d'un logement ancien et alimentent le budget des départements.",
+    "axe": {
+      "id": "economique",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q94",
+    "theme": "societe",
+    "ordre": 110,
+    "affirmation": "Le mariage et l'adoption pour les couples de même sexe, ainsi que la PMA pour toutes, doivent être maintenus.",
+    "explication": "Le mariage pour tous est légal depuis 2013 et la PMA pour toutes depuis 2021.",
+    "axe": {
+      "id": "societal",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q95",
+    "theme": "societe",
+    "ordre": 121,
+    "affirmation": "La gestation pour autrui (GPA) doit être autorisée en France, de manière encadrée.",
+    "explication": "La GPA est interdite en France. La Cour de cassation reconnaît cependant la filiation des enfants nés par GPA à l'étranger.",
+    "axe": {
+      "id": "societal",
+      "sens": -1
+    },
+    "extra": true
+  },
+  {
+    "id": "q96",
+    "theme": "societe",
+    "ordre": 132,
+    "affirmation": "Le port du voile doit être interdit dans l'espace public.",
+    "explication": "Depuis 2004, les signes religieux ostensibles sont interdits à l'école publique. Depuis 2010, il est interdit de dissimuler son visage dans l'espace public.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q97",
+    "theme": "societe",
+    "ordre": 143,
+    "affirmation": "Les réseaux sociaux doivent obliger leurs utilisateurs à vérifier leur identité pour lutter contre la haine en ligne.",
+    "explication": "Les plateformes doivent retirer les contenus illicites qui leur sont signalés. L'identité réelle des utilisateurs n'est pas exigée.",
+    "axe": {
+      "id": "societal",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q98",
+    "theme": "societe",
+    "ordre": 152,
+    "affirmation": "L'audiovisuel public (France Télévisions, Radio France) doit être privatisé.",
+    "explication": "France Télévisions et Radio France sont financés par l'État. Leur privatisation figure dans plusieurs programmes politiques.",
+    "axe": {
+      "id": "economique",
+      "sens": 1
+    },
+    "extra": true
+  },
+  {
+    "id": "q99",
+    "theme": "europe",
+    "ordre": 108,
+    "affirmation": "La France doit sortir de l'euro.",
+    "explication": "La France fait partie de la zone euro depuis 1999. La monnaie est gérée par la Banque centrale européenne.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q100",
+    "theme": "europe",
+    "ordre": 119,
+    "affirmation": "La France doit sortir de l'Union européenne.",
+    "explication": "Le Royaume-Uni a quitté l'Union européenne en 2020 (Brexit). Une sortie de la France aurait des conséquences économiques et juridiques majeures.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q101",
+    "theme": "europe",
+    "ordre": 130,
+    "affirmation": "La France doit partager sa dissuasion nucléaire avec ses partenaires européens.",
+    "explication": "La France est la seule puissance nucléaire de l'Union européenne. L'idée d'une dissuasion partagée fait débat.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q102",
+    "theme": "europe",
+    "ordre": 141,
+    "affirmation": "L'Union européenne doit s'élargir à l'Ukraine.",
+    "explication": "L'Ukraine est candidate à l'adhésion à l'Union européenne depuis 2022.",
+    "axe": null,
+    "extra": true
+  },
+  {
+    "id": "q103",
+    "theme": "europe",
+    "ordre": 150,
+    "affirmation": "La France doit imposer des sanctions économiques à Israël.",
+    "explication": "Plusieurs pays européens ont proposé des mesures contre Israël à la suite de la guerre à Gaza (suspension de l'accord d'association, sanctions ciblées).",
+    "axe": null,
+    "extra": true
   }
 ]

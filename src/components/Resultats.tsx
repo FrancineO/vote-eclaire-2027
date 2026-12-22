@@ -267,7 +267,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
       <Carte candidats={candidats} questions={questions} positions={positions} reponses={reponses} />
       <p class="warn">
         Ce résultat n'est pas une consigne de vote. Il mesure la proximité entre vos réponses et les positions
-        provisoires des candidats sur ces {questions.length} sujets uniquement.
+        provisoires des candidats sur les {repondues.length} sujets auxquels vous avez répondu uniquement.
       </p>
     </div>
   );

@@ -29,7 +29,8 @@ for (const c of candidats) {
 
 const css = fs.readFileSync(new URL('../src/styles/couleurs.css', import.meta.url), 'utf8');
 for (const c of candidats) if (!css.includes(`[data-c='${c.id}']`)) err(`${c.id}: couleur manquante dans couleurs.css`);
-if (questions.length < 25 || questions.length > 40) err('Entre 25 et 40 questions attendues');
+if (questions.length < 25 || questions.length > 100) err('Entre 25 et 100 questions attendues');
+if (questions.filter((q) => !q.extra).length > 40) err('La version standard est limitée à 40 questions');
 
 const vus = new Set();
 for (const p of positions) {

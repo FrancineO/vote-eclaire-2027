@@ -69,7 +69,7 @@ Le site **ne donne pas de consigne de vote** : il fournit un point de départ po
 
 **Description :** l'utilisateur répond à une série d'affirmations politiques.
 
-- **Nombre de questions :** 40 (fourchette acceptable : 25-40).
+- **Nombre de questions :** 40 en version standard (fourchette acceptable : 25-40), 20 en version courte, 100 en version « extra complète » (optionnelle).
 - **Thèmes (exemple, à arbitrer) :** Économie & fiscalité, Travail & retraites, Écologie & énergie, Immigration, Sécurité & justice, Santé, Éducation, Europe & international, Institutions & démocratie, Société.
 - **Échelle de réponse (5 niveaux) :**
   `Tout à fait d'accord (+2)` · `Plutôt d'accord (+1)` · `Neutre (0)` · `Plutôt pas d'accord (−1)` · `Pas du tout d'accord (−2)`

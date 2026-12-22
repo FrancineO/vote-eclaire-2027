@@ -7,8 +7,9 @@ const axeDe = (id: string) => questions.filter((q) => q.axe?.id === id);
 <Base titre="Méthodologie">
   <h1>Méthodologie</h1>
   <h2>Sélection des questions</h2>
-  <p>Les {questions.length} affirmations portent sur des sujets du débat public, clivants entre les mouvements, formulées sans connotation. Chaque question comporte une explication neutre.</p>
+  <p>Les {questions.filter((q) => !q.extra).length} affirmations de la version standard portent sur des sujets du débat public, clivants entre les mouvements, formulées sans connotation. Chaque question comporte une explication neutre.</p>
   <p>Une <strong>version courte</strong> de {questions.filter((q) => q.essentielle).length} questions est proposée : elle retient au moins une question par thème, avec les sujets les plus discriminants. Le calcul est identique ; les questions non posées sont simplement ignorées.</p>
+  <p>Une version <strong>extra complète</strong> de {questions.length} questions, qui ajoute {questions.filter((q) => q.extra).length} questions sur chaque thème, est aussi disponible pour affiner le résultat. Ses {questions.filter((q) => q.extra).length} questions supplémentaires ne sont pas encore rattachées à des scrutins de l'Assemblée.</p>
   <h2>Choix des candidats</h2>
   <p>Sont intégrés les candidats <strong>officiellement déclarés</strong> pour lesquels un programme ou des positions publiques permettent de documenter leurs positions. Les candidatures retirées (par exemple François Ruffin, Marine Tondelier) sont exclues. Les autres candidatures déclarées ({site.autresCandidats.join(', ')}) ne sont pas encore intégrées, faute de positions publiques suffisantes. Quand la position d'un candidat sur une question est inconnue, la question est exclue du calcul pour lui seul. La liste est mise à jour à chaque évolution, avec sa source (<a href="https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique">liste data.gouv.fr</a>, LCP).</p>
   <h2>Couleurs</h2>
