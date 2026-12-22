@@ -68,8 +68,8 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
         <span class="muted">Question {i + 1} sur {questions.length}</span>
       </p>
       <h2 key={`t-${q.id}`} class="slide">{q.affirmation}</h2>
-      <details>
-        <summary>En savoir plus</summary>
+      <details class="info" key={`i-${q.id}`}>
+        <summary>ℹ️ En savoir plus</summary>
         <p>{q.explication}</p>
       </details>
       <div key={`c-${q.id}`} class="choices slide" role="group" aria-label="Votre réponse">
