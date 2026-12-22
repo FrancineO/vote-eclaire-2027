@@ -18,6 +18,7 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
   const [reponses, setReponses] = useState<Reponses>({});
   const [i, setI] = useState(0);
   const [reprise, setReprise] = useState(false);
+  const [choix, setChoix] = useState(false);
 
   useEffect(() => {
     const r = lire();
@@ -30,6 +31,7 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
     const liste = filtrer(toutes, choisi);
     const prochaine = liste.findIndex((q) => !r[q.id]);
     if (Object.keys(r).length > 0) setReprise(true);
+    else if (!demande) setChoix(true);
     setI(prochaine === -1 ? 0 : prochaine);
   }, []);
 
@@ -55,7 +57,7 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
   useEffect(() => {
     function touche(e: KeyboardEvent) {
       const cible = e.target as HTMLElement;
-      if (cible.tagName === 'INPUT' || e.metaKey || e.ctrlKey) return;
+      if (choix || cible.tagName === 'INPUT' || e.metaKey || e.ctrlKey) return;
       const n = Number(e.key);
       if (n >= 1 && n <= 5) repondre(VALEURS[n - 1]);
       else if (e.key === 'ArrowRight' && r) avancer();
@@ -64,6 +66,30 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
     window.addEventListener('keydown', touche);
     return () => window.removeEventListener('keydown', touche);
   });
+
+  if (choix) {
+    const nb = (m: 'court' | 'standard' | 'extra') => filtrer(toutes, m).length;
+    const options = [
+      { m: 'court' as const, titre: 'Courte', duree: '≈ 6 min', desc: 'Au moins une question par thème.' },
+      { m: 'standard' as const, titre: 'Complète', duree: '≈ 12 min', desc: 'Le questionnaire de référence.' },
+      { m: 'extra' as const, titre: 'Extra complète', duree: '≈ 30 min', desc: 'Résultat plus fin, tous les sujets.' },
+    ];
+    return (
+      <div class="card">
+        <h2>Quelle longueur de test ?</h2>
+        <p class="muted">Vous pourrez changer d'avis plus tard : vos réponses restent sur votre appareil.</p>
+        <div class="choix-longueur">
+          {options.map((o) => (
+            <button type="button" class="card choix" onClick={() => { setMode(o.m); setI(0); setChoix(false); }}>
+              <strong>{o.titre}</strong>
+              <span>{nb(o.m)} questions · {o.duree}</span>
+              <span class="muted">{o.desc}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div class="card quest">

@@ -331,3 +331,9 @@ a.cand .tag { white-space: normal; overflow: visible; text-overflow: clip; borde
 .quest details.info summary { cursor: pointer; font-weight: 700; color: #1d4ed8; padding: 0.2rem 0; }
 .quest details.info p { margin: 0.3rem 0 0.2rem; font-size: 0.92rem; line-height: 1.4; }
 @media (max-width: 640px) { .quest details.info { padding: 0.15rem 0.7rem; } }
+
+.choix-longueur { display: grid; gap: 0.6rem; }
+.choix { display: flex; flex-direction: column; gap: 0.15rem; text-align: left; cursor: pointer; font: inherit; color: inherit; border: 2px solid var(--noir); transition: transform 0.15s, background-color 0.15s; }
+.choix:hover { background: var(--jaune); transform: translateY(-1px); }
+.choix strong { font-size: 1.1rem; }
+@media (min-width: 700px) { .choix-longueur { grid-template-columns: repeat(3, 1fr); } }
