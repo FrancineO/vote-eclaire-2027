@@ -74,7 +74,7 @@ Le site **ne donne pas de consigne de vote** : il fournit un point de départ po
 - **Échelle de réponse (5 niveaux) :**
   `Tout à fait d'accord (+2)` · `Plutôt d'accord (+1)` · `Neutre (0)` · `Plutôt pas d'accord (−1)` · `Pas du tout d'accord (−2)`
 - **Options :**
-  - « Passer la question » (exclue du calcul) ;
+  - « Sans avis » (question exclue du calcul pour tous les candidats ; « Neutre » reste une réponse à part entière) ;
   - case « Ce sujet est important pour moi » → poids ×2.
 - **Aide contextuelle :** bouton « En savoir plus » sous chaque affirmation (2-3 lignes explicatives neutres, sans arguments orientés).
 - **Navigation :** barre de progression, retour à la question précédente, reprise possible (réponses stockées en `localStorage` uniquement, effaçables).
@@ -100,7 +100,7 @@ poids(q)      = 2 si "important", sinon 1
 score(c) = Σ [poids(q) × accord(q, c)] / Σ poids(q)      → affiché en %
 ```
 
-- Si un candidat n'a **pas de position connue** sur une question, celle-ci est exclue de **son** calcul et signalée (« Position non connue »).
+- Si un candidat n'a **pas de position connue** sur une question à laquelle l'utilisateur a répondu, elle **ne rapporte aucun point** mais reste comptée au dénominateur (ne rien avoir dit n'est pas être d'accord) ; le nombre de positions inconnues est signalé dans les résultats. Une position n'est mise à « Neutre » que si le candidat a une position nuancée documentée.
 - Si l'utilisateur a répondu à moins de 10 questions, avertissement « Résultat peu fiable ».
 
 **Affichage des résultats :**
