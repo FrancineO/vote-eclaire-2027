@@ -18,6 +18,13 @@ export const candidats = (candidatsJson as Candidat[]).map((c) => ({ ...c, photo
   a.nomFamille.localeCompare(b.nomFamille, 'fr'),
 );
 
+/** Chiffres des candidatures, calculés pour que les textes du site restent cohérents avec les données. */
+export const statsCandidats = {
+  integres: candidats.length,
+  declarees: candidats.length + site.autresCandidats.length,
+  date: new Date(`${site.candidatsAu}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Paris' }),
+};
+
 export const themeParId = new Map(themes.map((t) => [t.id, t]));
 export const questionParId = new Map(questions.map((q) => [q.id, q]));
 export const candidatParId = new Map(candidats.map((c) => [c.id, c]));

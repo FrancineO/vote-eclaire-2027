@@ -6,6 +6,7 @@ const questions = lire('questions');
 const themes = lire('themes');
 const positions = lire('positions');
 const axes = lire('axes');
+const votes = lire('votes');
 
 const erreurs = [];
 const err = (m) => erreurs.push(m);
@@ -48,6 +49,19 @@ for (const p of positions) {
   }
 }
 for (const c of candIds) for (const q of qIds) if (!vus.has(`${c}|${q}`)) err(`Position manquante ${c}|${q}`);
+
+for (const [cle, s] of Object.entries(votes.scrutins)) {
+  if (String(s.numero) !== cle) err(`Scrutin ${cle}: numéro incohérent (${s.numero})`);
+  if (s.pour + s.contre + s.abstention > 577) err(`Scrutin ${cle}: total des voix > 577`);
+  for (const g of s.groupes) if (g.pour + g.contre + g.abstention + g.absent !== g.membres) err(`Scrutin ${cle}, ${g.sigle}: pour + contre + abstention + absent ≠ membres`);
+  if (s.groupes.reduce((n, g) => n + g.pour, 0) !== s.pour) err(`Scrutin ${cle}: somme des groupes ≠ total des pour`);
+}
+for (const l of votes.liens) {
+  if (!qIds.has(l.question)) err(`Lien de vote : question inconnue ${l.question}`);
+  if (!votes.scrutins[String(l.scrutin)]) err(`Lien de vote ${l.question} : scrutin inconnu ${l.scrutin}`);
+  if (![1, -1].includes(l.sens) || !['direct', 'proche'].includes(l.lien)) err(`Lien de vote ${l.question}/${l.scrutin} : sens ou type invalide`);
+}
+for (const c of candidats) if (c.dataGouv !== undefined && !/^[a-z0-9-]+$/.test(c.dataGouv)) err(`${c.id}: clé dataGouv invalide`);
 
 if (erreurs.length) {
   console.error(erreurs.map((e) => `✗ ${e}`).join('\n'));

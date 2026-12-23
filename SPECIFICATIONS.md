@@ -227,6 +227,12 @@ C'est **le facteur clé de crédibilité** du projet. Pour un projet individuel,
 - **Lancement officiel :** dès la publication par le Conseil constitutionnel de la liste des candidats ayant obtenu les 500 parrainages (généralement mi-mars).
 - **2nd tour :** basculer le site sur les 2 finalistes dès le soir du 1er tour (bandeau + filtre).
 
+### 4.4 Mises à jour automatiques (GitHub Actions, chaque lundi)
+- **Candidatures :** `scripts/maj-candidats.mjs` lit la liste data.gouv.fr (licence ouverte, clé `dataGouv` de chaque candidat) et recalcule « autres candidatures déclarées ». Un candidat intégré qui se retire ou disparaît de la liste n'est jamais supprimé automatiquement : une issue est ouverte.
+- **Votes :** `scripts/maj-votes.mjs` recalcule les chiffres des scrutins déjà liés à une question (données ouvertes de l'Assemblée nationale) et signale, par une issue, les nouveaux votes sur un texte entier. Le lien d'un vote à une question reste un choix éditorial : `node scripts/maj-votes.mjs --ajouter <n°> --question qXX --sens 1 --lien direct --note "…"`.
+- **Positions :** jamais modifiées automatiquement.
+- **Publication :** le workflow `maj-donnees.yml` valide les données et ouvre une pull request ; rien n'est publié sans relecture et fusion.
+
 ---
 
 ## 5. Exigences non fonctionnelles

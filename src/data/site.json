@@ -3,7 +3,7 @@
   "slogan": "Comparez vos idées aux programmes des candidats à l'élection présidentielle 2027.",
   "url": "https://francineo.github.io/vote-eclaire-2027",
   "modeDemo": true,
-  "messageDemo": "Version bêta : 19 candidats intégrés au 22 décembre 2026, sur 26 candidatures déclarées. Les positions sont des estimations provisoires, en cours de sourçage par scrutin et programme, et non encore validées par les campagnes.",
+  "messageDemo": "Version bêta : {integres} candidats intégrés au {date}, sur {declarees} candidatures déclarées. Les positions sont des estimations provisoires, en cours de sourçage par scrutin et programme, et non encore validées par les campagnes.",
   "contact": "francine.o@live.com",
   "soutien": "https://liberapay.com/francineo",
   "soutienUnique": "https://buymeacoffee.com/francineo",
@@ -41,6 +41,7 @@
     "Antoine Mikolajczak",
     "Teddy Riner"
   ],
+  "candidatsAu": "2026-12-22",
   "evolutions": [
     "Les Écologistes n'ont plus de candidat propre : leurs militants ont voté à 67 % (13 déc. 2026) pour rejoindre la coalition de Jean-Luc Mélenchon ; Marine Tondelier s'est désistée.",
     "Le PS et ses alliés sont représentés par Raphaël Glucksmann, vainqueur de la primaire sociale-démocrate des 9-10 octobre 2026.",

@@ -1,6 +1,7 @@
 [
   {
     "id": "melenchon",
+    "dataGouv": "jean-luc-melenchon",
     "nom": "Jean-Luc Mélenchon",
     "nomFamille": "Mélenchon",
     "parti": "La France insoumise (avec Les Écologistes)",
@@ -27,6 +28,7 @@
   },
   {
     "id": "glucksmann",
+    "dataGouv": "raphael-glucksmann",
     "nom": "Raphaël Glucksmann",
     "nomFamille": "Glucksmann",
     "parti": "Place publique (primaire sociale-démocrate)",
@@ -53,6 +55,7 @@
   },
   {
     "id": "roussel",
+    "dataGouv": "fabien-roussel",
     "nom": "Fabien Roussel",
     "nomFamille": "Roussel",
     "parti": "Parti communiste français",
@@ -79,6 +82,7 @@
   },
   {
     "id": "attal",
+    "dataGouv": "gabriel-attal",
     "nom": "Gabriel Attal",
     "nomFamille": "Attal",
     "parti": "Renaissance",
@@ -105,6 +109,7 @@
   },
   {
     "id": "philippe",
+    "dataGouv": "edouard-philippe",
     "nom": "Édouard Philippe",
     "nomFamille": "Philippe",
     "parti": "Horizons",
@@ -131,6 +136,7 @@
   },
   {
     "id": "retailleau",
+    "dataGouv": "bruno-retailleau",
     "nom": "Bruno Retailleau",
     "nomFamille": "Retailleau",
     "parti": "Les Républicains",
@@ -157,6 +163,7 @@
   },
   {
     "id": "lisnard",
+    "dataGouv": "david-lisnard",
     "nom": "David Lisnard",
     "nomFamille": "Lisnard",
     "parti": "Nouvelle Énergie",
@@ -183,6 +190,7 @@
   },
   {
     "id": "le-pen",
+    "dataGouv": "marine-le-pen",
     "nom": "Marine Le Pen",
     "nomFamille": "Le Pen",
     "parti": "Rassemblement national",
@@ -209,6 +217,7 @@
   },
   {
     "id": "zemmour",
+    "dataGouv": "eric-zemmour",
     "nom": "Éric Zemmour",
     "nomFamille": "Zemmour",
     "parti": "Reconquête",
@@ -235,6 +244,7 @@
   },
   {
     "id": "bertrand",
+    "dataGouv": "xavier-bertrand",
     "nom": "Xavier Bertrand",
     "nomFamille": "Bertrand",
     "parti": "Nous France",
@@ -260,6 +270,7 @@
   },
   {
     "id": "villepin",
+    "dataGouv": "dominique-de-villepin",
     "nom": "Dominique de Villepin",
     "nomFamille": "de Villepin",
     "parti": "La France humaniste",
@@ -286,6 +297,7 @@
   },
   {
     "id": "batho",
+    "dataGouv": "delphine-batho",
     "nom": "Delphine Batho",
     "nomFamille": "Batho",
     "parti": "Génération écologie",
@@ -311,6 +323,7 @@
   },
   {
     "id": "arthaud",
+    "dataGouv": "nathalie-arthaud",
     "nom": "Nathalie Arthaud",
     "nomFamille": "Arthaud",
     "parti": "Lutte ouvrière",
@@ -337,6 +350,7 @@
   },
   {
     "id": "dupont-aignan",
+    "dataGouv": "nicolas-dupont-aignan",
     "nom": "Nicolas Dupont-Aignan",
     "nomFamille": "Dupont-Aignan",
     "parti": "Debout la France",
@@ -363,6 +377,7 @@
   },
   {
     "id": "philippot",
+    "dataGouv": "florian-philippot",
     "nom": "Florian Philippot",
     "nomFamille": "Philippot",
     "parti": "Les Patriotes",
@@ -388,6 +403,7 @@
   },
   {
     "id": "asselineau",
+    "dataGouv": "francois-asselineau",
     "nom": "François Asselineau",
     "nomFamille": "Asselineau",
     "parti": "Union populaire républicaine",
@@ -414,6 +430,7 @@
   },
   {
     "id": "polony",
+    "dataGouv": "natacha-polony",
     "nom": "Natacha Polony",
     "nomFamille": "Polony",
     "parti": "Nous sommes la France",
@@ -439,6 +456,7 @@
   },
   {
     "id": "kazib",
+    "dataGouv": "anasse-kazib",
     "nom": "Anasse Kazib",
     "nomFamille": "Kazib",
     "parti": "Révolution permanente",
@@ -464,6 +482,7 @@
   },
   {
     "id": "labib",
+    "dataGouv": "selma-labib",
     "nom": "Selma Labib",
     "nomFamille": "Labib",
     "parti": "NPA-Révolutionnaires",

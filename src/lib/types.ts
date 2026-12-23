@@ -34,6 +34,8 @@ export interface Axe {
 
 export interface Candidat {
   id: string;
+  /** Identifiant du candidat dans la liste data.gouv.fr (mise à jour automatique des candidatures). */
+  dataGouv?: string;
   nom: string;
   nomFamille: string;
   parti: string;

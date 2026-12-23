@@ -11,6 +11,8 @@
     "preview": "astro preview",
     "test": "vitest run",
     "validate:data": "node scripts/validate-data.mjs",
+    "maj:candidats": "node scripts/maj-candidats.mjs",
+    "maj:votes": "node scripts/maj-votes.mjs",
     "check:publication": "node scripts/check-publication.mjs"
   },
   "dependencies": {

@@ -6,3 +6,7 @@ dist/
 .env
 .dev.vars
 *.log
+rapport-maj.md
+alerte-maj.md
+veille-maj.md
+corps-pr.md

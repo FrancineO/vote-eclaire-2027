@@ -4,9 +4,13 @@ import '@fontsource-variable/plus-jakarta-sans/wght.css';
 import '../styles/app.css';
 import '../styles/couleurs.css';
 import Logo from '../components/Logo.astro';
-import { site } from '../lib/data';
+import { site, statsCandidats } from '../lib/data';
 interface Props { titre?: string }
 const { titre } = Astro.props;
+const messageDemo = site.messageDemo
+  .replace('{integres}', String(statsCandidats.integres))
+  .replace('{declarees}', String(statsCandidats.declarees))
+  .replace('{date}', statsCandidats.date);
 const title = titre ? `${titre} · ${site.nom}` : site.nom;
 const canonique = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '').replace(/\/index$/, '/'), site.url).href;
 const image = new URL(u('/og-image.png'), site.url).href;
@@ -81,7 +85,7 @@ const menu = [
     <nav class="tabs-m" aria-label="Navigation principale">
       {onglets.map(([href, label]) => <a href={u(href)} aria-current={actif(href) ? 'page' : undefined}>{label}</a>)}
     </nav>
-    {site.modeDemo && <div class="banner">{site.messageDemo}</div>}
+    {site.modeDemo && <div class="banner">{messageDemo}</div>}
     <main id="contenu"><slot /></main>
     <footer>
       <p>Cet outil ne donne pas de consigne de vote. Vos réponses restent dans votre navigateur. Les couleurs sont un repère visuel et n'expriment aucune préférence.</p>

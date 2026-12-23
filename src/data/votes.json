@@ -1,5 +1,245 @@
 {
  "scrutins": {
+  "217": {
+   "numero": 217,
+   "date": "2024-10-31",
+   "titre": "Proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l’âge de départ et le nombre d’annuités (première lecture).",
+   "sort": "rejeté",
+   "pour": 119,
+   "contre": 197,
+   "abstention": 18,
+   "groupes": [
+    {
+     "sigle": "RN",
+     "nom": "Rassemblement National",
+     "membres": 125,
+     "pour": 118,
+     "contre": 0,
+     "abstention": 3,
+     "absent": 4
+    },
+    {
+     "sigle": "EPR",
+     "nom": "Ensemble pour la République",
+     "membres": 94,
+     "pour": 0,
+     "contre": 58,
+     "abstention": 0,
+     "absent": 36
+    },
+    {
+     "sigle": "LFI-NFP",
+     "nom": "La France insoumise - Nouveau Front Populaire",
+     "membres": 71,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 0,
+     "absent": 71
+    },
+    {
+     "sigle": "SOC",
+     "nom": "Socialistes et apparentés",
+     "membres": 66,
+     "pour": 1,
+     "contre": 51,
+     "abstention": 0,
+     "absent": 14
+    },
+    {
+     "sigle": "DR",
+     "nom": "Droite Républicaine",
+     "membres": 47,
+     "pour": 0,
+     "contre": 13,
+     "abstention": 0,
+     "absent": 34
+    },
+    {
+     "sigle": "EcoS",
+     "nom": "Écologiste et Social",
+     "membres": 38,
+     "pour": 0,
+     "contre": 26,
+     "abstention": 0,
+     "absent": 12
+    },
+    {
+     "sigle": "Dem",
+     "nom": "Les Démocrates",
+     "membres": 36,
+     "pour": 0,
+     "contre": 17,
+     "abstention": 0,
+     "absent": 19
+    },
+    {
+     "sigle": "HOR",
+     "nom": "Horizons & Indépendants",
+     "membres": 34,
+     "pour": 0,
+     "contre": 19,
+     "abstention": 0,
+     "absent": 15
+    },
+    {
+     "sigle": "LIOT",
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "membres": 23,
+     "pour": 0,
+     "contre": 2,
+     "abstention": 1,
+     "absent": 20
+    },
+    {
+     "sigle": "GDR",
+     "nom": "Gauche Démocrate et Républicaine",
+     "membres": 17,
+     "pour": 0,
+     "contre": 9,
+     "abstention": 0,
+     "absent": 8
+    },
+    {
+     "sigle": "UDR",
+     "nom": "UDR",
+     "membres": 16,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 12,
+     "absent": 4
+    },
+    {
+     "sigle": "NI",
+     "nom": "Non inscrit",
+     "membres": 8,
+     "pour": 0,
+     "contre": 2,
+     "abstention": 2,
+     "absent": 4
+    }
+   ],
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/217"
+  },
+  "881": {
+   "numero": 881,
+   "date": "2025-02-20",
+   "titre": "Proposition de loi instaurant un impôt plancher de 2 % sur le patrimoine des ultra riches (première lecture).",
+   "sort": "adopté",
+   "pour": 116,
+   "contre": 39,
+   "abstention": 31,
+   "groupes": [
+    {
+     "sigle": "RN",
+     "nom": "Rassemblement National",
+     "membres": 124,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 28,
+     "absent": 96
+    },
+    {
+     "sigle": "EPR",
+     "nom": "Ensemble pour la République",
+     "membres": 94,
+     "pour": 0,
+     "contre": 16,
+     "abstention": 0,
+     "absent": 78
+    },
+    {
+     "sigle": "LFI-NFP",
+     "nom": "La France insoumise - Nouveau Front Populaire",
+     "membres": 71,
+     "pour": 37,
+     "contre": 0,
+     "abstention": 0,
+     "absent": 34
+    },
+    {
+     "sigle": "SOC",
+     "nom": "Socialistes et apparentés",
+     "membres": 66,
+     "pour": 36,
+     "contre": 0,
+     "abstention": 0,
+     "absent": 30
+    },
+    {
+     "sigle": "DR",
+     "nom": "Droite Républicaine",
+     "membres": 47,
+     "pour": 0,
+     "contre": 3,
+     "abstention": 0,
+     "absent": 44
+    },
+    {
+     "sigle": "EcoS",
+     "nom": "Écologiste et Social",
+     "membres": 38,
+     "pour": 38,
+     "contre": 0,
+     "abstention": 0,
+     "absent": 0
+    },
+    {
+     "sigle": "Dem",
+     "nom": "Les Démocrates",
+     "membres": 36,
+     "pour": 0,
+     "contre": 9,
+     "abstention": 0,
+     "absent": 27
+    },
+    {
+     "sigle": "HOR",
+     "nom": "Horizons & Indépendants",
+     "membres": 33,
+     "pour": 0,
+     "contre": 7,
+     "abstention": 3,
+     "absent": 23
+    },
+    {
+     "sigle": "LIOT",
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "membres": 23,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 0,
+     "absent": 23
+    },
+    {
+     "sigle": "GDR",
+     "nom": "Gauche Démocrate et Républicaine",
+     "membres": 17,
+     "pour": 5,
+     "contre": 0,
+     "abstention": 0,
+     "absent": 12
+    },
+    {
+     "sigle": "UDR",
+     "nom": "UDR",
+     "membres": 16,
+     "pour": 0,
+     "contre": 4,
+     "abstention": 0,
+     "absent": 12
+    },
+    {
+     "sigle": "NI",
+     "nom": "Non inscrit",
+     "membres": 11,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 0,
+     "absent": 11
+    }
+   ],
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/881"
+  },
   "1308": {
    "numero": 1308,
    "date": "2025-04-08",
@@ -120,151 +360,31 @@
    ],
    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1308"
   },
-  "8431": {
-   "numero": 8431,
-   "date": "2026-07-21",
-   "titre": "Proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte de la commission mixte paritaire).",
+  "1624": {
+   "numero": 1624,
+   "date": "2025-05-13",
+   "titre": "Proposition de loi visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (texte de la commission mixte paritaire).",
    "sort": "adopté",
-   "pour": 279,
-   "contre": 81,
-   "abstention": 66,
+   "pour": 341,
+   "contre": 187,
+   "abstention": 8,
    "groupes": [
     {
      "sigle": "RN",
      "nom": "Rassemblement National",
-     "membres": 122,
-     "pour": 0,
-     "contre": 2,
-     "abstention": 14,
-     "absent": 106
+     "membres": 123,
+     "pour": 119,
+     "contre": 0,
+     "abstention": 0,
+     "absent": 4
     },
     {
      "sigle": "EPR",
      "nom": "Ensemble pour la République",
-     "membres": 91,
-     "pour": 83,
-     "contre": 0,
-     "abstention": 0,
-     "absent": 8
-    },
-    {
-     "sigle": "LFI-NFP",
-     "nom": "La France insoumise - Nouveau Front Populaire",
-     "membres": 71,
-     "pour": 0,
-     "contre": 63,
-     "abstention": 0,
-     "absent": 8
-    },
-    {
-     "sigle": "SOC",
-     "nom": "Socialistes et apparentés",
-     "membres": 68,
-     "pour": 30,
-     "contre": 0,
-     "abstention": 28,
-     "absent": 10
-    },
-    {
-     "sigle": "DR",
-     "nom": "Droite Républicaine",
-     "membres": 48,
-     "pour": 40,
-     "contre": 0,
-     "abstention": 3,
-     "absent": 5
-    },
-    {
-     "sigle": "EcoS",
-     "nom": "Écologiste et Social",
-     "membres": 38,
-     "pour": 19,
-     "contre": 7,
-     "abstention": 7,
-     "absent": 5
-    },
-    {
-     "sigle": "Dem",
-     "nom": "Les Démocrates",
-     "membres": 37,
-     "pour": 32,
+     "membres": 94,
+     "pour": 80,
      "contre": 1,
-     "abstention": 2,
-     "absent": 2
-    },
-    {
-     "sigle": "HOR",
-     "nom": "Horizons & Indépendants",
-     "membres": 35,
-     "pour": 33,
-     "contre": 0,
-     "abstention": 0,
-     "absent": 2
-    },
-    {
-     "sigle": "LIOT",
-     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
-     "membres": 23,
-     "pour": 22,
-     "contre": 0,
-     "abstention": 1,
-     "absent": 0
-    },
-    {
-     "sigle": "UDR",
-     "nom": "Union des droites pour la République",
-     "membres": 17,
-     "pour": 8,
-     "contre": 5,
      "abstention": 4,
-     "absent": 0
-    },
-    {
-     "sigle": "GDR",
-     "nom": "Gauche Démocrate et Républicaine",
-     "membres": 17,
-     "pour": 6,
-     "contre": 3,
-     "abstention": 5,
-     "absent": 3
-    },
-    {
-     "sigle": "NI",
-     "nom": "Non inscrit",
-     "membres": 10,
-     "pour": 6,
-     "contre": 0,
-     "abstention": 2,
-     "absent": 2
-    }
-   ],
-   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8431"
-  },
-  "8427": {
-   "numero": 8427,
-   "date": "2026-07-20",
-   "titre": "l'ensemble du projet de loi d'urgence pour la protection et la souveraineté agricoles (texte de la commission mixte paritaire).",
-   "sort": "adopté",
-   "pour": 296,
-   "contre": 224,
-   "abstention": 41,
-   "groupes": [
-    {
-     "sigle": "RN",
-     "nom": "Rassemblement National",
-     "membres": 122,
-     "pour": 122,
-     "contre": 0,
-     "abstention": 0,
-     "absent": 0
-    },
-    {
-     "sigle": "EPR",
-     "nom": "Ensemble pour la République",
-     "membres": 91,
-     "pour": 51,
-     "contre": 15,
-     "abstention": 16,
      "absent": 9
     },
     {
@@ -272,213 +392,93 @@
      "nom": "La France insoumise - Nouveau Front Populaire",
      "membres": 71,
      "pour": 0,
-     "contre": 71,
+     "contre": 67,
      "abstention": 0,
-     "absent": 0
-    },
-    {
-     "sigle": "SOC",
-     "nom": "Socialistes et apparentés",
-     "membres": 68,
-     "pour": 0,
-     "contre": 66,
-     "abstention": 2,
-     "absent": 0
-    },
-    {
-     "sigle": "DR",
-     "nom": "Droite Républicaine",
-     "membres": 48,
-     "pour": 48,
-     "contre": 0,
-     "abstention": 0,
-     "absent": 0
-    },
-    {
-     "sigle": "EcoS",
-     "nom": "Écologiste et Social",
-     "membres": 38,
-     "pour": 0,
-     "contre": 38,
-     "abstention": 0,
-     "absent": 0
-    },
-    {
-     "sigle": "Dem",
-     "nom": "Les Démocrates",
-     "membres": 37,
-     "pour": 19,
-     "contre": 11,
-     "abstention": 6,
-     "absent": 1
-    },
-    {
-     "sigle": "HOR",
-     "nom": "Horizons & Indépendants",
-     "membres": 35,
-     "pour": 24,
-     "contre": 3,
-     "abstention": 4,
      "absent": 4
-    },
-    {
-     "sigle": "LIOT",
-     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
-     "membres": 23,
-     "pour": 8,
-     "contre": 4,
-     "abstention": 11,
-     "absent": 0
-    },
-    {
-     "sigle": "GDR",
-     "nom": "Gauche Démocrate et Républicaine",
-     "membres": 17,
-     "pour": 0,
-     "contre": 15,
-     "abstention": 0,
-     "absent": 2
-    },
-    {
-     "sigle": "UDR",
-     "nom": "Union des droites pour la République",
-     "membres": 17,
-     "pour": 17,
-     "contre": 0,
-     "abstention": 0,
-     "absent": 0
-    },
-    {
-     "sigle": "NI",
-     "nom": "Non inscrit",
-     "membres": 10,
-     "pour": 7,
-     "contre": 1,
-     "abstention": 2,
-     "absent": 0
-    }
-   ],
-   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8427"
-  },
-  "217": {
-   "numero": 217,
-   "date": "2024-10-31",
-   "titre": "Proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l’âge de départ et le nombre d’annuités (première lecture).",
-   "sort": "rejeté",
-   "pour": 119,
-   "contre": 197,
-   "abstention": 18,
-   "groupes": [
-    {
-     "sigle": "RN",
-     "nom": "Rassemblement National",
-     "membres": 125,
-     "pour": 118,
-     "contre": 0,
-     "abstention": 3,
-     "absent": 4
-    },
-    {
-     "sigle": "EPR",
-     "nom": "Ensemble pour la République",
-     "membres": 94,
-     "pour": 0,
-     "contre": 58,
-     "abstention": 0,
-     "absent": 36
-    },
-    {
-     "sigle": "LFI-NFP",
-     "nom": "La France insoumise - Nouveau Front Populaire",
-     "membres": 71,
-     "pour": 0,
-     "contre": 0,
-     "abstention": 0,
-     "absent": 71
     },
     {
      "sigle": "SOC",
      "nom": "Socialistes et apparentés",
      "membres": 66,
-     "pour": 1,
-     "contre": 51,
+     "pour": 0,
+     "contre": 62,
      "abstention": 0,
-     "absent": 14
+     "absent": 4
     },
     {
      "sigle": "DR",
      "nom": "Droite Républicaine",
-     "membres": 47,
-     "pour": 0,
-     "contre": 13,
+     "membres": 48,
+     "pour": 45,
+     "contre": 0,
      "abstention": 0,
-     "absent": 34
+     "absent": 3
     },
     {
      "sigle": "EcoS",
      "nom": "Écologiste et Social",
      "membres": 38,
      "pour": 0,
-     "contre": 26,
+     "contre": 36,
      "abstention": 0,
-     "absent": 12
+     "absent": 2
     },
     {
      "sigle": "Dem",
      "nom": "Les Démocrates",
      "membres": 36,
-     "pour": 0,
-     "contre": 17,
+     "pour": 31,
+     "contre": 0,
      "abstention": 0,
-     "absent": 19
+     "absent": 5
     },
     {
      "sigle": "HOR",
      "nom": "Horizons & Indépendants",
-     "membres": 34,
-     "pour": 0,
-     "contre": 19,
+     "membres": 33,
+     "pour": 32,
+     "contre": 0,
      "abstention": 0,
-     "absent": 15
+     "absent": 1
     },
     {
      "sigle": "LIOT",
      "nom": "Libertés, Indépendants, Outre-mer et Territoires",
      "membres": 23,
-     "pour": 0,
-     "contre": 2,
-     "abstention": 1,
-     "absent": 20
+     "pour": 14,
+     "contre": 6,
+     "abstention": 3,
+     "absent": 0
     },
     {
      "sigle": "GDR",
      "nom": "Gauche Démocrate et Républicaine",
      "membres": 17,
      "pour": 0,
-     "contre": 9,
+     "contre": 13,
      "abstention": 0,
-     "absent": 8
+     "absent": 4
     },
     {
      "sigle": "UDR",
      "nom": "UDR",
      "membres": 16,
-     "pour": 0,
+     "pour": 16,
      "contre": 0,
-     "abstention": 12,
-     "absent": 4
+     "abstention": 0,
+     "absent": 0
     },
     {
      "sigle": "NI",
      "nom": "Non inscrit",
-     "membres": 8,
-     "pour": 0,
+     "membres": 11,
+     "pour": 4,
      "contre": 2,
-     "abstention": 2,
+     "abstention": 1,
      "absent": 4
     }
    ],
-   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/217"
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1624"
   },
   "4244": {
    "numero": 4244,
@@ -600,95 +600,95 @@
    ],
    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4244"
   },
-  "881": {
-   "numero": 881,
-   "date": "2025-02-20",
-   "titre": "Proposition de loi instaurant un impôt plancher de 2 % sur le patrimoine des ultra riches (première lecture).",
+  "4754": {
+   "numero": 4754,
+   "date": "2025-12-11",
+   "titre": "Proposition de loi visant à garantir un renouvellement automatique des titres de séjour de longue durée (première lecture).",
    "sort": "adopté",
-   "pour": 116,
-   "contre": 39,
-   "abstention": 31,
+   "pour": 98,
+   "contre": 37,
+   "abstention": 2,
    "groupes": [
     {
      "sigle": "RN",
      "nom": "Rassemblement National",
-     "membres": 124,
+     "membres": 123,
      "pour": 0,
-     "contre": 0,
-     "abstention": 28,
-     "absent": 96
+     "contre": 20,
+     "abstention": 0,
+     "absent": 103
     },
     {
      "sigle": "EPR",
      "nom": "Ensemble pour la République",
-     "membres": 94,
+     "membres": 91,
      "pour": 0,
-     "contre": 16,
+     "contre": 9,
      "abstention": 0,
-     "absent": 78
+     "absent": 82
     },
     {
      "sigle": "LFI-NFP",
      "nom": "La France insoumise - Nouveau Front Populaire",
      "membres": 71,
-     "pour": 37,
+     "pour": 29,
      "contre": 0,
      "abstention": 0,
-     "absent": 34
+     "absent": 42
     },
     {
      "sigle": "SOC",
      "nom": "Socialistes et apparentés",
-     "membres": 66,
-     "pour": 36,
+     "membres": 69,
+     "pour": 50,
      "contre": 0,
      "abstention": 0,
-     "absent": 30
+     "absent": 19
     },
     {
      "sigle": "DR",
      "nom": "Droite Républicaine",
-     "membres": 47,
+     "membres": 49,
      "pour": 0,
-     "contre": 3,
+     "contre": 2,
      "abstention": 0,
-     "absent": 44
+     "absent": 47
     },
     {
      "sigle": "EcoS",
      "nom": "Écologiste et Social",
      "membres": 38,
-     "pour": 38,
+     "pour": 14,
      "contre": 0,
      "abstention": 0,
-     "absent": 0
+     "absent": 24
     },
     {
      "sigle": "Dem",
      "nom": "Les Démocrates",
      "membres": 36,
      "pour": 0,
-     "contre": 9,
-     "abstention": 0,
-     "absent": 27
+     "contre": 2,
+     "abstention": 2,
+     "absent": 32
     },
     {
      "sigle": "HOR",
      "nom": "Horizons & Indépendants",
-     "membres": 33,
+     "membres": 34,
      "pour": 0,
-     "contre": 7,
-     "abstention": 3,
-     "absent": 23
+     "contre": 1,
+     "abstention": 0,
+     "absent": 33
     },
     {
      "sigle": "LIOT",
      "nom": "Libertés, Indépendants, Outre-mer et Territoires",
-     "membres": 23,
+     "membres": 22,
      "pour": 0,
      "contre": 0,
      "abstention": 0,
-     "absent": 23
+     "absent": 22
     },
     {
      "sigle": "GDR",
@@ -701,24 +701,24 @@
     },
     {
      "sigle": "UDR",
-     "nom": "UDR",
+     "nom": "Union des droites pour la République",
      "membres": 16,
      "pour": 0,
-     "contre": 4,
+     "contre": 3,
      "abstention": 0,
-     "absent": 12
+     "absent": 13
     },
     {
      "sigle": "NI",
      "nom": "Non inscrit",
-     "membres": 11,
+     "membres": 9,
      "pour": 0,
      "contre": 0,
      "abstention": 0,
-     "absent": 11
+     "absent": 9
     }
    ],
-   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/881"
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4754"
   },
   "7905": {
    "numero": 7905,
@@ -960,245 +960,245 @@
    ],
    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280"
   },
-  "1624": {
-   "numero": 1624,
-   "date": "2025-05-13",
-   "titre": "Proposition de loi visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (texte de la commission mixte paritaire).",
+  "8427": {
+   "numero": 8427,
+   "date": "2026-07-20",
+   "titre": "l'ensemble du projet de loi d'urgence pour la protection et la souveraineté agricoles (texte de la commission mixte paritaire).",
    "sort": "adopté",
-   "pour": 341,
-   "contre": 187,
-   "abstention": 8,
+   "pour": 296,
+   "contre": 224,
+   "abstention": 41,
    "groupes": [
     {
      "sigle": "RN",
      "nom": "Rassemblement National",
-     "membres": 123,
-     "pour": 119,
-     "contre": 0,
-     "abstention": 0,
-     "absent": 4
-    },
-    {
-     "sigle": "EPR",
-     "nom": "Ensemble pour la République",
-     "membres": 94,
-     "pour": 80,
-     "contre": 1,
-     "abstention": 4,
-     "absent": 9
-    },
-    {
-     "sigle": "LFI-NFP",
-     "nom": "La France insoumise - Nouveau Front Populaire",
-     "membres": 71,
-     "pour": 0,
-     "contre": 67,
-     "abstention": 0,
-     "absent": 4
-    },
-    {
-     "sigle": "SOC",
-     "nom": "Socialistes et apparentés",
-     "membres": 66,
-     "pour": 0,
-     "contre": 62,
-     "abstention": 0,
-     "absent": 4
-    },
-    {
-     "sigle": "DR",
-     "nom": "Droite Républicaine",
-     "membres": 48,
-     "pour": 45,
-     "contre": 0,
-     "abstention": 0,
-     "absent": 3
-    },
-    {
-     "sigle": "EcoS",
-     "nom": "Écologiste et Social",
-     "membres": 38,
-     "pour": 0,
-     "contre": 36,
-     "abstention": 0,
-     "absent": 2
-    },
-    {
-     "sigle": "Dem",
-     "nom": "Les Démocrates",
-     "membres": 36,
-     "pour": 31,
-     "contre": 0,
-     "abstention": 0,
-     "absent": 5
-    },
-    {
-     "sigle": "HOR",
-     "nom": "Horizons & Indépendants",
-     "membres": 33,
-     "pour": 32,
-     "contre": 0,
-     "abstention": 0,
-     "absent": 1
-    },
-    {
-     "sigle": "LIOT",
-     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
-     "membres": 23,
-     "pour": 14,
-     "contre": 6,
-     "abstention": 3,
-     "absent": 0
-    },
-    {
-     "sigle": "GDR",
-     "nom": "Gauche Démocrate et Républicaine",
-     "membres": 17,
-     "pour": 0,
-     "contre": 13,
-     "abstention": 0,
-     "absent": 4
-    },
-    {
-     "sigle": "UDR",
-     "nom": "UDR",
-     "membres": 16,
-     "pour": 16,
+     "membres": 122,
+     "pour": 122,
      "contre": 0,
      "abstention": 0,
      "absent": 0
-    },
-    {
-     "sigle": "NI",
-     "nom": "Non inscrit",
-     "membres": 11,
-     "pour": 4,
-     "contre": 2,
-     "abstention": 1,
-     "absent": 4
-    }
-   ],
-   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1624"
-  },
-  "4754": {
-   "numero": 4754,
-   "date": "2025-12-11",
-   "titre": "Proposition de loi visant à garantir un renouvellement automatique des titres de séjour de longue durée (première lecture).",
-   "sort": "adopté",
-   "pour": 98,
-   "contre": 37,
-   "abstention": 2,
-   "groupes": [
-    {
-     "sigle": "RN",
-     "nom": "Rassemblement National",
-     "membres": 123,
-     "pour": 0,
-     "contre": 20,
-     "abstention": 0,
-     "absent": 103
     },
     {
      "sigle": "EPR",
      "nom": "Ensemble pour la République",
      "membres": 91,
-     "pour": 0,
-     "contre": 9,
-     "abstention": 0,
-     "absent": 82
+     "pour": 51,
+     "contre": 15,
+     "abstention": 16,
+     "absent": 9
     },
     {
      "sigle": "LFI-NFP",
      "nom": "La France insoumise - Nouveau Front Populaire",
      "membres": 71,
-     "pour": 29,
-     "contre": 0,
+     "pour": 0,
+     "contre": 71,
      "abstention": 0,
-     "absent": 42
+     "absent": 0
     },
     {
      "sigle": "SOC",
      "nom": "Socialistes et apparentés",
-     "membres": 69,
-     "pour": 50,
-     "contre": 0,
-     "abstention": 0,
-     "absent": 19
+     "membres": 68,
+     "pour": 0,
+     "contre": 66,
+     "abstention": 2,
+     "absent": 0
     },
     {
      "sigle": "DR",
      "nom": "Droite Républicaine",
-     "membres": 49,
-     "pour": 0,
-     "contre": 2,
+     "membres": 48,
+     "pour": 48,
+     "contre": 0,
      "abstention": 0,
-     "absent": 47
+     "absent": 0
     },
     {
      "sigle": "EcoS",
      "nom": "Écologiste et Social",
      "membres": 38,
-     "pour": 14,
-     "contre": 0,
+     "pour": 0,
+     "contre": 38,
      "abstention": 0,
-     "absent": 24
+     "absent": 0
     },
     {
      "sigle": "Dem",
      "nom": "Les Démocrates",
-     "membres": 36,
-     "pour": 0,
-     "contre": 2,
-     "abstention": 2,
-     "absent": 32
+     "membres": 37,
+     "pour": 19,
+     "contre": 11,
+     "abstention": 6,
+     "absent": 1
     },
     {
      "sigle": "HOR",
      "nom": "Horizons & Indépendants",
-     "membres": 34,
-     "pour": 0,
-     "contre": 1,
-     "abstention": 0,
-     "absent": 33
+     "membres": 35,
+     "pour": 24,
+     "contre": 3,
+     "abstention": 4,
+     "absent": 4
     },
     {
      "sigle": "LIOT",
      "nom": "Libertés, Indépendants, Outre-mer et Territoires",
-     "membres": 22,
-     "pour": 0,
-     "contre": 0,
-     "abstention": 0,
-     "absent": 22
+     "membres": 23,
+     "pour": 8,
+     "contre": 4,
+     "abstention": 11,
+     "absent": 0
     },
     {
      "sigle": "GDR",
      "nom": "Gauche Démocrate et Républicaine",
      "membres": 17,
-     "pour": 5,
-     "contre": 0,
+     "pour": 0,
+     "contre": 15,
      "abstention": 0,
-     "absent": 12
+     "absent": 2
     },
     {
      "sigle": "UDR",
      "nom": "Union des droites pour la République",
-     "membres": 16,
-     "pour": 0,
-     "contre": 3,
+     "membres": 17,
+     "pour": 17,
+     "contre": 0,
      "abstention": 0,
-     "absent": 13
+     "absent": 0
     },
     {
      "sigle": "NI",
      "nom": "Non inscrit",
-     "membres": 9,
-     "pour": 0,
-     "contre": 0,
-     "abstention": 0,
-     "absent": 9
+     "membres": 10,
+     "pour": 7,
+     "contre": 1,
+     "abstention": 2,
+     "absent": 0
     }
    ],
-   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4754"
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8427"
+  },
+  "8431": {
+   "numero": 8431,
+   "date": "2026-07-21",
+   "titre": "Proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte de la commission mixte paritaire).",
+   "sort": "adopté",
+   "pour": 279,
+   "contre": 81,
+   "abstention": 66,
+   "groupes": [
+    {
+     "sigle": "RN",
+     "nom": "Rassemblement National",
+     "membres": 122,
+     "pour": 0,
+     "contre": 2,
+     "abstention": 14,
+     "absent": 106
+    },
+    {
+     "sigle": "EPR",
+     "nom": "Ensemble pour la République",
+     "membres": 91,
+     "pour": 83,
+     "contre": 0,
+     "abstention": 0,
+     "absent": 8
+    },
+    {
+     "sigle": "LFI-NFP",
+     "nom": "La France insoumise - Nouveau Front Populaire",
+     "membres": 71,
+     "pour": 0,
+     "contre": 63,
+     "abstention": 0,
+     "absent": 8
+    },
+    {
+     "sigle": "SOC",
+     "nom": "Socialistes et apparentés",
+     "membres": 68,
+     "pour": 30,
+     "contre": 0,
+     "abstention": 28,
+     "absent": 10
+    },
+    {
+     "sigle": "DR",
+     "nom": "Droite Républicaine",
+     "membres": 48,
+     "pour": 40,
+     "contre": 0,
+     "abstention": 3,
+     "absent": 5
+    },
+    {
+     "sigle": "EcoS",
+     "nom": "Écologiste et Social",
+     "membres": 38,
+     "pour": 19,
+     "contre": 7,
+     "abstention": 7,
+     "absent": 5
+    },
+    {
+     "sigle": "Dem",
+     "nom": "Les Démocrates",
+     "membres": 37,
+     "pour": 32,
+     "contre": 1,
+     "abstention": 2,
+     "absent": 2
+    },
+    {
+     "sigle": "HOR",
+     "nom": "Horizons & Indépendants",
+     "membres": 35,
+     "pour": 33,
+     "contre": 0,
+     "abstention": 0,
+     "absent": 2
+    },
+    {
+     "sigle": "LIOT",
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "membres": 23,
+     "pour": 22,
+     "contre": 0,
+     "abstention": 1,
+     "absent": 0
+    },
+    {
+     "sigle": "UDR",
+     "nom": "Union des droites pour la République",
+     "membres": 17,
+     "pour": 8,
+     "contre": 5,
+     "abstention": 4,
+     "absent": 0
+    },
+    {
+     "sigle": "GDR",
+     "nom": "Gauche Démocrate et Républicaine",
+     "membres": 17,
+     "pour": 6,
+     "contre": 3,
+     "abstention": 5,
+     "absent": 3
+    },
+    {
+     "sigle": "NI",
+     "nom": "Non inscrit",
+     "membres": 10,
+     "pour": 6,
+     "contre": 0,
+     "abstention": 2,
+     "absent": 2
+    }
+   ],
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8431"
   }
  },
  "liens": [

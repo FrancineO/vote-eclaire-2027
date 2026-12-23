@@ -1,0 +1,61 @@
+name: Mise à jour des données
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: maj-donnees
+  cancel-in-progress: false
+
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run maj:candidats
+      - run: npm run maj:votes
+      # Les pull requests créées avec GITHUB_TOKEN ne déclenchent pas d'autre workflow : on valide ici.
+      - run: npm run validate:data
+      - run: npm test
+      - name: Rapport
+        run: |
+          touch rapport-maj.md alerte-maj.md veille-maj.md
+          cat rapport-maj.md alerte-maj.md veille-maj.md >> "$GITHUB_STEP_SUMMARY"
+          [ -s rapport-maj.md ] || [ -s alerte-maj.md ] || [ -s veille-maj.md ] || echo "Aucun changement." >> "$GITHUB_STEP_SUMMARY"
+          printf 'Mise à jour automatique des données ouvertes.\n\nLe contrôle des données (`validate:data`) et les tests ont réussi. Les positions des candidats ne sont jamais modifiées automatiquement : relire les changements avant de fusionner.\n' | cat - rapport-maj.md > corps-pr.md
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: maj-donnees
+          delete-branch: true
+          add-paths: src/data/*.json
+          commit-message: 'Mise à jour automatique des données'
+          title: 'Mise à jour automatique des données'
+          body-path: corps-pr.md
+      - name: Alertes
+        run: |
+          set -euo pipefail
+          ouvrir() { # titre, fichier : met à jour l'issue ouverte du même titre, ou en crée une
+            local numero
+            numero=$(gh issue list --state open --json number,title | jq -r --arg t "$1" '.[] | select(.title == $t) | .number' | head -n 1)
+            if [ -n "$numero" ]; then gh issue edit "$numero" --body-file "$2"; else gh issue create --title "$1" --body-file "$2"; fi
+          }
+          if [ -s alerte-maj.md ]; then
+            ouvrir "Candidatures à vérifier (retrait ou clé data.gouv.fr)" alerte-maj.md
+          fi
+          if [ -s veille-maj.md ]; then
+            ouvrir "Nouveaux votes de l'Assemblée à examiner (semaine du $(date +%F))" veille-maj.md
+          fi
