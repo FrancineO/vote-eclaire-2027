@@ -39,13 +39,28 @@ describe('calculerScores', () => {
     expect(a.score).toBeCloseTo((2 * 1 + 0) / 3);
   });
 
-  it('exclut les positions inconnues du seul candidat concerné', () => {
+  it("ne compte pas une position inconnue comme un accord", () => {
     const r: Reponses = { q1: { valeur: -2, important: false }, q2: { valeur: -2, important: false } };
     const [a, b] = calculerScores(['a', 'b'], qs, positions, r);
     expect(b.comparees).toBe(1);
     expect(b.inconnues).toBe(1);
-    expect(b.score).toBe(1);
+    expect(b.score).toBe(0.5);
     expect(a.comparees).toBe(2);
+  });
+
+  it('classe un candidat silencieux derrière un candidat qui partage ses avis', () => {
+    const r: Reponses = { q1: { valeur: 0, important: false }, q2: { valeur: 0, important: false } };
+    const p = [pos('muet', 'q1', null), pos('muet', 'q2', 0), pos('clair', 'q1', 0), pos('clair', 'q2', 0)];
+    const [muet, clair] = calculerScores(['muet', 'clair'], qs, p, r);
+    expect(clair.score).toBe(1);
+    expect(muet.score).toBe(0.5);
+  });
+
+  it('renvoie null si le candidat est inconnu sur toutes les questions répondues', () => {
+    const r: Reponses = { q2: { valeur: 2, important: false } };
+    const [b] = calculerScores(['b'], qs, positions, r);
+    expect(b.score).toBeNull();
+    expect(b.inconnues).toBe(1);
   });
 
   it('renvoie null sans question comparable', () => {

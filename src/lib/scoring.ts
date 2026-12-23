@@ -6,9 +6,9 @@ export interface ScoreCandidat {
   candidat: string;
   /** Proximité entre 0 et 1, ou null si aucune question comparable. */
   score: number | null;
-  /** Nombre de questions prises en compte pour ce candidat. */
+  /** Questions répondues par l'utilisateur et dont la position du candidat est connue. */
   comparees: number;
-  /** Questions répondues par l'utilisateur mais dont la position du candidat est inconnue. */
+  /** Questions répondues par l'utilisateur mais dont la position du candidat est inconnue : elles ne rapportent aucun point. */
   inconnues: number;
 }
 
@@ -27,7 +27,8 @@ function indexerPositions(positions: Position[]): Map<string, Valeur | null> {
 /**
  * Calcule la proximité de l'utilisateur avec chaque candidat.
  * score = Σ poids × accord / Σ poids, avec poids = 2 pour les sujets marqués importants.
- * Les questions passées sont ignorées ; les positions inconnues sont exclues du calcul du seul candidat concerné.
+ * Les questions sans avis sont ignorées. Une position inconnue du candidat ne vaut pas un accord : elle reste au
+ * dénominateur sans rien rapporter, pour qu'un candidat silencieux ne passe pas devant un candidat qui s'est exprimé.
  */
 export function calculerScores(
   candidats: string[],
@@ -46,16 +47,16 @@ export function calculerScores(
       const r = reponses[q.id];
       if (!r || r.valeur === null) continue;
       const pos = index.get(`${candidat}|${q.id}`);
+      const poids = r.important ? 2 : 1;
+      poidsTotal += poids;
       if (pos === null || pos === undefined) {
         inconnues++;
         continue;
       }
-      const poids = r.important ? 2 : 1;
       somme += poids * accord(r.valeur, pos, methode);
-      poidsTotal += poids;
       comparees++;
     }
-    return { candidat, score: poidsTotal > 0 ? somme / poidsTotal : null, comparees, inconnues };
+    return { candidat, score: comparees > 0 ? somme / poidsTotal : null, comparees, inconnues };
   });
 }
 

@@ -165,6 +165,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
             <strong>{cand(s.candidat).nom}</strong>
             <br />
             <span class="muted">{cand(s.candidat).parti}</span>
+            {s.inconnues > 0 && <small class="muted inc">{s.inconnues} position{s.inconnues > 1 ? 's' : ''} inconnue{s.inconnues > 1 ? 's' : ''} : aucun point</small>}
           </div>
         ))}
       </div>
@@ -234,7 +235,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
         {scores.map((s, i) => (
           <div class="rank" data-c={s.candidat}>
             <span class="n">{i + 1}</span>
-            <a class="name" href={u(`/candidats/${s.candidat}`)}>{cand(s.candidat).nom}</a>
+            <span class="name"><a href={u(`/candidats/${s.candidat}`)}>{cand(s.candidat).nom}</a>{s.inconnues > 0 && <small class="muted"> · {s.inconnues} position{s.inconnues > 1 ? 's' : ''} inconnue{s.inconnues > 1 ? 's' : ''}</small>}</span>
             <strong>{pct(s.score) === null ? '—' : `${pct(s.score)} %`}</strong>
             <Barre pct={pct(s.score) ?? 0} c={s.candidat} />
           </div>
