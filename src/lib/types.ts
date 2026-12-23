@@ -13,6 +13,12 @@ export interface Question {
   ordre: number;
   affirmation: string;
   explication: string;
+  /** Reformulation simple de la mesure. */
+  enClair?: string;
+  /** Principal argument en faveur de l'affirmation. */
+  pour?: string;
+  /** Principal argument contre l'affirmation. */
+  contre?: string;
   axe: { id: AxeId; sens: 1 | -1 } | null;
   essentielle?: boolean;
   extra?: boolean;

@@ -340,3 +340,7 @@ a.cand .tag { white-space: normal; overflow: visible; text-overflow: clip; borde
 
 .methode { display: flex; gap: 0.5rem; align-items: center; margin: 0.5rem 0; font-size: 0.9rem; }
 .methode input { width: 1.2rem; height: 1.2rem; accent-color: var(--noir); }
+
+.quest details.info .info-corps { max-height: 42vh; overflow-y: auto; overscroll-behavior: contain; }
+.quest details.info .info-corps p { margin: 0.35rem 0; }
+.quest details.info .info-corps p { font-size: 0.88rem; }

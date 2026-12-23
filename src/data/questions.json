@@ -9,7 +9,10 @@
       "id": "economique",
       "sens": -1
     },
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Remettre un impôt annuel sur l'ensemble du patrimoine des plus riches (immobilier, actions, placements), comme avant 2018.",
+    "pour": "Fait davantage contribuer les plus gros patrimoines et réduit les inégalités.",
+    "contre": "Risque de départ de contribuables et de capitaux ; l'ISF rapportait relativement peu à l'État."
   },
   {
     "id": "q04",
@@ -21,7 +24,10 @@
       "id": "economique",
       "sens": -1
     },
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Permettre de partir à la retraite à 62 ans (ou avant) au lieu de 64 ans, âge prévu par la réforme de 2023.",
+    "pour": "Permet de partir plus tôt, notamment pour les carrières longues et les métiers pénibles.",
+    "contre": "Coûte cher et pèse sur l'équilibre du système, alors que l'on vit plus longtemps."
   },
   {
     "id": "q07",
@@ -30,7 +36,10 @@
     "affirmation": "La France doit construire de nouveaux réacteurs nucléaires.",
     "explication": "Le nucléaire produit environ deux tiers de l'électricité en France. En 2022, l'État a annoncé un programme de construction de six nouveaux réacteurs (EPR2), avec une option pour huit supplémentaires.",
     "axe": null,
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Lancer la construction de nouvelles centrales nucléaires (EPR2) en plus de celles qui existent.",
+    "pour": "Électricité peu carbonée et pilotable, qui limite la dépendance aux énergies fossiles importées.",
+    "contre": "Coût élevé, délais longs, déchets radioactifs et risque d'accident ; certains préfèrent miser sur les énergies renouvelables."
   },
   {
     "id": "q10",
@@ -42,7 +51,10 @@
       "id": "societal",
       "sens": 1
     },
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Délivrer moins de titres de séjour (autorisations de résider en France) aux étrangers.",
+    "pour": "Maîtrise l'immigration et la pression sur les services publics, le logement et l'emploi.",
+    "contre": "Peut priver l'économie de main-d'œuvre, des étudiants et des travailleurs étrangers, et séparer des familles."
   },
   {
     "id": "q13",
@@ -54,7 +66,10 @@
       "id": "societal",
       "sens": -1
     },
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Remplacer certaines courtes peines de prison par des sanctions exécutées hors de prison (travail d'intérêt général, bracelet électronique…).",
+    "pour": "Limite la surpopulation carcérale et peut réduire la récidive ; moins coûteux.",
+    "contre": "Perçu comme moins dissuasif, voire trop clément pour les victimes."
   },
   {
     "id": "q16",
@@ -66,7 +81,10 @@
       "id": "economique",
       "sens": -1
     },
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Imposer à de jeunes médecins de s'installer quelques années dans un territoire qui manque de médecins, au lieu de choisir librement.",
+    "pour": "Lutte contre les déserts médicaux, les incitations financières ayant montré leurs limites.",
+    "contre": "Atteinte à la liberté d'installation ; risque de décourager les vocations."
   },
   {
     "id": "q19",
@@ -75,7 +93,10 @@
     "affirmation": "L'accès aux réseaux sociaux doit être interdit aux moins de 15 ans.",
     "explication": "Les réseaux sociaux fixent en principe un âge minimum de 13 ans, difficile à contrôler. Plusieurs pays, dont l'Australie, ont adopté une interdiction pour les mineurs ; en France, un texte en ce sens a été débattu au Parlement.",
     "axe": null,
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Interdire aux moins de 15 ans d'avoir un compte sur des réseaux comme TikTok ou Instagram.",
+    "pour": "Protège les jeunes du harcèlement, des contenus violents et de l'addiction aux écrans.",
+    "contre": "Difficile à faire respecter (vérification de l'âge), atteinte à la vie privée et au rôle des parents."
   },
   {
     "id": "q22",
@@ -84,7 +105,10 @@
     "affirmation": "La France doit pouvoir s'affranchir des règles européennes lorsqu'elles vont contre ses intérêts nationaux.",
     "explication": "En adhérant à l'Union européenne, la France s'est engagée à appliquer le droit européen, qui prime sur les lois nationales. Un État qui ne le respecte pas peut être condamné par la Cour de justice de l'UE.",
     "axe": null,
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Permettre à la France de ne pas appliquer une règle européenne lorsqu'elle estime qu'elle nuit à ses intérêts.",
+    "pour": "Redonne à la France la maîtrise de ses décisions.",
+    "contre": "Fragilise la cohérence de l'UE et expose à des sanctions."
   },
   {
     "id": "q25",
@@ -93,7 +117,10 @@
     "affirmation": "Il faut instaurer le référendum d'initiative citoyenne (RIC).",
     "explication": "Le RIC permettrait à des citoyens de déclencher un référendum en réunissant un nombre de signatures. Aujourd'hui, le référendum d'initiative partagée (RIP) exige le soutien d'un cinquième des parlementaires et d'un dixième des électeurs ; il n'a jamais abouti.",
     "axe": null,
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Permettre aux citoyens, en réunissant assez de signatures, de proposer une loi ou d'en abroger une par référendum.",
+    "pour": "Donne la parole aux citoyens entre deux élections.",
+    "contre": "Risque de décisions dictées par l'émotion ou de remise en cause des droits des minorités."
   },
   {
     "id": "q28",
@@ -105,7 +132,10 @@
       "id": "societal",
       "sens": -1
     },
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Permettre à un médecin d'aider un malade en fin de vie, à sa demande, à mourir (médicament ou injection), sous conditions.",
+    "pour": "Respecte la liberté de choisir sa fin de vie face à une souffrance insupportable.",
+    "contre": "Risque de pressions sur les personnes vulnérables ; enjeux éthiques sur le rôle du soignant."
   },
   {
     "id": "q31",
@@ -117,7 +147,10 @@
       "id": "economique",
       "sens": -1
     },
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Fixer par la loi un loyer maximum au m² dans les zones où les logements sont chers.",
+    "pour": "Limite la hausse des loyers et aide les locataires.",
+    "contre": "Peut décourager les propriétaires d'investir et réduire l'offre de logements."
   },
   {
     "id": "q02",
@@ -128,7 +161,10 @@
     "axe": {
       "id": "economique",
       "sens": 1
-    }
+    },
+    "enClair": "Supprimer des postes dans la fonction publique (État, collectivités, hôpitaux) pour baisser les dépenses.",
+    "pour": "La dépense publique est parmi les plus élevées d'Europe ; réduire les effectifs permettrait de baisser le déficit ou les impôts.",
+    "contre": "Risque de dégrader les services publics (santé, école, sécurité), déjà sous tension."
   },
   {
     "id": "q05",
@@ -139,7 +175,10 @@
     "axe": {
       "id": "economique",
       "sens": -1
-    }
+    },
+    "enClair": "Augmenter le salaire minimum plus vite que ne le prévoit la hausse automatique liée aux prix.",
+    "pour": "Améliore le pouvoir d'achat des salariés les moins bien payés.",
+    "contre": "Renchérit le coût du travail, ce qui peut freiner l'embauche dans les petites entreprises."
   },
   {
     "id": "q08",
@@ -148,7 +187,10 @@
     "affirmation": "Il faut taxer davantage le transport aérien (kérosène, billets d'avion).",
     "explication": "Le kérosène des vols internationaux n'est pas taxé, en vertu d'accords internationaux. Une taxe sur les billets d'avion existe en France ; elle a été augmentée en 2025.",
     "axe": null,
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Faire payer davantage de taxes aux compagnies aériennes et aux passagers, l'avion étant très émetteur de CO₂.",
+    "pour": "Réduit les émissions et corrige l'avantage fiscal de l'avion sur le train.",
+    "contre": "Renchérit les voyages et pèse sur les compagnies, le tourisme et les territoires enclavés."
   },
   {
     "id": "q11",
@@ -159,7 +201,10 @@
     "axe": {
       "id": "societal",
       "sens": -1
-    }
+    },
+    "enClair": "Permettre à des étrangers hors UE qui vivent légalement en France de voter pour élire leur maire et leur conseil municipal.",
+    "pour": "Ils vivent, travaillent et paient des impôts dans la commune ; cela favorise leur intégration.",
+    "contre": "Le vote est lié à la citoyenneté et à la nationalité ; l'ouvrir en changerait le sens."
   },
   {
     "id": "q14",
@@ -170,7 +215,10 @@
     "axe": {
       "id": "societal",
       "sens": -1
-    }
+    },
+    "enClair": "Autoriser l'achat et la consommation de cannabis, vendu sous le contrôle de l'État, au lieu de l'interdire.",
+    "pour": "Assèche le trafic, libère du temps de police et permet de contrôler les produits et de financer la prévention.",
+    "contre": "Risques pour la santé (dépendance, santé mentale) et banalisation chez les jeunes."
   },
   {
     "id": "q18",
@@ -181,7 +229,10 @@
     "axe": {
       "id": "societal",
       "sens": -1
-    }
+    },
+    "enClair": "L'AME est une couverture santé pour les étrangers en situation irrégulière. La maintenir, c'est la conserver sans la restreindre.",
+    "pour": "Soigner tout le monde protège la santé publique (épidémies) et évite des urgences plus coûteuses.",
+    "contre": "Coût pour l'État et risque d'attirer des migrants ; certains veulent la limiter aux soins urgents."
   },
   {
     "id": "q20",
@@ -189,7 +240,10 @@
     "ordre": 18,
     "affirmation": "Le financement public des écoles privées sous contrat doit être réduit.",
     "explication": "Environ 17 % des élèves sont scolarisés dans le privé sous contrat, très majoritairement catholique. L'État y rémunère les enseignants en échange du respect des programmes nationaux.",
-    "axe": null
+    "axe": null,
+    "enClair": "Verser moins d'argent public aux écoles privées (en majorité catholiques) qui ont un contrat avec l'État.",
+    "pour": "Renforce l'école publique et la mixité sociale ; principe de laïcité.",
+    "contre": "Les écoles privées sous contrat assurent aussi une mission de service public ; liberté de choix des familles."
   },
   {
     "id": "q23",
@@ -198,7 +252,10 @@
     "affirmation": "La France doit continuer à livrer des armes à l'Ukraine.",
     "explication": "Depuis l'invasion russe de février 2022, la France fournit à l'Ukraine une aide militaire (canons, missiles, véhicules, formation) ainsi qu'une aide humanitaire et financière.",
     "axe": null,
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Poursuivre l'envoi de matériel militaire (canons, missiles…) et d'aide à l'Ukraine, attaquée par la Russie.",
+    "pour": "Soutient un pays agressé et protège la sécurité de l'Europe.",
+    "contre": "Coût et risque d'escalade avec la Russie ; certains privilégient la négociation."
   },
   {
     "id": "q26",
@@ -206,7 +263,10 @@
     "ordre": 20,
     "affirmation": "Les députés doivent être élus à la proportionnelle.",
     "explication": "Les députés sont élus au scrutin majoritaire à deux tours, circonscription par circonscription. Avec la proportionnelle, les sièges seraient répartis selon le pourcentage de voix obtenu par chaque liste.",
-    "axe": null
+    "axe": null,
+    "enClair": "Répartir les sièges à l'Assemblée selon le pourcentage de voix de chaque parti, au lieu d'un élu par circonscription.",
+    "pour": "Représente plus fidèlement tous les courants d'opinion.",
+    "contre": "Peut rendre les majorités plus difficiles à former et affaiblir le lien avec une circonscription."
   },
   {
     "id": "q29",
@@ -217,7 +277,10 @@
     "axe": {
       "id": "societal",
       "sens": 1
-    }
+    },
+    "enClair": "Interdire aux parents qui accompagnent une sortie scolaire de porter un voile ou un autre signe religieux visible.",
+    "pour": "Prolonge la neutralité de l'école laïque.",
+    "contre": "Un parent accompagnateur n'est pas un agent public ; risque de stigmatiser certaines mères."
   },
   {
     "id": "q03",
@@ -228,7 +291,10 @@
     "axe": {
       "id": "economique",
       "sens": 1
-    }
+    },
+    "enClair": "Baisser les « charges patronales » : la part du coût d'un salaire que l'employeur verse à la Sécurité sociale.",
+    "pour": "Réduit le coût du travail, ce qui favorise l'embauche et la compétitivité.",
+    "contre": "Réduit les recettes de la Sécurité sociale, qu'il faut compenser par l'impôt ou des économies ; l'effet sur l'emploi est débattu."
   },
   {
     "id": "q06",
@@ -240,7 +306,10 @@
       "id": "economique",
       "sens": 1
     },
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Au-delà de 35 heures par semaine, les heures sont des heures supplémentaires, mieux payées. Supprimer ou relever ce seuil laisserait employeurs et salariés convenir d'une durée plus longue.",
+    "pour": "Plus de souplesse pour les entreprises et possibilité de gagner plus en travaillant plus.",
+    "contre": "Risque de pression sur les salariés et de recul d'une protection collective."
   },
   {
     "id": "q09",
@@ -251,7 +320,10 @@
     "axe": {
       "id": "economique",
       "sens": 1
-    }
+    },
+    "enClair": "Assouplir les règles (pesticides, eau, haies, jachères) que doivent suivre les agriculteurs.",
+    "pour": "Réduit les contraintes et les coûts face à la concurrence de pays aux règles moins strictes.",
+    "contre": "Peut affaiblir la protection de l'eau, de la biodiversité et de la santé."
   },
   {
     "id": "q12",
@@ -263,7 +335,10 @@
       "id": "societal",
       "sens": 1
     },
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Aujourd'hui, un enfant né en France de parents étrangers peut devenir français sous conditions. Restreindre ou supprimer ce droit rendrait l'accès à la nationalité plus difficile.",
+    "pour": "La nationalité doit se mériter ou venir de la filiation ; limite les effets sur l'immigration.",
+    "contre": "Des enfants nés et élevés en France ne seraient pas français ; remise en cause d'une tradition républicaine."
   },
   {
     "id": "q15",
@@ -274,7 +349,10 @@
     "axe": {
       "id": "societal",
       "sens": 1
-    }
+    },
+    "enClair": "Utiliser des caméras capables d'identifier automatiquement des personnes dans la rue grâce à leur visage.",
+    "pour": "Aide à retrouver des suspects et à prévenir des attentats.",
+    "contre": "Risque d'atteinte aux libertés et à la vie privée, surveillance de masse et erreurs d'identification."
   },
   {
     "id": "q24",
@@ -282,7 +360,10 @@
     "ordre": 27,
     "affirmation": "Il faut créer une armée européenne commune.",
     "explication": "La défense reste une compétence nationale. L'UE finance des projets communs d'armement et dispose de petites forces de réaction rapide, mais pas d'une armée commune.",
-    "axe": null
+    "axe": null,
+    "enClair": "Mettre en place une armée européenne unique, sous commandement commun, à côté ou à la place des armées nationales.",
+    "pour": "Renforce l'autonomie de l'Europe et mutualise les coûts.",
+    "contre": "Perte de souveraineté nationale sur la défense ; difficulté de décider à 27."
   },
   {
     "id": "q30",
@@ -293,7 +374,10 @@
     "axe": {
       "id": "societal",
       "sens": 1
-    }
+    },
+    "enClair": "Imposer à tous les jeunes une période de service obligatoire (militaire ou civique).",
+    "pour": "Renforce la cohésion nationale et le lien entre l'armée et la nation.",
+    "contre": "Coût et difficultés d'organisation ; atteinte à la liberté individuelle."
   },
   {
     "id": "q32",
@@ -304,7 +388,10 @@
     "axe": {
       "id": "economique",
       "sens": 1
-    }
+    },
+    "enClair": "Réduire le déficit en baissant d'abord les dépenses publiques, plutôt qu'en augmentant les impôts.",
+    "pour": "Moins d'impôts pèsent sur la croissance ; la dépense publique est déjà très élevée.",
+    "contre": "Les coupes frappent les services publics et les aides ; d'autres préfèrent taxer davantage les plus aisés."
   },
   {
     "id": "q38",
@@ -315,7 +402,10 @@
     "axe": {
       "id": "societal",
       "sens": -1
-    }
+    },
+    "enClair": "Donner un titre de séjour à des personnes sans papiers installées depuis plusieurs années et qui travaillent.",
+    "pour": "Reconnaît leur contribution et lutte contre le travail illégal.",
+    "contre": "Peut encourager l'immigration irrégulière (« appel d'air »)."
   },
   {
     "id": "q34",
@@ -327,7 +417,10 @@
       "id": "societal",
       "sens": 1
     },
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Appliquer aux jeunes de 16 à 18 ans auteurs de délits graves les mêmes peines qu'aux adultes (supprimer l'« excuse de minorité »).",
+    "pour": "Dissuade et sanctionne plus fermement.",
+    "contre": "Les jeunes sont plus facilement réinsérables ; la justice des mineurs est jugée plus efficace contre la récidive."
   },
   {
     "id": "q33",
@@ -335,7 +428,10 @@
     "ordre": 32,
     "affirmation": "La France doit s'opposer aux accords de libre-échange comme celui avec les pays du Mercosur.",
     "explication": "Les accords de libre-échange suppriment des droits de douane entre l'Union européenne et d'autres pays. L'accord avec le Mercosur (Amérique du Sud), négocié depuis plus de vingt ans, est contesté notamment par une partie des agriculteurs français.",
-    "axe": null
+    "axe": null,
+    "enClair": "Refuser les traités qui suppriment les droits de douane avec d'autres pays (par exemple le Mercosur).",
+    "pour": "Protège agriculteurs et industries européens d'une concurrence moins encadrée.",
+    "contre": "Prive les exportateurs de débouchés et renchérit certains produits."
   },
   {
     "id": "q40",
@@ -347,7 +443,10 @@
       "id": "economique",
       "sens": -1
     },
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Augmenter les sanctions pour les entreprises qui paient moins les femmes que les hommes à poste équivalent.",
+    "pour": "Réduit des inégalités persistantes.",
+    "contre": "Charge administrative pour les entreprises ; une partie de l'écart vient d'autres facteurs (temps partiel, métiers)."
   },
   {
     "id": "q42",
@@ -359,7 +458,10 @@
       "id": "economique",
       "sens": -1
     },
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Taxe annuelle de 2 % sur tout le patrimoine (actions et entreprises comprises) des personnes qui possèdent plus de 100 millions d'euros.",
+    "pour": "Les très grandes fortunes paient proportionnellement moins d'impôt que les autres ; cela rapporterait des recettes.",
+    "contre": "Risque de départ des fortunes et de fragilisation des entreprises ; difficulté d'évaluer les actifs."
   },
   {
     "id": "q39",
@@ -370,7 +472,10 @@
     "axe": {
       "id": "societal",
       "sens": 1
-    }
+    },
+    "enClair": "Renvoyer dans leur pays les étrangers condamnés pour un délit grave, y compris ceux installés depuis longtemps.",
+    "pour": "Protège la société et sanctionne ceux qui enfreignent la loi.",
+    "contre": "Peut séparer des familles et renvoyer des personnes dont les attaches sont en France ; limites fixées par le droit européen."
   },
   {
     "id": "q35",
@@ -379,7 +484,10 @@
     "affirmation": "La France doit porter son budget de la défense à 3 % de sa richesse nationale (PIB).",
     "explication": "Le budget de la défense représente environ 2 % du PIB. Les pays de l'OTAN se sont engagés à consacrer progressivement des montants nettement plus élevés à la défense dans les années à venir.",
     "axe": null,
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Passer de 2 % à 3 % du PIB pour la défense, soit environ 30 milliards d'euros de plus par an.",
+    "pour": "Renforce l'armée face aux menaces et à la guerre en Ukraine.",
+    "contre": "Coût important, à financer par des impôts, de la dette ou des coupes dans d'autres budgets."
   },
   {
     "id": "q41",
@@ -391,7 +499,10 @@
       "id": "societal",
       "sens": -1
     },
-    "essentielle": true
+    "essentielle": true,
+    "enClair": "Permettre de changer la mention du sexe sur les papiers d'identité par simple déclaration, sans devoir prouver un traitement médical.",
+    "pour": "Respecte l'identité des personnes trans et simplifie la procédure.",
+    "contre": "Inquiétudes sur la protection des mineurs et des espaces réservés aux femmes ; certains veulent garder des critères médicaux."
   },
   {
     "id": "q43",
@@ -402,7 +513,10 @@
     "axe": {
       "id": "economique",
       "sens": 1
-    }
+    },
+    "enClair": "Réduire ou supprimer l'impôt payé lorsqu'on reçoit un héritage.",
+    "pour": "Un patrimoine déjà taxé ne devrait pas l'être une seconde fois ; facilite la transmission familiale.",
+    "contre": "Aggrave les inégalités de patrimoine et réduit les recettes de l'État."
   },
   {
     "id": "q36",
@@ -410,7 +524,10 @@
     "ordre": 39,
     "affirmation": "La France doit suspendre ses ventes d'armes à Israël tant que la guerre à Gaza se poursuit.",
     "explication": "La France exporte du matériel militaire sous licence de l'État. Plusieurs pays ont restreint leurs ventes d'armes à Israël depuis le début de la guerre à Gaza, en octobre 2023 ; d'autres, dont la France, les ont maintenues sous conditions, en excluant les armes pouvant être utilisées contre des civils.",
-    "axe": null
+    "axe": null,
+    "enClair": "Interdire provisoirement l'exportation d'armes françaises vers Israël tant que la guerre à Gaza dure.",
+    "pour": "Évite toute complicité dans d'éventuelles violations du droit humanitaire.",
+    "contre": "Israël est un partenaire ; décision qui pénalise les industriels et la relation bilatérale."
   },
   {
     "id": "q37",
@@ -418,19 +535,25 @@
     "ordre": 40,
     "affirmation": "La France doit quitter le commandement intégré de l'OTAN.",
     "explication": "La France a quitté le commandement intégré de l'OTAN en 1966 et l'a réintégré en 2009, tout en restant hors du groupe des plans nucléaires. Elle reste membre de l'alliance.",
-    "axe": null
+    "axe": null,
+    "enClair": "Se retirer du commandement militaire commun de l'OTAN, tout en restant membre de l'alliance.",
+    "pour": "Retrouve une indépendance de décision militaire.",
+    "contre": "Affaiblit l'influence française dans l'alliance et la coordination avec ses alliés."
   },
   {
     "id": "q44",
     "theme": "economie",
     "ordre": 101,
-    "affirmation": "L'État doit reprendre le contrôle des autoroutes et d'autres entreprises jugées stratégiques.",
+    "affirmation": "L'État doit nationaliser les autoroutes et d'autres entreprises stratégiques (énergie, transports).",
     "explication": "Les sociétés d'autoroutes ont été privatisées en 2006. L'idée est de reprendre leur contrôle, ainsi que celui d'autres entreprises stratégiques (énergie, transports).",
     "axe": {
       "id": "economique",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Nationaliser, c'est faire racheter par l'État des entreprises privées. Ici : les autoroutes (privatisées en 2006) et d'autres entreprises stratégiques (énergie, transports).",
+    "pour": "Les profits reviendraient à l'État et les péages seraient maîtrisés.",
+    "contre": "Rachat très coûteux ; la gestion publique n'est pas toujours plus efficace."
   },
   {
     "id": "q45",
@@ -442,7 +565,10 @@
       "id": "economique",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Baisser la taxe sur les achats (TVA) pour les produits de base (alimentation, énergie, hygiène).",
+    "pour": "Aide les ménages modestes à faire face à l'inflation.",
+    "contre": "Coûte cher à l'État ; la baisse n'est pas toujours répercutée sur les prix."
   },
   {
     "id": "q46",
@@ -454,7 +580,10 @@
       "id": "economique",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Inscrire dans la Constitution l'obligation de ne pas dépenser plus que ce que l'État reçoit.",
+    "pour": "Stabilise la dette et protège les générations futures.",
+    "contre": "Rigide en cas de crise (récession, pandémie) ; limite les choix des futurs gouvernements."
   },
   {
     "id": "q47",
@@ -466,7 +595,10 @@
       "id": "economique",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Exiger des entreprises qui reçoivent de l'argent public qu'elles s'engagent à préserver l'emploi et à réduire leur impact écologique.",
+    "pour": "Garantit que l'argent public profite à la collectivité.",
+    "contre": "Complexité administrative et risque de freiner les entreprises."
   },
   {
     "id": "q48",
@@ -478,7 +610,10 @@
       "id": "economique",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Réduire la durée pendant laquelle un chômeur peut toucher son allocation.",
+    "pour": "Encourage le retour à l'emploi et réduit les dépenses.",
+    "contre": "Fragilise les chômeurs, surtout quand l'emploi manque."
   },
   {
     "id": "q49",
@@ -490,7 +625,10 @@
       "id": "economique",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Exiger une contrepartie (travail, formation, insertion) pour toucher le revenu minimum, le RSA.",
+    "pour": "Favorise le retour à l'emploi et l'équité avec ceux qui travaillent.",
+    "contre": "Les obstacles sont souvent sociaux (logement, santé) ; risque de sanctionner les plus fragiles."
   },
   {
     "id": "q50",
@@ -502,7 +640,10 @@
       "id": "economique",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Faire siéger des représentants des salariés dans les décisions stratégiques de l'entreprise, comme en Allemagne.",
+    "pour": "Associe ceux qui font vivre l'entreprise et améliore le dialogue social.",
+    "contre": "Peut ralentir les décisions et réduire la liberté des dirigeants et des actionnaires."
   },
   {
     "id": "q51",
@@ -514,7 +655,10 @@
       "id": "economique",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Permettre à plus de commerces d'ouvrir le dimanche.",
+    "pour": "Plus de choix pour les consommateurs et de revenus pour les salariés volontaires.",
+    "contre": "Perturbe la vie familiale ; le volontariat peut devenir une pression ; pèse sur les petits commerces."
   },
   {
     "id": "q52",
@@ -526,7 +670,10 @@
       "id": "economique",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Garantir qu'un minimum de trains, de bus, etc. circule les jours de grève.",
+    "pour": "Protège les usagers qui doivent se déplacer.",
+    "contre": "Affaiblit l'effet du droit de grève."
   },
   {
     "id": "q53",
@@ -538,7 +685,10 @@
       "id": "economique",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Fixer un écart maximal entre le salaire le plus élevé et le plus bas d'une entreprise (par exemple de 1 à 20).",
+    "pour": "Réduit les inégalités à l'intérieur de l'entreprise.",
+    "contre": "Atteinte à la liberté de fixer les salaires ; risque de départ des talents ou des sièges."
   },
   {
     "id": "q54",
@@ -547,7 +697,10 @@
     "affirmation": "La France doit maintenir l'interdiction de vendre des voitures thermiques neuves en 2035.",
     "explication": "L'Union européenne a voté en 2023 la fin de la vente de voitures neuves à moteur thermique en 2035, avec une clause de revoyure.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Interdire de vendre des voitures neuves à essence ou diesel dans l'UE à partir de 2035.",
+    "pour": "Réduit les émissions de CO₂ du transport.",
+    "contre": "Les voitures électriques restent chères ; menace sur des emplois dans l'automobile."
   },
   {
     "id": "q55",
@@ -556,7 +709,10 @@
     "affirmation": "Les zones à faibles émissions (ZFE), qui restreignent la circulation des véhicules polluants, doivent être supprimées.",
     "explication": "Les ZFE limitent la circulation des véhicules les plus polluants dans les grandes agglomérations. Leur suppression a fait l'objet de débats et de votes à l'Assemblée en 2025.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Les ZFE sont des zones de grandes villes où les véhicules les plus polluants ne peuvent plus circuler. Les supprimer lèverait ces restrictions.",
+    "pour": "Elles excluent surtout les ménages modestes, qui ne peuvent pas changer de voiture.",
+    "contre": "Elles réduisent la pollution de l'air et ses effets sur la santé."
   },
   {
     "id": "q56",
@@ -568,7 +724,10 @@
       "id": "economique",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Aider financièrement les propriétaires à isoler leur logement pour réduire la consommation d'énergie, quitte à creuser le déficit.",
+    "pour": "Réduit les factures, les émissions et la précarité énergétique.",
+    "contre": "Coût élevé pour les finances publiques."
   },
   {
     "id": "q57",
@@ -577,7 +736,10 @@
     "affirmation": "Les énergies renouvelables (éolien, solaire) doivent être développées plus vite, y compris en limitant les recours contre les projets.",
     "explication": "Les projets éoliens et solaires font l'objet de nombreux recours en justice, qui allongent leurs délais de réalisation.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Accélérer l'installation d'éoliennes et de panneaux solaires, y compris en limitant les possibilités de contester les projets en justice.",
+    "pour": "Atteint plus vite les objectifs climatiques et de sécurité énergétique.",
+    "contre": "Réduit la participation locale et peut nuire aux paysages."
   },
   {
     "id": "q58",
@@ -586,7 +748,10 @@
     "affirmation": "L'Europe doit instaurer une taxe carbone aux frontières sur les produits importés.",
     "explication": "Le mécanisme d'ajustement carbone aux frontières (MACF) de l'Union européenne fait payer un prix carbone à certaines importations (acier, ciment, engrais…).",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Faire payer aux produits importés un coût carbone équivalent à celui supporté par les producteurs européens.",
+    "pour": "Évite de désavantager les industries européennes et incite les autres pays à réduire leurs émissions.",
+    "contre": "Renchérit les importations et peut provoquer des représailles commerciales."
   },
   {
     "id": "q59",
@@ -595,7 +760,10 @@
     "affirmation": "Les pesticides les plus dangereux doivent être interdits, même sans alternative disponible pour les agriculteurs.",
     "explication": "Certains pesticides interdits en France restent autorisés ailleurs, d'autres sont encore utilisés faute d'alternative. Le débat a été vif lors de l'examen de la loi Duplomb en 2025.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Interdire certains produits chimiques de l'agriculture même s'il n'existe pas encore de solution de remplacement.",
+    "pour": "Protège la santé et l'environnement.",
+    "contre": "Fragilise des agriculteurs face à la concurrence étrangère et peut faire baisser des rendements."
   },
   {
     "id": "q60",
@@ -604,7 +772,10 @@
     "affirmation": "Les pouvoirs publics doivent encourager la baisse de la consommation de viande (cantines, information, fiscalité).",
     "explication": "Les cantines scolaires proposent déjà un menu végétarien par semaine. Réduire la consommation de viande est un levier de baisse des émissions de gaz à effet de serre.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Inciter à manger moins de viande (menus végétariens, information, taxes).",
+    "pour": "Réduit les émissions et peut améliorer la santé.",
+    "contre": "Interfère avec les choix individuels et pèse sur les éleveurs."
   },
   {
     "id": "q61",
@@ -616,7 +787,10 @@
       "id": "societal",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Autoriser les demandeurs d'asile à travailler plus tôt, sans attendre plusieurs mois.",
+    "pour": "Favorise l'intégration et l'autonomie financière.",
+    "contre": "Pourrait attirer des candidats à l'asile pour des raisons économiques ; concurrence sur l'emploi."
   },
   {
     "id": "q62",
@@ -628,7 +802,10 @@
       "id": "societal",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Ne pas appliquer le pacte européen de 2024 (répartition des migrants entre États, contrôles aux frontières).",
+    "pour": "Garde le contrôle de la politique migratoire à l'État.",
+    "contre": "Prive d'une réponse commune à un enjeu qui dépasse les frontières."
   },
   {
     "id": "q63",
@@ -640,7 +817,10 @@
       "id": "societal",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Rendre plus difficile pour un étranger de faire venir sa famille en France (revenus, logement et durée de séjour exigés).",
+    "pour": "Limite l'immigration familiale, premier motif de séjour.",
+    "contre": "Sépare des familles ; droit à une vie familiale normale."
   },
   {
     "id": "q64",
@@ -652,7 +832,10 @@
       "id": "societal",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Délivrer plus facilement visas et titres de séjour aux étudiants et aux travailleurs qualifiés.",
+    "pour": "Attire des compétences et répond aux besoins de l'économie.",
+    "contre": "Peut priver les pays d'origine de leurs talents et peser sur certains salaires."
   },
   {
     "id": "q65",
@@ -664,7 +847,10 @@
       "id": "societal",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Construire plus de prisons pour qu'il y ait une place par détenu.",
+    "pour": "Met fin à la surpopulation et permet d'exécuter les peines.",
+    "contre": "Coût élevé ; les alternatives à la prison sont jugées plus efficaces contre la récidive."
   },
   {
     "id": "q66",
@@ -676,7 +862,10 @@
       "id": "societal",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Installer beaucoup plus de caméras dans les rues et les lieux publics.",
+    "pour": "Dissuade et aide à élucider les délits.",
+    "contre": "Efficacité discutée, coût élevé, atteinte à la vie privée."
   },
   {
     "id": "q67",
@@ -688,7 +877,10 @@
       "id": "societal",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Élargir les situations où un policier peut tirer sur un automobiliste qui ne s'arrête pas lors d'un contrôle.",
+    "pour": "Protège les policiers et dissuade de fuir.",
+    "contre": "Risque accru de morts évitables lors de contrôles."
   },
   {
     "id": "q68",
@@ -700,7 +892,10 @@
       "id": "societal",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Imposer aux juges une peine minimale lorsqu'une personne récidive.",
+    "pour": "Garantit une réponse ferme à la récidive.",
+    "contre": "Retire une part de liberté d'appréciation au juge ; effet sur la récidive discuté ; aggrave la surpopulation carcérale."
   },
   {
     "id": "q69",
@@ -712,7 +907,10 @@
       "id": "societal",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Faire intervenir des militaires dans le maintien de l'ordre, contre les trafics de drogue ou les émeutes.",
+    "pour": "Renforce les moyens face à des violences très graves.",
+    "contre": "L'armée n'est pas formée au maintien de l'ordre ; risque pour les libertés."
   },
   {
     "id": "q70",
@@ -724,7 +922,10 @@
       "id": "economique",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Interdire ou limiter les tarifs supérieurs au tarif de la Sécurité sociale que facturent certains médecins.",
+    "pour": "Garantit l'accès aux soins sans surcoût.",
+    "contre": "Peut décourager des médecins d'exercer ou de s'installer."
   },
   {
     "id": "q71",
@@ -736,7 +937,10 @@
       "id": "economique",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Augmenter fortement les moyens des hôpitaux publics, y compris avec de nouveaux impôts ou cotisations.",
+    "pour": "Améliore l'accès aux soins et les conditions de travail.",
+    "contre": "Hausse des prélèvements ; l'organisation compte autant que les moyens."
   },
   {
     "id": "q72",
@@ -748,7 +952,10 @@
       "id": "economique",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Faire payer davantage les patients sur les boîtes de médicaments et certains actes.",
+    "pour": "Responsabilise et réduit le déficit de la Sécurité sociale.",
+    "contre": "Pèse sur les malades chroniques et les ménages modestes."
   },
   {
     "id": "q73",
@@ -757,7 +964,10 @@
     "affirmation": "Les médecins diplômés hors Union européenne doivent pouvoir exercer plus facilement en France.",
     "explication": "Des milliers de médecins diplômés hors UE exercent en France, souvent dans les hôpitaux, avec des procédures d'autorisation longues.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Faciliter la reconnaissance en France des diplômes de médecins formés hors de l'UE.",
+    "pour": "Comble des manques de médecins, notamment à l'hôpital.",
+    "contre": "Il faut garantir le même niveau de formation ; peut priver d'autres pays de leurs médecins."
   },
   {
     "id": "q74",
@@ -766,7 +976,10 @@
     "affirmation": "Le tabac et l'alcool doivent être davantage taxés pour des raisons de santé publique.",
     "explication": "Les taxes sur le tabac et l'alcool visent à réduire leur consommation et financent la santé, mais pèsent davantage sur les revenus modestes.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Augmenter les taxes sur le tabac et l'alcool.",
+    "pour": "Réduit la consommation et finance la santé.",
+    "contre": "Frappe surtout les consommateurs modestes et favorise la contrebande."
   },
   {
     "id": "q75",
@@ -775,7 +988,10 @@
     "affirmation": "La vaccination obligatoire doit pouvoir être étendue en cas d'épidémie.",
     "explication": "La vaccination est obligatoire pour onze vaccins de l'enfant. Pendant l'épidémie de Covid-19, l'obligation a été limitée à certains professionnels.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Permettre à l'État de rendre certains vaccins obligatoires pour tous en cas d'épidémie.",
+    "pour": "Protège la population et les plus fragiles lorsque l'épidémie est grave.",
+    "contre": "Atteinte à la liberté individuelle et risque de défiance."
   },
   {
     "id": "q76",
@@ -787,7 +1003,10 @@
       "id": "societal",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Imposer une tenue identique à tous les élèves.",
+    "pour": "Réduit les différences sociales et le harcèlement lié aux vêtements.",
+    "contre": "Coût pour les familles ; efficacité non démontrée ; atteinte à la liberté d'expression."
   },
   {
     "id": "q77",
@@ -799,7 +1018,10 @@
       "id": "societal",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Faire redoubler plus facilement un élève qui n'a pas le niveau.",
+    "pour": "Évite de passer en classe supérieure sans les bases.",
+    "contre": "Les études montrent peu d'effet positif, pour un coût important."
   },
   {
     "id": "q78",
@@ -811,7 +1033,10 @@
       "id": "economique",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Augmenter fortement le salaire des professeurs.",
+    "pour": "Rend le métier attractif et réduit les postes vacants.",
+    "contre": "Coût budgétaire important ; l'attractivité dépend aussi des conditions de travail."
   },
   {
     "id": "q79",
@@ -823,7 +1048,10 @@
       "id": "economique",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Supprimer la plateforme sur laquelle les lycéens formulent leurs vœux d'études supérieures et sont sélectionnés.",
+    "pour": "Critiquée pour son manque de transparence et le stress des élèves.",
+    "contre": "Sans elle, il faudrait une autre méthode d'affectation, avec ses propres défauts."
   },
   {
     "id": "q80",
@@ -835,7 +1063,10 @@
       "id": "societal",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Faire payer plus cher l'université aux étudiants venus de pays hors UE.",
+    "pour": "Contribue au financement de l'enseignement supérieur.",
+    "contre": "Réduit l'attractivité et le rayonnement de la France ; différence de traitement."
   },
   {
     "id": "q81",
@@ -847,16 +1078,22 @@
       "id": "societal",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Renforcer les cours sur la vie affective et sexuelle, le respect et la lutte contre les discriminations.",
+    "pour": "Prévient les violences, le harcèlement et les maladies.",
+    "contre": "Certaines familles estiment que c'est à elles d'en décider ; débat sur le contenu."
   },
   {
     "id": "q82",
     "theme": "institutions",
     "ordre": 109,
-    "affirmation": "Le président de la République doit être limité à un seul mandat, plus long.",
+    "affirmation": "Le président de la République doit avoir un seul mandat, non renouvelable, plus long que 5 ans.",
     "explication": "Le mandat présidentiel dure cinq ans depuis 2000. Depuis 2008, il n'est renouvelable qu'une seule fois consécutivement.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Un seul mandat présidentiel, plus long que 5 ans (par exemple 7 ans), sans possibilité de se représenter.",
+    "pour": "Un président qui ne vise pas sa réélection se consacre à l'intérêt général.",
+    "contre": "Moins de sanction par les électeurs : un président peu apprécié ne peut pas être remplacé avant la fin du mandat."
   },
   {
     "id": "q83",
@@ -865,19 +1102,25 @@
     "affirmation": "Le Sénat doit être supprimé ou fusionné avec une autre assemblée.",
     "explication": "Le Sénat compte 348 sénateurs élus au suffrage indirect. Il examine les lois et peut les modifier.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Supprimer la chambre haute du Parlement ou la regrouper avec une autre assemblée.",
+    "pour": "Simplifie l'élaboration des lois et réduit les coûts.",
+    "contre": "Le Sénat offre une deuxième relecture et représente les territoires."
   },
   {
     "id": "q84",
     "theme": "institutions",
     "ordre": 131,
-    "affirmation": "Les pouvoirs du Conseil constitutionnel et des juges doivent être réduits face à la volonté du Parlement et du peuple.",
+    "affirmation": "Le Parlement ou le peuple doit pouvoir avoir le dernier mot face au Conseil constitutionnel et aux juges.",
     "explication": "Le Conseil constitutionnel contrôle la conformité des lois à la Constitution. Ses décisions s'imposent au législateur.",
     "axe": {
       "id": "societal",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Permettre au Parlement ou au peuple (par référendum) d'avoir le dernier mot, même quand le Conseil constitutionnel juge une loi contraire à la Constitution.",
+    "pour": "La volonté des élus ou du peuple devrait primer sur des juges non élus.",
+    "contre": "Les juges protègent les droits fondamentaux et les minorités contre une majorité."
   },
   {
     "id": "q85",
@@ -886,7 +1129,10 @@
     "affirmation": "Le nombre de parlementaires doit être réduit.",
     "explication": "Le Parlement compte 577 députés et 348 sénateurs.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Diminuer le nombre de députés et de sénateurs.",
+    "pour": "Réduit le coût et peut rendre le Parlement plus efficace.",
+    "contre": "Éloigne les élus des citoyens et affaiblit la représentation des territoires."
   },
   {
     "id": "q86",
@@ -895,7 +1141,10 @@
     "affirmation": "Un élu condamné pour corruption ou détournement de fonds doit être inéligible, même si la condamnation fait l'objet d'un appel.",
     "explication": "Une peine d'inéligibilité peut être prononcée avec exécution provisoire, c'est-à-dire appliquée avant que la décision soit définitive.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Un élu condamné en première instance pour corruption ne pourrait plus se présenter aux élections, avant même un jugement définitif.",
+    "pour": "Évite qu'un élu condamné reste en fonction ou se représente.",
+    "contre": "Atteinte à la présomption d'innocence si la condamnation est annulée en appel."
   },
   {
     "id": "q87",
@@ -904,7 +1153,10 @@
     "affirmation": "Les pouvoirs des communes et des régions doivent être élargis (décentralisation).",
     "explication": "Les communes et les régions gèrent déjà de nombreuses compétences : écoles, transports, lycées, aides économiques.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Donner plus de compétences et de budget aux communes et aux régions.",
+    "pour": "Des décisions plus proches du terrain.",
+    "contre": "Risque d'inégalités entre territoires et de complexité."
   },
   {
     "id": "q88",
@@ -916,7 +1168,10 @@
       "id": "economique",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Obliger davantage de communes à construire des logements sociaux (HLM) et sanctionner plus lourdement celles qui ne le font pas.",
+    "pour": "Plus de logements abordables et de mixité sociale.",
+    "contre": "Atteinte à l'autonomie des maires ; coûts pour les communes."
   },
   {
     "id": "q89",
@@ -925,7 +1180,10 @@
     "affirmation": "Les locations touristiques de type Airbnb doivent être plus strictement limitées.",
     "explication": "Une loi de 2024 a restreint les meublés de tourisme (fiscalité, plafond de nuitées en résidence principale, pouvoirs des maires).",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Limiter la location de logements à des touristes (type Airbnb) pour garder des logements pour les habitants.",
+    "pour": "Réduit la tension sur les loyers dans les villes touristiques.",
+    "contre": "Pénalise les propriétaires et le tourisme ; effet limité."
   },
   {
     "id": "q90",
@@ -937,16 +1195,22 @@
       "id": "economique",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Obliger les propriétaires de logements vides à les louer ou à les mettre à disposition pour héberger les sans-abri.",
+    "pour": "Réponse rapide au mal-logement.",
+    "contre": "Atteinte au droit de propriété ; logements vacants souvent inadaptés ou en travaux."
   },
   {
     "id": "q91",
     "theme": "logement",
     "ordre": 144,
-    "affirmation": "La construction de logements doit être facilitée en assouplissant les règles d'urbanisme, y compris environnementales (zéro artificialisation nette).",
+    "affirmation": "Pour construire plus de logements, il faut assouplir les règles d'urbanisme, y compris le « zéro artificialisation nette » (ZAN).",
     "explication": "Le « zéro artificialisation nette » (ZAN) vise à stopper l'étalement urbain d'ici 2050. Il limite la construction sur des terres non bâties.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Le « zéro artificialisation nette » (ZAN) vise à stopper la construction sur des terres agricoles ou naturelles. L'assouplir permettrait de construire plus facilement.",
+    "pour": "Plus de logements dans un contexte de crise du logement.",
+    "contre": "Risque d'étalement urbain et de perte de terres agricoles et de biodiversité."
   },
   {
     "id": "q92",
@@ -958,7 +1222,10 @@
       "id": "societal",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Mettre les ménages français devant les étrangers sur la liste d'attente des logements sociaux (priorité nationale).",
+    "pour": "Priorité aux nationaux pour des logements aidés par la collectivité.",
+    "contre": "Différence de traitement selon la nationalité, difficile à concilier avec le principe d'égalité."
   },
   {
     "id": "q93",
@@ -970,19 +1237,25 @@
       "id": "economique",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Réduire les taxes payées à l'achat d'un logement (frais de notaire) et chaque année par les propriétaires (taxe foncière).",
+    "pour": "Facilite l'accès à la propriété.",
+    "contre": "Réduit les recettes des communes et des départements."
   },
   {
     "id": "q94",
     "theme": "societe",
     "ordre": 110,
-    "affirmation": "Le mariage et l'adoption pour les couples de même sexe, ainsi que la PMA pour toutes, doivent être maintenus.",
+    "affirmation": "Le mariage, l'adoption et la PMA ouverts aux couples de même sexe ne doivent pas être remis en cause.",
     "explication": "Le mariage pour tous est légal depuis 2013 et la PMA pour toutes depuis 2021.",
     "axe": {
       "id": "societal",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Ne pas revenir sur le mariage, l'adoption et la PMA (procréation médicalement assistée) pour les couples de même sexe.",
+    "pour": "Égalité des droits entre les couples.",
+    "contre": "Certains souhaitent restreindre ces droits pour des raisons de filiation ou de convictions."
   },
   {
     "id": "q95",
@@ -994,19 +1267,25 @@
       "id": "societal",
       "sens": -1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "La GPA (gestation pour autrui) : une femme porte un enfant pour un couple. L'autoriser avec des règles strictes.",
+    "pour": "Permet à des couples infertiles d'avoir un enfant sans passer par l'étranger.",
+    "contre": "Risque d'exploitation du corps des femmes ; marchandisation de l'enfant."
   },
   {
     "id": "q96",
     "theme": "societe",
     "ordre": 132,
-    "affirmation": "Le port du voile doit être interdit dans l'espace public.",
+    "affirmation": "Le port du voile islamique doit être interdit dans l'espace public (rue, transports…).",
     "explication": "Depuis 2004, les signes religieux ostensibles sont interdits à l'école publique. Depuis 2010, il est interdit de dissimuler son visage dans l'espace public.",
     "axe": {
       "id": "societal",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Interdire le voile (foulard couvrant les cheveux) dans les lieux publics (rue, transports…), pas seulement à l'école ou dans les administrations.",
+    "pour": "Défend la laïcité et l'égalité entre femmes et hommes.",
+    "contre": "Atteinte à la liberté de religion et d'expression ; stigmatise les musulmanes."
   },
   {
     "id": "q97",
@@ -1018,7 +1297,10 @@
       "id": "societal",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Obliger les réseaux sociaux à vérifier l'identité de chaque utilisateur avant l'inscription.",
+    "pour": "Responsabilise les auteurs d'insultes et de menaces.",
+    "contre": "Atteinte à l'anonymat et à la vie privée ; protection des lanceurs d'alerte."
   },
   {
     "id": "q98",
@@ -1030,7 +1312,10 @@
       "id": "economique",
       "sens": 1
     },
-    "extra": true
+    "extra": true,
+    "enClair": "Vendre France Télévisions et Radio France à des opérateurs privés.",
+    "pour": "Réduit la dépense publique ; indépendance vis-à-vis de l'État.",
+    "contre": "Perte d'un service public d'information et de culture indépendant de la publicité."
   },
   {
     "id": "q99",
@@ -1039,7 +1324,10 @@
     "affirmation": "La France doit sortir de l'euro.",
     "explication": "La France fait partie de la zone euro depuis 1999. La monnaie est gérée par la Banque centrale européenne.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Abandonner l'euro pour revenir à une monnaie nationale (le franc), tout en restant dans l'UE.",
+    "pour": "Retrouve la maîtrise de la monnaie et du taux de change.",
+    "contre": "Risque de dévaluation et de renchérissement de la dette et des importations."
   },
   {
     "id": "q100",
@@ -1048,7 +1336,10 @@
     "affirmation": "La France doit sortir de l'Union européenne.",
     "explication": "Le Royaume-Uni a quitté l'Union européenne en 2020 (Brexit). Une sortie de la France aurait des conséquences économiques et juridiques majeures.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Quitter l'Union européenne par la procédure de sortie, comme le Royaume-Uni (Brexit).",
+    "pour": "Reprend le contrôle des lois, des frontières et du budget.",
+    "contre": "Conséquences économiques lourdes et perte d'accès au marché unique."
   },
   {
     "id": "q101",
@@ -1057,7 +1348,10 @@
     "affirmation": "La France doit partager sa dissuasion nucléaire avec ses partenaires européens.",
     "explication": "La France est la seule puissance nucléaire de l'Union européenne. L'idée d'une dissuasion partagée fait débat.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Faire bénéficier d'autres pays européens de la protection de l'arme nucléaire française.",
+    "pour": "Renforce la sécurité européenne face à la Russie.",
+    "contre": "Risque d'être entraîné dans un conflit ; la décision d'emploi doit rester française."
   },
   {
     "id": "q102",
@@ -1066,7 +1360,10 @@
     "affirmation": "L'Union européenne doit s'élargir à l'Ukraine.",
     "explication": "L'Ukraine est candidate à l'adhésion à l'Union européenne depuis 2022.",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Accepter l'Ukraine comme membre de l'Union européenne.",
+    "pour": "Renforce l'Ukraine et la sécurité de l'Europe.",
+    "contre": "Coût budgétaire et conséquences pour l'agriculture ; l'Ukraine doit remplir les critères d'adhésion."
   },
   {
     "id": "q103",
@@ -1075,6 +1372,9 @@
     "affirmation": "La France doit imposer des sanctions économiques à Israël.",
     "explication": "Plusieurs pays européens ont proposé des mesures contre Israël à la suite de la guerre à Gaza (suspension de l'accord d'association, sanctions ciblées).",
     "axe": null,
-    "extra": true
+    "extra": true,
+    "enClair": "Prendre des sanctions économiques (taxes, restrictions de commerce) contre l'État d'Israël.",
+    "pour": "Fait pression pour mettre fin à la guerre et faire respecter le droit international.",
+    "contre": "Risque d'isoler Israël et de compliquer la diplomatie ; efficacité contestée."
   }
 ]

@@ -104,7 +104,12 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
       <h2 key={`t-${q.id}`} class="slide">{q.affirmation}</h2>
       <details class="info" key={`i-${q.id}`}>
         <summary>ℹ️ En savoir plus</summary>
-        <p>{q.explication}</p>
+        <div class="info-corps">
+          {q.enClair && <p><strong>En clair :</strong> {q.enClair}</p>}
+          {q.pour && <p><strong>Pour :</strong> {q.pour}</p>}
+          {q.contre && <p><strong>Contre :</strong> {q.contre}</p>}
+          <p><strong>Aujourd'hui :</strong> {q.explication}</p>
+        </div>
       </details>
       <div key={`c-${q.id}`} class="choices slide" role="group" aria-label="Votre réponse">
         {VALEURS.map((v, k) => (

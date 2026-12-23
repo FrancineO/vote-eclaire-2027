@@ -7,7 +7,7 @@ const axeDe = (id: string) => questions.filter((q) => q.axe?.id === id);
 <Base titre="Méthodologie">
   <h1>Méthodologie</h1>
   <h2>Sélection des questions</h2>
-  <p>Les {questions.filter((q) => !q.extra).length} affirmations de la version standard portent sur des sujets du débat public, clivants entre les mouvements, formulées sans connotation. Chaque question comporte une explication neutre.</p>
+  <p>Les {questions.filter((q) => !q.extra).length} affirmations de la version standard portent sur des sujets du débat public, clivants entre les mouvements, formulées sans connotation. Chaque question comporte un encadré « En savoir plus » : une reformulation en clair, un argument en faveur, un argument contre et le contexte actuel.</p>
   <p>Une <strong>version courte</strong> de {questions.filter((q) => q.essentielle).length} questions est proposée : elle retient au moins une question par thème, avec les sujets les plus discriminants. Le calcul est identique ; les questions non posées sont simplement ignorées.</p>
   <p>Une version <strong>extra complète</strong> de {questions.length} questions, qui ajoute {questions.filter((q) => q.extra).length} questions sur chaque thème, est aussi disponible pour affiner le résultat. Ses {questions.filter((q) => q.extra).length} questions supplémentaires ne sont pas encore rattachées à des scrutins de l'Assemblée.</p>
   <h2>Choix des candidats</h2>
