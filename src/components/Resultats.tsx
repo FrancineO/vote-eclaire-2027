@@ -14,6 +14,7 @@ import {
 } from '../lib/scoring';
 import { LIBELLES_VALEUR, libelleValeur } from '../lib/data';
 import { lire } from '../lib/storage';
+import { lireGraine, melanger } from '../lib/ordre';
 import PartageSite from './PartageSite';
 import { creerImagePartage } from '../lib/partage';
 import { Barre, Meter } from './ui';
@@ -87,11 +88,20 @@ export default function Resultats({ candidats, questions, positions, themes, seu
     return <p>Aucune réponse enregistrée. <a class="btn" href={u('/questionnaire')}>Répondre au questionnaire</a></p>;
   }
 
-  const scores = trierScores(calculerScores(candidats.map((c) => c.id), questions, positions, reponses, methode));
+  const scores = trierScores(calculerScores(melanger(candidats.map((c) => c.id), lireGraine()), questions, positions, reponses, methode));
   const cand = (id: string) => candidats.find((c) => c.id === id)!;
   const pct = (s: number | null) => (s === null ? null : Math.round(s * 100));
   const repondues = questions.filter((q) => reponses[q.id]?.valeur != null);
   const podium = scores.slice(0, 3);
+  const ecartTop3 = Math.round(((podium[0].score ?? 0) - (podium[2]?.score ?? 0)) * 100);
+  const restantesStandard = questions.filter((q) => !q.extra && !reponses[q.id]).length;
+  const restantesExtra = questions.filter((q) => q.extra && !reponses[q.id]).length;
+  const enExtra = questions.some((q) => q.extra && reponses[q.id]);
+  const affiner: { mode: string; n: number; libelle: string }[] = [];
+  if (!enExtra && restantesStandard > 0) affiner.push({ mode: 'standard', n: restantesStandard, libelle: 'Compléter la version complète' });
+  if (restantesStandard + restantesExtra > 0) {
+    affiner.push({ mode: 'extra', n: restantesStandard + restantesExtra, libelle: enExtra ? 'Poursuivre la version extra' : 'Passer à la version extra' });
+  }
   const maintenant = Date.now();
   const enSilence = silence.find((p) => Date.parse(p.debut) <= maintenant && maintenant <= Date.parse(p.fin));
 
@@ -158,6 +168,23 @@ export default function Resultats({ candidats, questions, positions, themes, seu
           </div>
         ))}
       </div>
+
+      {affiner.length > 0 && (
+        <section class="card affiner">
+          <h2>Affiner mon résultat</h2>
+          <p>
+            {ecartTop3 < 5
+              ? `Les trois premiers sont très proches (${ecartTop3} point${ecartTop3 > 1 ? 's' : ''} d'écart entre le 1er et le 3e). Répondre à d'autres questions permet de les départager.`
+              : `Votre résultat repose sur ${repondues.length} réponse${repondues.length > 1 ? 's' : ''}. Répondre à d'autres questions l'affine.`}
+          </p>
+          <div class="row">
+            {affiner.map((a) => (
+              <a class="btn sec" href={u(`/questionnaire?mode=${a.mode}`)}>{a.libelle} (+{a.n} questions)</a>
+            ))}
+          </div>
+          <p class="muted">Vos réponses actuelles sont conservées.</p>
+        </section>
+      )}
 
       <section class="card">
         <h2>Pourquoi {cand(podium[0].candidat).nom} arrive en tête ?</h2>

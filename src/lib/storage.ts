@@ -1,4 +1,5 @@
 import type { Reponses } from './types';
+import { effacerGraine } from './ordre';
 
 export const CLE = 'vote-eclaire-2027:reponses';
 
@@ -16,4 +17,5 @@ export function ecrire(r: Reponses): void {
 
 export function effacer(): void {
   localStorage.removeItem(CLE);
+  effacerGraine();
 }

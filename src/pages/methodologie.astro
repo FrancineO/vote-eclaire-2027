@@ -18,6 +18,9 @@ const axeDe = (id: string) => questions.filter((q) => q.axe?.id === id);
   <p>Les positions sont déterminées, par ordre de priorité, à partir du programme officiel, des déclarations publiques récentes et des votes des députés à l'Assemblée nationale. Chaque position est une valeur de −2 à +2 (ou « inconnue »), accompagnée d'une justification et de sources.</p>
   <p>Le détail des sources, candidat par candidat, et la liste des scrutins utilisés sont sur la page <a href={u('/sources')}>Sources des positions</a>.</p>
   <p class="warn">Les positions actuelles sont <strong>provisoires</strong> : elles n'ont pas encore été validées par les équipes des mouvements et doivent être rattachées à des scrutins et passages de programme précis.</p>
+  <p>Chaque fiche candidat indique le nombre de positions renseignées et leur niveau de documentation : « estimations provisoires » tant qu'elles ne sont pas rattachées à un passage de programme ou à un vote précis, puis « sourcées » et « validées par la campagne » lorsque c'est le cas.</p>
+  <h2>Ordre des questions et des égalités</h2>
+  <p>Pour ne pas favoriser un thème ou un candidat, les questions sont posées dans un ordre aléatoire propre à chaque test, qui reste stable tant que vous reprenez le même test. Les candidats à égalité exacte sont classés dans un ordre aléatoire. Sur la page de résultats, vous pouvez à tout moment affiner votre résultat en répondant à d'autres questions : les réponses déjà données sont conservées.</p>
   <h2>Algorithme</h2>
   <pre>accord(q, c) = 1 − |réponse − position| / 4
 poids(q)     = 2 si « important », sinon 1

@@ -344,3 +344,7 @@ a.cand .tag { white-space: normal; overflow: visible; text-overflow: clip; borde
 .quest details.info .info-corps { max-height: 42vh; overflow-y: auto; overscroll-behavior: contain; }
 .quest details.info .info-corps p { margin: 0.35rem 0; }
 .quest details.info .info-corps p { font-size: 0.88rem; }
+
+.affiner { border-left: 6px solid var(--jaune); }
+.couv { font-size: 0.8rem; margin: 0.4rem 0 0; color: var(--muted, #5b6270); }
+.couv .etat { font-weight: 700; }

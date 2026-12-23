@@ -1,6 +1,7 @@
 ---
 import { u } from '../../lib/url';
 import Avatar from '../../components/Avatar.astro';
+import Couverture from '../../components/Couverture.astro';
 import Base from '../../layouts/Base.astro';
 import Meter from '../../components/Meter.astro';
 import { candidats, themes, questions, positionDe, libelleValeur } from '../../lib/data';
@@ -22,6 +23,7 @@ const { c } = Astro.props;
       {c.logo && <img class="logo-parti grand" src={c.logo} alt={`Logo ${c.parti}`} />}
     </div>
     <p>{c.bio}</p>
+    <Couverture id={c.id} />
     <p>
       {c.liens.site && <a href={c.liens.site}>Site officiel</a>}
       {c.liens.candidature && <> · <a href={c.liens.candidature}>Source de la candidature</a></>}

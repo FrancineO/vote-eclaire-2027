@@ -3,6 +3,7 @@ import { useEffect, useState } from 'preact/hooks';
 import type { Question, Reponses, Theme, Valeur } from '../lib/types';
 import { LIBELLES_VALEUR, VALEURS } from '../lib/data';
 import { ecrire, effacer, lire } from '../lib/storage';
+import { lireGraine, melanger } from '../lib/ordre';
 
 const ICONES: Record<Valeur, string> = { 2: '✓✓', 1: '✓', 0: '–', [-1]: '✕', [-2]: '✕✕' };
 
@@ -12,9 +13,15 @@ function filtrer(toutes: Question[], mode: 'court' | 'standard' | 'extra') {
   return toutes.filter((x) => !x.extra);
 }
 
+/** Ordre mélangé (graine propre à l'appareil), les questions déjà répondues d'abord pour reprendre au bon endroit. */
+function construireOrdre(toutes: Question[], mode: 'court' | 'standard' | 'extra', r: Reponses) {
+  const m = melanger(filtrer(toutes, mode), lireGraine());
+  return [...m.filter((x) => r[x.id]), ...m.filter((x) => !r[x.id])];
+}
+
 export default function Questionnaire({ questions: toutes, themes }: { questions: Question[]; themes: Theme[] }) {
-  const [mode, setMode] = useState<'court' | 'standard' | 'extra'>('standard');
-  const questions = filtrer(toutes, mode);
+  const [ordre, setOrdre] = useState<Question[] | null>(null);
+  const questions = ordre ?? [];
   const [reponses, setReponses] = useState<Reponses>({});
   const [i, setI] = useState(0);
   const [reprise, setReprise] = useState(false);
@@ -27,17 +34,20 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
     const horsCourte = toutes.some((x) => r[x.id] && !x.essentielle);
     const horsStandard = toutes.some((x) => r[x.id] && x.extra);
     const choisi = demande === 'extra' || horsStandard ? 'extra' : demande === 'court' && !horsCourte ? 'court' : 'standard';
-    setMode(choisi);
-    const liste = filtrer(toutes, choisi);
+    if (Object.keys(r).length === 0 && !demande) {
+      setChoix(true);
+      return;
+    }
+    const liste = construireOrdre(toutes, choisi, r);
     const prochaine = liste.findIndex((q) => !r[q.id]);
     if (Object.keys(r).length > 0) setReprise(true);
-    else if (!demande) setChoix(true);
+    setOrdre(liste);
     setI(prochaine === -1 ? 0 : prochaine);
   }, []);
 
   const q = questions[i];
-  const r = reponses[q.id];
-  const theme = themes.find((t) => t.id === q.theme)?.libelle;
+  const r = q ? reponses[q.id] : undefined;
+  const theme = q ? themes.find((t) => t.id === q.theme)?.libelle : undefined;
   const dernier = i + 1 === questions.length;
 
   function maj(valeur: Valeur | null, important = r?.important ?? false) {
@@ -57,7 +67,7 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
   useEffect(() => {
     function touche(e: KeyboardEvent) {
       const cible = e.target as HTMLElement;
-      if (choix || cible.tagName === 'INPUT' || e.metaKey || e.ctrlKey) return;
+      if (choix || !q || cible.tagName === 'INPUT' || e.metaKey || e.ctrlKey) return;
       const n = Number(e.key);
       if (n >= 1 && n <= 5) repondre(VALEURS[n - 1]);
       else if (e.key === 'ArrowRight' && r) avancer();
@@ -80,7 +90,7 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
         <p class="muted">Vous pourrez changer d'avis plus tard : vos réponses restent sur votre appareil.</p>
         <div class="choix-longueur">
           {options.map((o) => (
-            <button type="button" class="card choix" onClick={() => { setMode(o.m); setI(0); setChoix(false); }}>
+            <button type="button" class="card choix" onClick={() => { setOrdre(construireOrdre(toutes, o.m, {})); setI(0); setChoix(false); }}>
               <strong>{o.titre}</strong>
               <span>{nb(o.m)} questions · {o.duree}</span>
               <span class="muted">{o.desc}</span>
@@ -90,6 +100,8 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
       </div>
     );
   }
+
+  if (!q) return <div class="card quest"><p class="muted">Chargement…</p></div>;
 
   return (
     <div class="card quest">
@@ -142,7 +154,7 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
           class="btn sec"
           type="button"
           onClick={() => {
-            if (confirm('Effacer toutes vos réponses ?')) { effacer(); setReponses({}); setI(0); setReprise(false); }
+            if (confirm('Effacer toutes vos réponses ?')) { effacer(); location.href = u('/questionnaire'); }
           }}
         >
           Recommencer

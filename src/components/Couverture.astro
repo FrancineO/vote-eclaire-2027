@@ -1,0 +1,8 @@
+---
+import { couverture } from '../lib/data';
+const { id } = Astro.props;
+const k = couverture(id);
+---
+<p class="couv">
+  {k.renseignees} / {k.total} positions renseignées · <span class="etat">{k.sourcees === 0 ? 'estimations provisoires' : `${k.sourcees} sourcées`}</span>
+</p>

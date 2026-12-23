@@ -22,6 +22,17 @@ export const themeParId = new Map(themes.map((t) => [t.id, t]));
 export const questionParId = new Map(questions.map((q) => [q.id, q]));
 export const candidatParId = new Map(candidats.map((c) => [c.id, c]));
 
+/** Niveau de documentation d'un candidat : une position est « sourcée » dès qu'elle n'est plus une simple estimation provisoire. */
+export function couverture(candidat: string) {
+  const siennes = positions.filter((p) => p.candidat === candidat && p.valeur !== null);
+  return {
+    renseignees: siennes.length,
+    total: questions.length,
+    sourcees: siennes.filter((p) => !p.justification.startsWith('Estimation provisoire')).length,
+    validees: siennes.filter((p) => p.valideParCampagne).length,
+  };
+}
+
 export function positionDe(candidat: string, question: string): Position | undefined {
   return positions.find((p) => p.candidat === candidat && p.question === question);
 }
