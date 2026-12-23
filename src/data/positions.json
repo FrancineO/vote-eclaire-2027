@@ -7227,9 +7227,15 @@
  {
   "candidat": "bertrand",
   "question": "q16",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -2,
+  "justification": "Xavier Bertrand estime qu'il faut mieux penser la répartition des médecins sur les territoires, mais « il ne faut pas les contraindre » : « les jeunes médecins ne sont pas des pions qu'on déplace sur un échiquier ».",
+  "sources": [
+   {
+    "titre": "Nice-Matin / TV5 Monde – « Il faut en terminer avec l'ère de la naïveté » (reproduit sur nousfrance.fr)",
+    "url": "https://www.nousfrance.fr/2022/11/video-il-faut-en-terminer-avec-lere-de-la-naivete-xavier-bertrand-replonge-dans-le-bain-politique-nice-matin-tv5-monde/",
+    "date": "2022-11-10"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -7474,9 +7480,25 @@
  {
   "candidat": "bertrand",
   "question": "q33",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Xavier Bertrand demande de refuser l'accord UE-Mercosur « en l'état » et de saisir la CJUE, et estime que le signer aggraverait la crise agricole. Il précise toutefois qu'il ne s'oppose pas par principe aux accords internationaux « s'ils sont source de prospérité ».",
+  "sources": [
+   {
+    "titre": "La Tribune – « Saisir la CJUE, le dernier recours contre le Mercosur », par Julien Dive et Xavier Bertrand (reproduit sur nousfrance.fr)",
+    "url": "https://www.nousfrance.fr/2026/01/saisir-la-cjue-le-dernier-recours-contre-le-mercosur-par-julien-dive-et-xavier-bertrand-la-tribune/",
+    "date": "2026-01-08"
+   },
+   {
+    "titre": "Le Parisien – Xavier Bertrand : « On ne dirige pas un pays par la peur » (reproduit sur nousfrance.fr)",
+    "url": "https://www.nousfrance.fr/2026/01/xavier-bertrand-on-ne-dirige-pas-un-pays-par-la-peur-le-parisien/",
+    "date": "2026-01-10"
+   },
+   {
+    "titre": "Le Monde – Xavier Bertrand : « Le principal danger face au RN, c'est le défaitisme » (reproduit sur nousfrance.fr)",
+    "url": "https://www.nousfrance.fr/2025/12/xavier-bertrand-le-principal-danger-face-au-rn-cest-le-defaitisme-le-monde/",
+    "date": "2025-12-18"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -7661,29 +7683,67 @@
  {
   "candidat": "villepin",
   "question": "q01",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 2,
+  "justification": "Le programme « Réussir à nouveau » propose de rétablir un impôt sur le patrimoine avec un barème proche de celui de l'ISF de 2016, biens professionnels exonérés. Il l'a confirmé à la télévision : « Je suis contre la taxe Zucman mais je suis pour le retour de l'impôt sur la fortune ».",
+  "sources": [
+   {
+    "titre": "Réussir à nouveau, chapitre 1 (proposition 10) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+    "date": "2026-11-20"
+   },
+   {
+    "titre": "Contre la taxe Zucman, Dominique de Villepin est pour le retour de l'impôt sur la fortune — Capital",
+    "url": "https://www.capital.fr/economie-politique/contre-la-taxe-zucman-dominique-de-villepin-est-pour-le-retour-de-l-impot-sur-la-fortune-1530278",
+    "date": "2026-09-18"
+   },
+   {
+    "titre": "Héritage : zéro impôt jusqu'à 1 million d'euros mais 60 % au-delà de 5 millions, le plan de Dominique de Villepin — Capital",
+    "url": "https://www.capital.fr/economie-politique/heritage-zero-impot-jusqu-a-1-million-d-euros-mais-60-au-dela-de-5-millions-le-plan-de-dominique-de-villepin-1532112",
+    "date": "2026-11-23"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
  {
   "candidat": "villepin",
   "question": "q02",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -1,
+  "justification": "Le programme prévoit de « stabiliser strictement le nombre de fonctionnaires » dans le cadre du retour du déficit sous 3 % : il s'agit d'un gel des effectifs, pas d'une réduction.",
+  "sources": [
+   {
+    "titre": "Réussir à nouveau, chapitre 6 (proposition 63) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+    "date": "2026-11-20"
+   }
+  ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "villepin",
   "question": "q03",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Le programme propose de transférer plus de 200 Md€ de cotisations non contributives vers la CSG sur dix ans, avec un gain de compétitivité des entreprises estimé à 3 % de la masse salariale, et de supprimer les impôts de production.",
+  "sources": [
+   {
+    "titre": "Réussir à nouveau, chapitre 12 (proposition 106) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+    "date": "2026-11-20"
+   },
+   {
+    "titre": "Réussir à nouveau, chapitre 23 (proposition 237) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+    "date": "2026-11-20"
+   },
+   {
+    "titre": "Dominique de Villepin candidat : ISF, dividendes, déficit… son programme économique — Capital",
+    "url": "https://www.capital.fr/economie-politique/dominique-de-villepin-candidat-isf-dividendes-deficit-son-programme-economique-1532026",
+    "date": "2026-11-20"
+   }
+  ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "villepin",
@@ -7768,9 +7828,15 @@
  {
   "candidat": "villepin",
   "question": "q08",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Dans sa chronique « Santé et environnement », il propose une écotaxe ciblant certains usages fortement polluants, « comme les vols domestiques ». Il ne vise pas l'ensemble du transport aérien.",
+  "sources": [
+   {
+    "titre": "Santé et environnement — chronique de Dominique de Villepin, La France humaniste",
+    "url": "https://lafrancehumaniste.fr/articles/sante-et-environnement.html",
+    "date": "2025-08-27"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -7815,11 +7881,17 @@
  {
   "candidat": "villepin",
   "question": "q12",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -2,
+  "justification": "Le programme décrit l'hospitalité à la française comme « fondée sur le droit du sol, sur le creuset républicain » et ne propose aucune restriction du droit du sol dans ses mesures sur l'immigration.",
+  "sources": [
+   {
+    "titre": "Réussir à nouveau, chapitre 6 (section immigration) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+    "date": "2026-11-20"
+   }
+  ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "villepin",
@@ -7911,47 +7983,70 @@
  {
   "candidat": "villepin",
   "question": "q20",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 0,
+  "justification": "Le programme ne supprime pas le financement public de l'enseignement privé sous contrat mais propose de le moduler selon la composition sociale des élèves, avec des objectifs de mixité sociale.",
+  "sources": [
+   {
+    "titre": "Réussir à nouveau, chapitre 20 (proposition 194) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+    "date": "2026-11-20"
+   }
+  ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "villepin",
   "question": "q22",
-  "valeur": 1,
-  "justification": "Estimation provisoire fondée sur les positions publiques connues du mouvement ; à sourcer par scrutin ou programme et à faire valider par la campagne.",
+  "valeur": -1,
+  "justification": "Dans son manifeste, Villepin déplore que l'Union ait « sacrifié la légalité » et regrette que des juridictions nationales veuillent « se réarroger le droit d'interprétation des traités ou de censure de dispositions européennes » ; il appelle la France à être prête à étendre la majorité qualifiée en matière de défense. Le programme affirme qu'« il n'y a pas de souveraineté nationale possible sans une souveraineté européenne commune », tout en défendant un Conseil de sécurité européen pour les intérêts vitaux.",
   "sources": [
    {
-    "titre": "Site du mouvement ou du candidat",
-    "url": "https://fr.wikipedia.org/wiki/Dominique_de_Villepin",
-    "date": "2026-12-22"
+    "titre": "Le moment européen : manifeste pour une Europe souveraine — Dominique de Villepin, Le Grand Continent / La France humaniste",
+    "url": "https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html",
+    "date": "2026-03-06"
    },
    {
-    "titre": "Candidatures déclarées à la présidentielle 2027 (LCP)",
-    "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
-    "date": "2026-12-22"
+    "titre": "Réussir à nouveau, chapitre 10 (introduction, proposition 87) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+    "date": "2026-11-20"
    }
   ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "villepin",
   "question": "q23",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Le programme propose, dans le cadre du Conseil de sécurité européen, la pérennisation de l'effort de soutien financier et de défense à l'Ukraine.",
+  "sources": [
+   {
+    "titre": "Réussir à nouveau, chapitre 11 (proposition 98) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+    "date": "2026-11-20"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
  {
   "candidat": "villepin",
   "question": "q24",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Le programme plaide pour une « défense européenne renforcée et indépendante », avec un pilier de défense européen dans l'OTAN doté d'un état-major européen, et son manifeste appelle à construire des « capacités militaires européennes d'envergure ». Il maintient toutefois des armées nationales interopérables (planification « en fonction des armées nationales ») et ne propose pas une armée unique.",
+  "sources": [
+   {
+    "titre": "Réussir à nouveau, chapitre 10 (introduction, proposition 88) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+    "date": "2026-11-20"
+   },
+   {
+    "titre": "Le moment européen : manifeste pour une Europe souveraine — Dominique de Villepin, Le Grand Continent / La France humaniste",
+    "url": "https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html",
+    "date": "2026-03-06"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -8027,22 +8122,22 @@
  {
   "candidat": "villepin",
   "question": "q30",
-  "valeur": 1,
-  "justification": "Estimation provisoire fondée sur les positions publiques connues du mouvement ; à sourcer par scrutin ou programme et à faire valider par la campagne.",
+  "valeur": -1,
+  "justification": "Le programme ne prévoit que des dispositifs reposant sur le volontariat : service militaire volontaire porté de 1 600 à 5 000 places, réserve citoyenne nationale de volontaires, « droit au service universel garanti ». Il n'instaure donc pas de service national obligatoire, qu'il ne mentionne nulle part.",
   "sources": [
    {
-    "titre": "Site du mouvement ou du candidat",
-    "url": "https://fr.wikipedia.org/wiki/Dominique_de_Villepin",
-    "date": "2026-12-22"
+    "titre": "Réussir à nouveau, chapitre 6 (proposition 52) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+    "date": "2026-11-20"
    },
    {
-    "titre": "Candidatures déclarées à la présidentielle 2027 (LCP)",
-    "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
-    "date": "2026-12-22"
+    "titre": "Réussir à nouveau, chapitre 17 (propositions 163 et 166) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-17.html",
+    "date": "2026-11-20"
    }
   ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "villepin",
@@ -8212,20 +8307,47 @@
  {
   "candidat": "villepin",
   "question": "q42",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -1,
+  "justification": "Il s'oppose à la taxe Zucman, jugée « mal calibrée » et « spoliatrice d'un certain nombre d'entreprises », et lui préfère le retour d'un impôt sur la fortune de type ISF, biens professionnels exonérés.",
+  "sources": [
+   {
+    "titre": "Contre la taxe Zucman, Dominique de Villepin est pour le retour de l'impôt sur la fortune — Capital",
+    "url": "https://www.capital.fr/economie-politique/contre-la-taxe-zucman-dominique-de-villepin-est-pour-le-retour-de-l-impot-sur-la-fortune-1530278",
+    "date": "2026-09-18"
+   },
+   {
+    "titre": "Réussir à nouveau, chapitre 1 (proposition 10) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+    "date": "2026-11-20"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
  {
   "candidat": "villepin",
   "question": "q43",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 0,
+  "justification": "Le programme exonère les successions en ligne directe jusqu'à 1 M€, mais fixe un taux de 50 % de 1 à 5 M€ et de 60 % au-delà. Il se déclare par ailleurs favorable à une hausse de l'impôt sur les successions et défiscalise les transmissions du vivant.",
+  "sources": [
+   {
+    "titre": "Réussir à nouveau, chapitre 1 (proposition 9) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+    "date": "2026-11-20"
+   },
+   {
+    "titre": "Héritage : zéro impôt jusqu'à 1 million d'euros mais 60 % au-delà de 5 millions, le plan de Dominique de Villepin — Capital",
+    "url": "https://www.capital.fr/economie-politique/heritage-zero-impot-jusqu-a-1-million-d-euros-mais-60-au-dela-de-5-millions-le-plan-de-dominique-de-villepin-1532112",
+    "date": "2026-11-23"
+   },
+   {
+    "titre": "Contre la taxe Zucman, Dominique de Villepin est pour le retour de l'impôt sur la fortune — Capital",
+    "url": "https://www.capital.fr/economie-politique/contre-la-taxe-zucman-dominique-de-villepin-est-pour-le-retour-de-l-impot-sur-la-fortune-1530278",
+    "date": "2026-09-18"
+   }
+  ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "batho",
@@ -10816,9 +10938,20 @@
  {
   "candidat": "philippot",
   "question": "q19",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -2,
+  "justification": "Dans une pétition des Patriotes, Florian Philippot affiche un « refus ABSOLU d'interdire, de censurer les réseaux sociaux » et qualifie de « funeste projet tyrannique » l'interdiction annoncée pour les moins de 15 ans, estimant que l'éducation relève de la responsabilité des parents. Une seconde pétition (après le vote du 26 janvier 2026) s'oppose de même à cette interdiction.",
+  "sources": [
+   {
+    "titre": "Les Patriotes – Macron veut interdire les réseaux sociaux : on refuse ! (pétition)",
+    "url": "https://les-patriotes.fr/macron-veut-interdire-les-reseaux-sociaux-on-refuse/",
+    "date": "2025-06-11"
+   },
+   {
+    "titre": "Les Patriotes – NON au Pass Numérique ! (pétition)",
+    "url": "https://les-patriotes.fr/non-au-pass-numerique/",
+    "date": "2026-12-23"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -11014,9 +11147,20 @@
  {
   "candidat": "philippot",
   "question": "q32",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Le programme 2026-2027 des Patriotes prévoit de redresser les finances publiques « sans augmenter le niveau d'imposition déjà record », la solution devant « d'abord » venir d'une réduction du train de vie de l'État et de la suppression des dépenses inutiles. Il évoque aussi d'éventuelles recettes complémentaires (lutte contre la fraude et l'optimisation fiscales).",
+  "sources": [
+   {
+    "titre": "Les Patriotes – Grandes orientations pour un projet patriote, édition 2026-2027 (« Redresser les finances publiques »)",
+    "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+    "date": "2026-09-01"
+   },
+   {
+    "titre": "La France de 2027 – Philippot (Les Patriotes), mesure 087 (reprise du programme)",
+    "url": "https://lafrancede2027.fr/programmes/philippot-les-patriotes/philippot-les-patriotes-087/",
+    "date": "2026-09-01"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -11063,9 +11207,15 @@
  {
   "candidat": "philippot",
   "question": "q35",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 2,
+  "justification": "La Charte des Patriotes affirme : « Il faut consacrer immédiatement 3 % de notre PIB au budget de la Défense et tendre vers les 4 % », et soutenir l'industrie nationale de défense.",
+  "sources": [
+   {
+    "titre": "Les Patriotes – Charte des Patriotes (point 29)",
+    "url": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+    "date": "2023-09-07"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -11190,9 +11340,20 @@
  {
   "candidat": "philippot",
   "question": "q43",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Le programme 2026-2027 des Patriotes cite parmi ses grands principes fiscaux « une moindre taxation des petits héritages ». Cette baisse vise les petits héritages ; le programme ne mentionne pas de suppression générale des droits de succession.",
+  "sources": [
+   {
+    "titre": "Les Patriotes – Grandes orientations pour un projet patriote, édition 2026-2027 (principes fiscaux)",
+    "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+    "date": "2026-09-01"
+   },
+   {
+    "titre": "La France de 2027 – Philippot (Les Patriotes), mesure 090 (reprise du programme)",
+    "url": "https://lafrancede2027.fr/programmes/philippot-les-patriotes/philippot-les-patriotes-090/",
+    "date": "2026-09-01"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -11208,18 +11369,45 @@
  {
   "candidat": "asselineau",
   "question": "q02",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -1,
+  "justification": "François Asselineau juge « économiquement contre-productives » les suppressions massives de postes de fonctionnaires (coûts d'indemnisation, chômage, baisse des recettes fiscales) et écarte toute réduction d'effectifs dans les services publics de proximité (hôpitaux, police, gendarmerie, écoles). Il propose plutôt des économies sur les strates politico-administratives : suppression des régions, réduction du nombre de parlementaires et de conseillers départementaux.",
+  "sources": [
+   {
+    "titre": "François Asselineau invité de F. Lissak & J. Delamorte sur TV Finance – 30/11/2026 (upr.fr)",
+    "url": "https://upr.fr/medias/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026",
+    "date": "2026-11-30"
+   },
+   {
+    "titre": "François Asselineau invité de Richard de Seze sur Radio Courtoisie – 09/12/2026 (upr.fr)",
+    "url": "https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026",
+    "date": "2026-12-09"
+   },
+   {
+    "titre": "Discours de rentrée 2026 de François Asselineau : la Libération nationale ! (upr.fr)",
+    "url": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
+    "date": "2026-09-30"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
  {
   "candidat": "asselineau",
   "question": "q03",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Le programme 2022 prévoit de diminuer de 50 % les charges patronales des petites et moyennes entreprises ; en septembre 2026, François Asselineau cite parmi ses mesures des cent premiers jours une « baisse ciblée des cotisations sociales » pour les PME. La baisse proposée est ciblée sur les PME, non généralisée à toutes les entreprises.",
+  "sources": [
+   {
+    "titre": "Programme présidentiel 2022 de François Asselineau (upr.fr)",
+    "url": "https://upr.fr/notre-programme/programme-2022",
+    "date": "2022-02-15"
+   },
+   {
+    "titre": "François Asselineau reçoit Georges Kuzmanovic de Fréquence populaire – 11/09/2026 (upr.fr)",
+    "url": "https://upr.fr/medias/francois-asselineau-recoit-georges-kuzmanovic-de-frequence-populaire-11-09-2026",
+    "date": "2026-09-11"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -11495,9 +11683,20 @@
  {
   "candidat": "asselineau",
   "question": "q19",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -2,
+  "justification": "Interrogé en direct sur la loi interdisant les réseaux sociaux aux moins de 15 ans, François Asselineau répond : « C'est une loi scélérate [...] si nous on arrive au pouvoir, [...] on supprimera cette loi. »",
+  "sources": [
+   {
+    "titre": "Direct n°96 – François Asselineau répond à vos questions (upr.fr, question n°2 sur la loi)",
+    "url": "https://upr.fr/actualites/direct-n96-francois-asselineau-repond-a-vos-questions/",
+    "date": "2026-12-23"
+   },
+   {
+    "titre": "VotezPour : Réserver les réseaux sociaux aux plus de 15 ans, position de François Asselineau (citation du Direct n°96)",
+    "url": "https://votezpour.fr/candidats/candidate-francois-asselineau/positions/question-draft-open-acces-reseaux-sociaux-15-ans",
+    "date": "2026-07-25"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -11613,9 +11812,20 @@
  {
   "candidat": "asselineau",
   "question": "q28",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -2,
+  "justification": "Dans une analyse publiée sur upr.fr, François Asselineau qualifie le projet de loi sur l'euthanasie de « machine à tuer industrielle ». Une autre analyse de l'UPR (2025) dénonce le risque d'« euthanasie de confort » ou de suicide assisté, invoque le serment d'Hippocrate et réclame un référendum.",
+  "sources": [
+   {
+    "titre": "Le monstrueux projet de loi sur l'euthanasie (upr.fr)",
+    "url": "https://upr.fr/analyses/le-monstrueux-projet-de-loi-sur-leuthanasie",
+    "date": "2026-06-29"
+   },
+   {
+    "titre": "Qui pousse à la loi euthanasie ? (upr.fr)",
+    "url": "https://upr.fr/analyses/qui-pousse-a-la-loi-euthanasie/",
+    "date": "2025-05-26"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -11720,22 +11930,17 @@
  {
   "candidat": "asselineau",
   "question": "q35",
-  "valeur": -1,
-  "justification": "Estimation provisoire fondée sur les positions publiques connues du mouvement ; à sourcer par scrutin ou programme et à faire valider par la campagne.",
+  "valeur": 2,
+  "justification": "Le programme 2022 (mesure 26) prévoit : « Nous porterons le budget de la défense à 3% du PIB en fin de quinquennat », soit « au moins 3% du PIB sur la durée du quinquennat (contre 1,9% en 2019) ».",
   "sources": [
    {
-    "titre": "Site du mouvement ou du candidat",
-    "url": "https://www.upr.fr",
-    "date": "2026-12-22"
-   },
-   {
-    "titre": "Candidatures déclarées à la présidentielle 2027 (LCP)",
-    "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
-    "date": "2026-12-22"
+    "titre": "Programme présidentiel 2022 de François Asselineau (upr.fr), mesure 26",
+    "url": "https://upr.fr/notre-programme/programme-2022",
+    "date": "2022-02-15"
    }
   ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "asselineau",
@@ -11858,9 +12063,15 @@
  {
   "candidat": "asselineau",
   "question": "q43",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Le programme 2022 propose, au nom de la transmission entre générations, de diminuer de 5 points l'ensemble des droits de succession pour les héritages inférieurs à 300 000 € par héritier. Il s'agit d'une baisse ciblée sur les successions modestes et moyennes, non d'une suppression.",
+  "sources": [
+   {
+    "titre": "Programme présidentiel 2022 de François Asselineau (upr.fr)",
+    "url": "https://upr.fr/notre-programme/programme-2022",
+    "date": "2022-02-15"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -11887,20 +12098,52 @@
  {
   "candidat": "polony",
   "question": "q02",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -1,
+  "justification": "Sur BFMTV (grand oral du 6 décembre 2026), Natacha Polony a déclaré : « Le concours à la suppression du nombre de fonctionnaires, ça a déjà été fait. L'idée de couper dans les services publics et de nous assurer un ruissellement, ça a déjà été fait. » Dans son discours du 12 décembre, elle veut « supprimer les gaspillages » mais estime que « la question n'est pas de savoir si l'État doit être plus gros ou plus petit », et son projet prévoit de faire des AESH des fonctionnaires.",
+  "sources": [
+   {
+    "titre": "Observatoire 2027 – Citations de Natacha Polony (BFMTV, grand oral, extrait à 15 min 12 s)",
+    "url": "https://observatoire2027.fr/candidat/natacha-polony/citations.json",
+    "date": "2026-12-06"
+   },
+   {
+    "titre": "Natacha Polony – Discours du premier meeting, 12 décembre 2026 (partie « Le rôle de l'État »)",
+    "url": "https://www.npolony.fr/discours/premier-meeting/le-role-de-l-etat",
+    "date": "2026-12-12"
+   },
+   {
+    "titre": "Natacha Polony – Plan Handicap (promesse 2 : statut de fonctionnaire pour les AESH)",
+    "url": "https://www.npolony.fr/projet/handicap",
+    "date": "2026-12-01"
+   }
+  ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "polony",
   "question": "q03",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Natacha Polony propose de basculer une partie des cotisations sociales salariales et patronales vers une CSG à assiette élargie pour financer +250 € nets par mois jusqu'à 4 500 € bruts. Elle veut aussi réorienter les aides aux entreprises non conditionnées à la production en France vers une baisse des cotisations patronales et salariales.",
+  "sources": [
+   {
+    "titre": "Natacha Polony – Mesures phares (mesure 1 : +250 € nets, basculement de cotisations vers la CSG)",
+    "url": "https://www.npolony.fr/projet/mesures",
+    "date": "2026-12-23"
+   },
+   {
+    "titre": "Capital – « Nous sommes un pays qui ne gagne pas assez » : Natacha Polony se lance pour 2027 et vise les aides aux entreprises",
+    "url": "https://www.capital.fr/economie-politique/nous-sommes-un-pays-qui-ne-gagne-pas-assez-natacha-polony-se-lance-pour-2027-et-vise-les-aides-aux-entreprises-1530998",
+    "date": "2026-10-14"
+   },
+   {
+    "titre": "Capital – 250 euros d'augmentation jusqu'à 4 500 euros de salaire : Natacha Polony explique comment elle financerait sa promesse",
+    "url": "https://www.capital.fr/votre-carriere/250-euros-d-augmentation-jusqu-a-4-500-euros-de-salaire-natacha-polony-explique-comment-elle-financerait-sa-promesse-1532829",
+    "date": "2026-12-21"
+   }
+  ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "polony",
@@ -11994,11 +12237,22 @@
  {
   "candidat": "polony",
   "question": "q09",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -1,
+  "justification": "Natacha Polony déclare que « la question n'est pas de revenir sur les normes environnementales » mais de les imposer aussi aux produits importés (clauses miroirs). Elle prône par ailleurs un « choc de simplification agricole » (une norme créée, deux supprimées ; guichet unique) sans remettre en cause ces normes.",
+  "sources": [
+   {
+    "titre": "Pleinchamp – Natacha Polony candidate à l'Élysée avec l'agriculture comme champ de bataille",
+    "url": "https://www.pleinchamp.com/actualite/natacha-polony-candidate-a-l-elysee-avec-l-agriculture-comme-champ-de-bataille",
+    "date": "2026-10-14"
+   },
+   {
+    "titre": "Natacha Polony – Projet : les paysans (choc de simplification agricole)",
+    "url": "https://www.npolony.fr/projet/paysans",
+    "date": "2026-05-30"
+   }
+  ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "polony",
@@ -12063,11 +12317,32 @@
  {
   "candidat": "polony",
   "question": "q13",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -1,
+  "justification": "La mesure 10 de ses « 15 mesures » prévoit des peines de prison ferme « courtes, immédiates et incompressibles » dès la première condamnation pour violence volontaire, infraction avec arme ou narcotrafic. Sur BFMTV (16 décembre 2026), elle a précisé : « des peines de prison courtes, comme ça se fait dans le modèle hollandais, c'est-à-dire une semaine, deux semaines, dès la première incartade ».",
+  "sources": [
+   {
+    "titre": "Natacha Polony – 15 mesures pour changer la France (mesure 10, p. 13)",
+    "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+    "date": "2026-12-12"
+   },
+   {
+    "titre": "Mémoires de France – Natacha Polony : peines de prison dès la première condamnation",
+    "url": "https://www.memoiresdefrance.com/elections/2027/propositions/2027-natacha-polony-peines-prison-premiere-condamnation",
+    "date": "2026-12-23"
+   },
+   {
+    "titre": "Observatoire 2027 – Natacha Polony sur BFMTV (extrait à 8 min 58 s)",
+    "url": "https://observatoire2027.fr/video/_Xx-oFt53E8/",
+    "date": "2026-12-16"
+   },
+   {
+    "titre": "Observatoire 2027 – Natacha Polony sur RMC : « Aux Pays-Bas… petites peines de prison exécutées immédiatement, très courtes » (extrait à 4 min 38 s)",
+    "url": "https://observatoire2027.fr/video/bCJ6pPsDXMI/",
+    "date": "2026-10-22"
+   }
+  ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "polony",
@@ -12297,20 +12572,47 @@
  {
   "candidat": "polony",
   "question": "q31",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 2,
+  "justification": "Natacha Polony propose d'instaurer, sur le modèle néerlandais, un plafonnement national des loyers selon la qualité réelle des logements, avec un gel des loyers plafonnés pendant cinq ans sauf amélioration du logement.",
+  "sources": [
+   {
+    "titre": "Natacha Polony – Discours du premier meeting, 12 décembre 2026 (partie « Le logement »)",
+    "url": "https://www.npolony.fr/discours/premier-meeting/le-logement",
+    "date": "2026-12-12"
+   },
+   {
+    "titre": "Le Parisien – Hausse du salaire net, suppression du bac, fonds souverain : Natacha Polony dévoile ses mesures phares",
+    "url": "https://www.leparisien.fr/elections/presidentielle/hausse-du-salaire-net-suppression-du-bac-fonds-souverain-natacha-polony-devoile-ses-mesures-phares-pour-la-presidentielle-2027-09-12-2026-PZ5JNCFULFAJBCSNSQG6QDGUV4.php",
+    "date": "2026-12-09"
+   },
+   {
+    "titre": "Natacha Polony – Mesures phares (mesure 4 : encadrement national des loyers)",
+    "url": "https://www.npolony.fr/projet/mesures",
+    "date": "2026-12-23"
+   }
+  ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "polony",
   "question": "q32",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 0,
+  "justification": "Natacha Polony récuse deux « erreurs symétriques » : une redistribution pensée sans production, et la réduction du périmètre de l'État comme principal instrument de redressement, tout en jugeant qu'il faut supprimer les gaspillages. Elle propose à la fois 30 Md€ d'économies sur les niches fiscales et de nouvelles recettes (fiscalité des très hauts patrimoines et grands héritages, nouvelles tranches d'impôt sur le revenu).",
+  "sources": [
+   {
+    "titre": "Natacha Polony – Discours du premier meeting, 12 décembre 2026 (parties « Dépense publique et justice fiscale » et « Le rôle de l'État »)",
+    "url": "https://www.npolony.fr/discours/premier-meeting/le-role-de-l-etat",
+    "date": "2026-12-12"
+   },
+   {
+    "titre": "Natacha Polony – Mesures phares (cadre budgétaire : réforme de l'État, fiscalité des hauts patrimoines)",
+    "url": "https://www.npolony.fr/projet/mesures",
+    "date": "2026-12-23"
+   }
+  ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "polony",
@@ -12384,11 +12686,27 @@
  {
   "candidat": "polony",
   "question": "q37",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -1,
+  "justification": "Interrogée sur BFMTV-RMC le 24 novembre 2026, Natacha Polony a affirmé : « On ne sort pas du commandement intégré de l'OTAN », tout en jugeant le retour de 2009 « une grosse erreur » et en souhaitant aller « petit à petit vers la totalité de notre indépendance ».",
+  "sources": [
+   {
+    "titre": "PolitiqueMatin – Sur BFMTV et RMC, Natacha Polony dit avoir réuni la moitié des parrainages nécessaires",
+    "url": "https://www.politiquematin.fr/natacha-polony-parrainages-elus-moitie-2027",
+    "date": "2026-11-24"
+   },
+   {
+    "titre": "Polyfact – Synthèse des matinales du 24 novembre 2026 (Polony sur l'OTAN)",
+    "url": "https://www.polyfact.com/blog/matinales/2026-11-24",
+    "date": "2026-11-24"
+   },
+   {
+    "titre": "Au crible 2027 – Natacha Polony : idées (citation RMC/BFMTV du 24 novembre 2026)",
+    "url": "https://aucrible2027.com/candidat/natacha-polony/idees/",
+    "date": "2026-12-23"
+   }
+  ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "polony",
@@ -12471,11 +12789,27 @@
  {
   "candidat": "polony",
   "question": "q43",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -1,
+  "justification": "Natacha Polony n'envisage pas de baisser les droits de succession : elle prévoit de réformer la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros (recettes attendues d'environ 5 Md€), en préservant les actifs industriels et productifs. Le JDD rapporte qu'elle envisage de taxer davantage les gros héritages au-delà du million d'euros.",
+  "sources": [
+   {
+    "titre": "Le JDD – Le programme de Natacha Polony, entre gaullisme et social-démocratie danoise",
+    "url": "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043",
+    "date": "2026-12-10"
+   },
+   {
+    "titre": "Natacha Polony – Mesures phares (cadre budgétaire : fiscalité des très hauts patrimoines et héritages de plusieurs millions d'euros)",
+    "url": "https://www.npolony.fr/projet/mesures",
+    "date": "2026-12-23"
+   },
+   {
+    "titre": "Natacha Polony – Discours du premier meeting, 12 décembre 2026",
+    "url": "https://www.npolony.fr/discours/premier-meeting/le-role-de-l-etat",
+    "date": "2026-12-12"
+   }
+  ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "kazib",
@@ -14192,9 +14526,15 @@
  {
   "candidat": "villepin",
   "question": "q44",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Le programme propose de nationaliser les autoroutes (reprise en régie à l'échéance des concessions, 2031-2036). Il ne prévoit pas de nationalisation plus générale dans l'énergie ou les transports.",
+  "sources": [
+   {
+    "titre": "Réussir à nouveau, chapitre 23 (proposition 231) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+    "date": "2026-11-20"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -14897,9 +15237,20 @@
  {
   "candidat": "villepin",
   "question": "q46",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -1,
+  "justification": "Le programme fixe une règle pluriannuelle de déficit par loi organique (et non dans la Constitution), sous la censure du Conseil constitutionnel, une supermajorité des 3/5 pouvant y déroger. Sa trajectoire vise un déficit de 2,9 % en 2031, et non l'équilibre du budget ; seule la neutralité carbone est inscrite dans la Constitution (proposition 5).",
+  "sources": [
+   {
+    "titre": "Réussir à nouveau, chapitre 1 (propositions 1, 2 et 5) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+    "date": "2026-11-20"
+   },
+   {
+    "titre": "Présidentielle 2027 : que retenir des 258 propositions du programme de Dominique de Villepin — LCP",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+    "date": "2026-11-20"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -15660,9 +16011,20 @@
  {
   "candidat": "philippot",
   "question": "q48",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -1,
+  "justification": "Le programme 2026-2027 des Patriotes indique que les réformes récentes « visant à raboter les indemnités chômage » (exigées selon lui par la Commission européenne) « pourront être supprimées ». Cette orientation va à l'encontre d'un durcissement supplémentaire des allocations ; le texte ne traite pas spécifiquement de leur durée.",
+  "sources": [
+   {
+    "titre": "Les Patriotes – Grandes orientations pour un projet patriote, édition 2026-2027",
+    "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+    "date": "2026-09-01"
+   },
+   {
+    "titre": "La France de 2027 – Philippot (Les Patriotes), mesure 059 (reprise du programme)",
+    "url": "https://lafrancede2027.fr/programmes/philippot-les-patriotes/philippot-les-patriotes-059/",
+    "date": "2026-09-01"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -16232,9 +16594,15 @@
  {
   "candidat": "bertrand",
   "question": "q50",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Dans son discours « Pour une société du travail », Xavier Bertrand plaide pour une « société de la participation » et propose de « faire davantage de place aux salariés dans les conseils d'administration », sans évoquer un modèle de cogestion à l'allemande.",
+  "sources": [
+   {
+    "titre": "Nous France – « Pour une société du travail » (discours de Xavier Bertrand à Saint-Denis)",
+    "url": "https://www.nousfrance.fr/2021/10/pour-une-societe-du-travail/",
+    "date": "2021-10-02"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -16341,9 +16709,20 @@
  {
   "candidat": "asselineau",
   "question": "q50",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Le programme 2022 s'attache à « favoriser la participation des travailleurs à la propriété et à la direction des entreprises » (participation au capital, reprises de sites par des coopératives salariales) ; le programme 2017 prévoit de « favoriser la participation des travailleurs à la direction de l'économie ». Aucun modèle de type cogestion allemande n'est détaillé.",
+  "sources": [
+   {
+    "titre": "Programme présidentiel 2022 de François Asselineau (upr.fr)",
+    "url": "https://upr.fr/notre-programme/programme-2022",
+    "date": "2022-02-15"
+   },
+   {
+    "titre": "Programme présidentiel 2017 de François Asselineau (upr.fr)",
+    "url": "https://upr.fr/notre-programme/programme-2017",
+    "date": "2026-12-23"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -18617,9 +18996,20 @@
  {
   "candidat": "bertrand",
   "question": "q57",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -1,
+  "justification": "Xavier Bertrand dit que « les énergies renouvelables, il en faut » mais se déclare opposé au déploiement de l'éolien terrestre, privilégiant le nucléaire. En 2024, le président de région a demandé à l'État de faire appel devant le Conseil d'État de la décision autorisant un parc éolien dans l'Aisne.",
+  "sources": [
+   {
+    "titre": "Nice-Matin / TV5 Monde – « Il faut en terminer avec l'ère de la naïveté » (reproduit sur nousfrance.fr)",
+    "url": "https://www.nousfrance.fr/2022/11/video-il-faut-en-terminer-avec-lere-de-la-naivete-xavier-bertrand-replonge-dans-le-bain-politique-nice-matin-tv5-monde/",
+    "date": "2022-11-10"
+   },
+   {
+    "titre": "France 3 Hauts-de-France – Xavier Bertrand plaide contre un projet éolien dans l'Aisne auprès du ministère de la Transition écologique",
+    "url": "https://france3-regions.franceinfo.fr/hauts-de-france/aisne/xavier-bertrand-plaide-contre-un-projet-eolien-dans-l-aisne-aupres-du-ministere-de-la-transition-ecologique-2929110.html",
+    "date": "2024-02-22"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -19420,9 +19810,15 @@
  {
   "candidat": "asselineau",
   "question": "q59",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Le programme 2022 annonce : « Nous interdirons les pesticides dangereux pour la santé humaine et la biodiversité tels le glyphosate, en nous assurant qu'il n'y ait pas de perte de revenus pour les agriculteurs. » L'interdiction est donc assortie d'une garantie de revenus pour les agriculteurs.",
+  "sources": [
+   {
+    "titre": "Programme présidentiel 2022 de François Asselineau (upr.fr)",
+    "url": "https://upr.fr/notre-programme/programme-2022",
+    "date": "2022-02-15"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -21068,9 +21464,20 @@
  {
   "candidat": "bertrand",
   "question": "q64",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -1,
+  "justification": "Dans son discours de novembre 2021, Xavier Bertrand propose de diviser par deux les visas « étudiants » (en privilégiant les filières d'excellence) et de réduire d'un tiers les nouveaux titres de séjour « travail », tout en conservant les « passeports talents ». Il préconise en octobre 2025 des quotas migratoires.",
+  "sources": [
+   {
+    "titre": "Nous France – « Immigration : reprenons le contrôle ! » (discours de Xavier Bertrand)",
+    "url": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/",
+    "date": "2021-11-04"
+   },
+   {
+    "titre": "AFP – Xavier Bertrand se présente comme le « candidat des classes moyennes », contre « les extrêmes » (reproduit sur nousfrance.fr)",
+    "url": "https://www.nousfrance.fr/2025/10/xavier-bertrand-se-presente-comme-le-candidat-des-classes-moyennes-contre-les-extremes-afp/",
+    "date": "2025-10-25"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -23866,9 +24273,15 @@
  {
   "candidat": "bertrand",
   "question": "q72",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -2,
+  "justification": "Xavier Bertrand qualifie la hausse de la franchise sur les boîtes de médicaments d'« hérésie » et de « nouvel impôt sur les classes moyennes ».",
+  "sources": [
+   {
+    "titre": "Ouest-France – Entretien : « J'ai bien l'intention d'être candidat en 2027 » (reproduit sur nousfrance.fr)",
+    "url": "https://www.nousfrance.fr/2024/02/entretien-xavier-bertrand-sur-la-presidentielle-jai-bien-lintention-detre-candidat-en-2027/",
+    "date": "2024-02-07"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -24224,22 +24637,11 @@
  {
   "candidat": "bertrand",
   "question": "q73",
-  "valeur": 1,
-  "justification": "Estimation provisoire fondée sur les positions publiques connues du mouvement ; à sourcer par scrutin ou programme et à faire valider par la campagne.",
-  "sources": [
-   {
-    "titre": "Site du mouvement ou du candidat",
-    "url": "https://fr.wikipedia.org/wiki/Xavier_Bertrand",
-    "date": "2026-12-22"
-   },
-   {
-    "titre": "Scrutins publics de l'Assemblée nationale (17e législature)",
-    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins",
-    "date": "2026-12-22"
-   }
-  ],
+  "valeur": null,
+  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
+  "sources": [],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "villepin",
@@ -24331,9 +24733,20 @@
  {
   "candidat": "polony",
   "question": "q73",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -1,
+  "justification": "Sur franceinfo (17 décembre 2026), Natacha Polony a jugé « une honte » qu'il y ait « plus de médecins tunisiens en France qu'il n'y en a en Tunisie », dénonçant le recours massif aux médecins étrangers et la fuite des cerveaux imposée à des pays tiers ; elle propose un service territorial obligatoire de trois ans pour les jeunes praticiens français. Position indirecte : dénoncer ce recours massif est incompatible avec l'idée de faciliter davantage l'exercice des médecins diplômés hors UE.",
+  "sources": [
+   {
+    "titre": "franceinfo – Natacha Polony : « C'est une honte, il y a plus de médecins tunisiens en France qu'il n'y en a en Tunisie »",
+    "url": "https://www.youtube.com/watch?v=CZOxoEqwZ2w",
+    "date": "2026-12-17"
+   },
+   {
+    "titre": "Observatoire 2027 – Natacha Polony sur franceinfo (17 décembre 2026)",
+    "url": "https://observatoire2027.fr/video/CZOxoEqwZ2w/",
+    "date": "2026-12-17"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -26315,9 +26728,20 @@
  {
   "candidat": "villepin",
   "question": "q79",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -1,
+  "justification": "Le programme ne supprime pas Parcoursup mais le recalibre en instrument d'aide à la décision. Il appelle aussi à sa remise à plat grâce à un « parcours d'orientation humain ».",
+  "sources": [
+   {
+    "titre": "Réussir à nouveau, chapitre 20 (proposition 196) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+    "date": "2026-11-20"
+   },
+   {
+    "titre": "Appel à la paix civile et sociale — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/articles/appel-paix-civile-sociale.html",
+    "date": "2026-10-21"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -26402,9 +26826,25 @@
  {
   "candidat": "polony",
   "question": "q79",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -1,
+  "justification": "Sur BFMTV (21 octobre 2026), Natacha Polony déclare : « Je ne suis pas pour supprimer, en revanche réformer » Parcoursup, en dénonçant l'absence de transparence des algorithmes. Sur franceinfo (25 octobre), elle précise : « on allait réformer Parcoursup, pas l'abolir parce qu'en fait Parcoursup n'est pas en soi le problème ».",
+  "sources": [
+   {
+    "titre": "BFMTV – Parcoursup : « Je ne suis pas pour supprimer mais réformer », explique Natacha Polony",
+    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-parcoursup-je-ne-suis-pas-pour-supprimer-mais-reformer-explique-natacha-polony_VN-202610210972.html",
+    "date": "2026-10-21"
+   },
+   {
+    "titre": "Objectif 2027 – Natacha Polony (franceinfo, « Le Grand enjeu », 25 octobre 2026)",
+    "url": "https://objectif2027.fr/candidats/natacha-polony/",
+    "date": "2026-10-25"
+   },
+   {
+    "titre": "Au crible 2027 – Natacha Polony : idées (RMC et BFMTV, 24 novembre 2026 : « il faut le réformer totalement »)",
+    "url": "https://aucrible2027.com/candidat/natacha-polony/idees/",
+    "date": "2026-11-24"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -26987,9 +27427,20 @@
  {
   "candidat": "villepin",
   "question": "q81",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Le programme veut faire de l'éducation nationale un lieu d'accélération des prises de conscience, « en déconstruisant les clichés de genre et en laissant s'exprimer la diversité des identités de genre », et crée un Parcours humaniste incluant une éducation « à la compréhension du corps, à l'altérité ». L'éducation à la sexualité n'y est pas nommée en tant que telle.",
+  "sources": [
+   {
+    "titre": "Réussir à nouveau, chapitre 18 (introduction) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-18.html",
+    "date": "2026-11-20"
+   },
+   {
+    "titre": "Réussir à nouveau, chapitre 20 (proposition 203) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+    "date": "2026-11-20"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -27270,9 +27721,30 @@
  {
   "candidat": "bertrand",
   "question": "q82",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 2,
+  "justification": "Xavier Bertrand propose de soumettre aux Français, par référendum, le retour à un septennat unique et non renouvelable pour le président de la République. Il indique par ailleurs qu'il n'exercerait lui-même qu'un seul mandat, de cinq ans.",
+  "sources": [
+   {
+    "titre": "Le Figaro – « Je n'ai pas le profil d'une prise de guerre, je trace ma route » (reproduit sur nousfrance.fr)",
+    "url": "https://www.nousfrance.fr/2026/08/je-nai-pas-le-profil-dune-prise-de-guerre-je-trace-ma-route-le-pari-de-xavier-bertrand-pour-simposer-comme-candidat-de-la-droite-et-du-centre-le-figaro/",
+    "date": "2026-08-04"
+   },
+   {
+    "titre": "L'Opinion – Présidentielle 2027 : Xavier Bertrand, un non-candidat en campagne (reproduit sur nousfrance.fr)",
+    "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+    "date": "2026-08-19"
+   },
+   {
+    "titre": "AFP – Xavier Bertrand se présente comme le « candidat des classes moyennes », contre « les extrêmes » (reproduit sur nousfrance.fr)",
+    "url": "https://www.nousfrance.fr/2025/10/xavier-bertrand-se-presente-comme-le-candidat-des-classes-moyennes-contre-les-extremes-afp/",
+    "date": "2025-10-25"
+   },
+   {
+    "titre": "La Provence – Rencontres économiques d'Aix : « Il faut une République des territoires et un mandat unique » (reproduit sur nousfrance.fr)",
+    "url": "https://www.nousfrance.fr/2026/07/rencontres-economiques-daix-il-faut-une-republique-des-territoires-et-un-mandat-unique-pour-xavier-bertrand-la-provence/",
+    "date": "2026-07-05"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -27671,22 +28143,22 @@
  {
   "candidat": "asselineau",
   "question": "q83",
-  "valeur": 1,
-  "justification": "Estimation provisoire fondée sur les positions publiques connues du mouvement ; à sourcer par scrutin ou programme et à faire valider par la campagne.",
+  "valeur": -1,
+  "justification": "Le programme 2017 réduit le nombre de sénateurs de 348 à 101 (un par département) et celui de 2022 à environ 100, avec une réduction de 35 % du nombre de parlementaires. Le Sénat est donc maintenu et fortement réduit, mais ni supprimé ni fusionné avec une autre assemblée.",
   "sources": [
    {
-    "titre": "Site du mouvement ou du candidat",
-    "url": "https://www.upr.fr",
-    "date": "2026-12-22"
+    "titre": "Programme présidentiel 2017 de François Asselineau (upr.fr), mesure 46",
+    "url": "https://upr.fr/notre-programme/programme-2017",
+    "date": "2026-12-23"
    },
    {
-    "titre": "Scrutins publics de l'Assemblée nationale (17e législature)",
-    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins",
-    "date": "2026-12-22"
+    "titre": "Programme présidentiel 2022 de François Asselineau (upr.fr)",
+    "url": "https://upr.fr/notre-programme/programme-2022",
+    "date": "2022-02-15"
    }
   ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "polony",
@@ -28712,9 +29184,25 @@
  {
   "candidat": "asselineau",
   "question": "q86",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 0,
+  "justification": "Le programme 2017 prévoit l'« inéligibilité à vie pour les élus condamnés », et l'UPR la réclame en 2019 pour toute personne « condamnée définitivement pour corruption ou détournement de fonds publics ». En 2025, François Asselineau soutient l'application de la loi par les juges tout en critiquant l'inéligibilité comme une entrave à la démocratie ; aucune source ne traite le cas d'une condamnation faisant l'objet d'un appel.",
+  "sources": [
+   {
+    "titre": "Programme présidentiel 2017 de François Asselineau (upr.fr)",
+    "url": "https://upr.fr/notre-programme/programme-2017",
+    "date": "2026-12-23"
+   },
+   {
+    "titre": "Communiqué UPR : l'UPR demande à Richard Ferrand de présenter sa démission de la présidence de l'Assemblée nationale (upr.fr)",
+    "url": "https://upr.fr/communiques-de-presse/communique-de-presse-12-septembre-2019-17h00-lupr-demande-a-richard-ferrand-davoir-la-decence-de-presenter-sa-demission-de-la-presidence-de-lassemblee-nationale",
+    "date": "2019-09-12"
+   },
+   {
+    "titre": "Marine Le Pen inéligible pour 2027 (upr.fr)",
+    "url": "https://upr.fr/analyses/marine-le-pen-ineligible-pour-2027",
+    "date": "2025-03-31"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -28981,9 +29469,20 @@
  {
   "candidat": "villepin",
   "question": "q87",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 2,
+  "justification": "Le programme propose de renforcer l'autonomie fiscale des collectivités, de redonner du pouvoir aux communes (Conseil des communes mensuel) et de poursuivre la décentralisation.",
+  "sources": [
+   {
+    "titre": "Réussir à nouveau, chapitre 8 (propositions 77, 78 et 80) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+    "date": "2026-11-20"
+   },
+   {
+    "titre": "Présidentielle 2027 : que retenir des 258 propositions du programme de Dominique de Villepin — LCP",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+    "date": "2026-11-20"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -29079,9 +29578,20 @@
  {
   "candidat": "polony",
   "question": "q87",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Son engagement « Rendre aux maires leur pouvoir d'agir » prévoit de restaurer l'autonomie fiscale des communes, de simplifier les normes et de garantir le financement des compétences transférées. Sur RMC-BFMTV (24 novembre 2026), elle a déclaré que « les maires ont besoin d'autonomie fiscale » et que la suppression de la taxe d'habitation a désorganisé la vie communale ; son projet ne détaille pas de nouveaux pouvoirs pour les régions.",
+  "sources": [
+   {
+    "titre": "Natacha Polony – Programme Outre-mer, engagement 1 « Rendre aux maires leur pouvoir d'agir » (version du 29 novembre 2026)",
+    "url": "https://www.npolony.fr/projet/outre-mer",
+    "date": "2026-11-29"
+   },
+   {
+    "titre": "Observatoire 2027 – Natacha Polony sur RMC-BFMTV : « Les maires ont besoin d'autonomie fiscale » (extrait à 20 min 27 s)",
+    "url": "https://observatoire2027.fr/video/jBlFECCVs-Y/",
+    "date": "2026-11-24"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -29384,9 +29894,15 @@
  {
   "candidat": "asselineau",
   "question": "q88",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 2,
+  "justification": "Le programme 2017 prévoit de « renforcer la loi relative à la solidarité et au renouvellement urbains (loi SRU) et renforcer les sanctions financières contre les municipalités qui se refusent à la construction de logements sociaux », ainsi que de relancer la construction de logements sociaux.",
+  "sources": [
+   {
+    "titre": "Programme présidentiel 2017 de François Asselineau (upr.fr)",
+    "url": "https://upr.fr/notre-programme/programme-2017",
+    "date": "2026-12-23"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -30292,9 +30808,25 @@
  {
   "candidat": "villepin",
   "question": "q91",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 0,
+  "justification": "Le programme maintient le ZAN, assorti d'un marché intercommunal des droits à artificialiser. Il propose en parallèle de densifier et de réduire le code de l'urbanisme d'un facteur quatre.",
+  "sources": [
+   {
+    "titre": "Réussir à nouveau, chapitre 22 (proposition 221) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
+    "date": "2026-11-20"
+   },
+   {
+    "titre": "Réussir à nouveau, chapitre 12 (propositions 107 et 109) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+    "date": "2026-11-20"
+   },
+   {
+    "titre": "Réussir à nouveau, chapitre 5 (proposition 49) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html",
+    "date": "2026-11-20"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -32060,9 +32592,25 @@
  {
   "candidat": "villepin",
   "question": "q96",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -1,
+  "justification": "Interrogé sur le projet d'interdire le voile dans l'espace public, il a répondu : « Je ne vois pas l'intérêt de détruire la paix sociale dans notre pays », en dénonçant la stigmatisation. Lors de sa conférence de presse du 20 novembre, il a déclaré vouloir « pas une laïcité de combat ».",
+  "sources": [
+   {
+    "titre": "Interdiction du voile : après Ségolène Royal, Dominique de Villepin prend position — TSA Algérie",
+    "url": "https://www.tsa-algerie.com/interdiction-du-voile-apres-segolene-royal-dominique-de-villepin-prend-position/",
+    "date": "2026-09-20"
+   },
+   {
+    "titre": "Dominique de Villepin sur LCI (transcription) — Polyfact",
+    "url": "https://www.polyfact.com/videos/NbDOjfYfWGM",
+    "date": "2026-09-18"
+   },
+   {
+    "titre": "Villepin : laïcité, Algérie, Proche-Orient — conférence de presse — Oumma",
+    "url": "https://oumma.com/villepin-laicite-algerie-proche-orient-conference-presse/",
+    "date": "2026-11-27"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -32454,18 +33002,45 @@
  {
   "candidat": "philippot",
   "question": "q97",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -2,
+  "justification": "Les Patriotes dénoncent, dans une pétition, une « obligation d'identification numérique généralisée pour tous les internautes » (un « Pass numérique ») et un « fichage » centralisé ; ils disent « Non au Pass numérique » et « Non à la surveillance généralisée et à la censure », en défendant le droit à la vie privée.",
+  "sources": [
+   {
+    "titre": "Les Patriotes – NON au Pass Numérique ! (pétition)",
+    "url": "https://les-patriotes.fr/non-au-pass-numerique/",
+    "date": "2026-12-23"
+   },
+   {
+    "titre": "Les Patriotes – Macron veut interdire les réseaux sociaux : on refuse ! (pétition)",
+    "url": "https://les-patriotes.fr/macron-veut-interdire-les-reseaux-sociaux-on-refuse/",
+    "date": "2025-06-11"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
  {
   "candidat": "asselineau",
   "question": "q97",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": -2,
+  "justification": "En juillet 2026, l'UPR qualifie de « liberticide » la loi qui exige que chaque internaute décline son identité sur les réseaux sociaux, et annonce : « nous abrogerons bien sûr cette loi liberticide dès notre arrivée au pouvoir en 2027 ». Le programme 2017 prévoit par ailleurs de « garantir l'anonymat sur Internet » et « le principe du droit à l'anonymat ».",
+  "sources": [
+   {
+    "titre": "Macron félicite le Vietnam pour sa censure des réseaux sociaux (upr.fr)",
+    "url": "https://upr.fr/analyses/macron-felicite-le-vietnam-pour-sa-censure-des-reseaux-sociaux",
+    "date": "2026-07-24"
+   },
+   {
+    "titre": "Énième trahison : le RN s'abstient sur le flicage des réseaux sociaux (upr.fr)",
+    "url": "https://upr.fr/analyses/enieme-trahison-le-rn-sabstient-sur-le-flicage-des-reseaux-sociaux",
+    "date": "2026-12-23"
+   },
+   {
+    "titre": "Programme présidentiel 2017 de François Asselineau (upr.fr)",
+    "url": "https://upr.fr/notre-programme/programme-2017",
+    "date": "2026-12-23"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -32821,22 +33396,22 @@
  {
   "candidat": "asselineau",
   "question": "q98",
-  "valeur": 1,
-  "justification": "Estimation provisoire fondée sur les positions publiques connues du mouvement ; à sourcer par scrutin ou programme et à faire valider par la campagne.",
+  "valeur": -2,
+  "justification": "François Asselineau présente comme mesure de son programme la « suppression intégrale de la publicité sur les chaînes publiques » et un cahier des charges redonnant au service public audiovisuel son rôle d'éducation populaire, avec la création d'un service public de l'information et de la culture doté de moyens et la renationalisation de TF1. En 2017, l'UPR dénonce le « démantèlement progressif » de l'audiovisuel public et rappelle son programme de « développement de l'audiovisuel public ».",
   "sources": [
    {
-    "titre": "Site du mouvement ou du candidat",
-    "url": "https://www.upr.fr",
-    "date": "2026-12-22"
+    "titre": "Réclamant la suppression intégrale de la publicité sur les chaînes publiques, le patron de M6 valide a posteriori le programme de l'UPR (upr.fr)",
+    "url": "https://upr.fr/essentiels/reclamant-suppression-integrale-de-publicite-chaines-publiques-de-television-patron-de-m6-valide-a-posteriori-justesse-programme-de-lupr",
+    "date": "2018-02-11"
    },
    {
-    "titre": "Scrutins publics de l'Assemblée nationale (17e législature)",
-    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins",
-    "date": "2026-12-22"
+    "titre": "L'UPR soutient les salariés de France Télévisions et propose un débat national sur le Frexit (upr.fr)",
+    "url": "https://upr.fr/communiques-de-presse/lupr-soutient-les-salaries-de-france-televisions-et-propose-un-debat-national-sur-le-frexit",
+    "date": "2017-12-12"
    }
   ],
   "valideParCampagne": false,
-  "misAJour": "2026-12-22"
+  "misAJour": "2026-12-23"
  },
  {
   "candidat": "polony",
@@ -33828,9 +34403,15 @@
  {
   "candidat": "villepin",
   "question": "q101",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Dans son manifeste, il propose de redéfinir la doctrine de dissuasion pour mieux prendre en compte les intérêts de sécurité européens, par discussion avec les principaux partenaires puis avec l'ensemble des États de l'Union, dans le cadre du Conseil de sécurité européen. Il juge encourageante la « dissuasion avancée » mais pose des garde-fous : elle ne doit pas s'insérer dans le cadre de l'OTAN.",
+  "sources": [
+   {
+    "titre": "Le moment européen : manifeste pour une Europe souveraine — Dominique de Villepin, Le Grand Continent / La France humaniste",
+    "url": "https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html",
+    "date": "2026-03-06"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
@@ -34175,9 +34756,25 @@
  {
   "candidat": "villepin",
   "question": "q102",
-  "valeur": null,
-  "justification": "Position non établie à partir de sources publiques suffisantes : cette question ne rapporte aucun point à ce candidat.",
-  "sources": [],
+  "valeur": 1,
+  "justification": "Le programme propose un cadre durable de rapprochement avec l'Ukraine, par jalons et seuils, menant à une « adhésion à droits graduels ». Il juge toutefois « indispensables » une réforme de la gouvernance de l'Union et des modalités d'élargissement, l'arrivée de l'Ukraine « ne manque pas d'interroger » sur son poids institutionnel et les transferts financiers, et son manifeste évoque une procédure accélérée par seuils d'intégration ou un statut d'association renforcé.",
+  "sources": [
+   {
+    "titre": "Réussir à nouveau, chapitre 11 (proposition 98) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+    "date": "2026-11-20"
+   },
+   {
+    "titre": "Réussir à nouveau, chapitre 10 (introduction) — La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+    "date": "2026-11-20"
+   },
+   {
+    "titre": "Le moment européen : manifeste pour une Europe souveraine — Dominique de Villepin, Le Grand Continent / La France humaniste",
+    "url": "https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html",
+    "date": "2026-03-06"
+   }
+  ],
   "valideParCampagne": false,
   "misAJour": "2026-12-23"
  },
