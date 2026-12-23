@@ -11,6 +11,8 @@ export default defineConfig({
   trailingSlash: 'never',
   build: { format: 'file' },
   integrations: [preact(), sitemap()],
+  // Pas de ressource en data: URI : la CSP (font-src 'self') les bloquerait.
+  vite: { build: { assetsInlineLimit: 0 } },
   security: {
     csp: {
       directives: [

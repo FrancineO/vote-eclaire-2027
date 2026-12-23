@@ -10,12 +10,28 @@ const { titre } = Astro.props;
 const title = titre ? `${titre} · ${site.nom}` : site.nom;
 const canonique = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '').replace(/\/index$/, '/'), site.url).href;
 const image = new URL(u('/og-image.png'), site.url).href;
-const chemin = Astro.url.pathname.replace(/\/$/, '');
-const actif = (href: string) => chemin === u(href);
-const nav = [
+const chemin = Astro.url.pathname.replace(/(\/index)?(\.html)?\/?$/, '');
+const actif = (href: string) => {
+  const cible = u(href).replace(/\/$/, '');
+  return href === '/' ? chemin === cible : chemin === cible || chemin.startsWith(`${cible}/`);
+};
+const onglets = [
   ['/questionnaire', 'Questionnaire'],
   ['/candidats', 'Candidats'],
   ['/comparer', 'Comparer'],
+];
+const menu = [
+  { titre: 'Le site', liens: [['/', 'Accueil'], ...onglets] },
+  {
+    titre: 'En savoir plus',
+    liens: [
+      ['/methodologie', 'Méthodologie'],
+      ['/sources', 'Sources'],
+      ['/donnees', 'Données ouvertes'],
+      ['/a-propos', 'À propos'],
+      ['/soutenir', 'Soutenir le projet'],
+    ],
+  },
 ];
 ---
 <!doctype html>
@@ -46,16 +62,84 @@ const nav = [
     <header class="site">
       <div class="in">
         <a class="brand" href={u('/')}><Logo /><span>Vote éclairé <b>2027</b></span></a>
-        <nav aria-label="Navigation principale">
-          {nav.map(([href, label]) => <a href={u(href)} aria-current={actif(href) ? 'page' : undefined}>{label}</a>)}
+        <nav class="tabs" aria-label="Navigation principale">
+          {onglets.map(([href, label]) => <a href={u(href)} aria-current={actif(href) ? 'page' : undefined}>{label}</a>)}
         </nav>
+        <button type="button" class="burger" aria-expanded="false" aria-controls="menu-panneau" aria-label="Ouvrir le menu"><span></span></button>
+        <div class="panneau" id="menu-panneau">
+          <nav aria-label="Menu complet">
+            {menu.map((g) => (
+              <div class="grp">
+                <p>{g.titre}</p>
+                {g.liens.map(([href, label]) => <a href={u(href)} aria-current={actif(href) ? 'page' : undefined}>{label}</a>)}
+              </div>
+            ))}
+          </nav>
+        </div>
       </div>
     </header>
+    <nav class="tabs-m" aria-label="Navigation principale">
+      {onglets.map(([href, label]) => <a href={u(href)} aria-current={actif(href) ? 'page' : undefined}>{label}</a>)}
+    </nav>
     {site.modeDemo && <div class="banner">{site.messageDemo}</div>}
     <main id="contenu"><slot /></main>
     <footer>
       <p>Cet outil ne donne pas de consigne de vote. Vos réponses restent dans votre navigateur. Les couleurs sont un repère visuel et n'expriment aucune préférence.</p>
       <p><a href={u('/methodologie')}>Méthodologie</a> · <a href={u('/sources')}>Sources</a> · <a href={u('/soutenir')}>Soutenir</a> · <a href={u('/a-propos')}>À propos</a> · <a href={u('/confidentialite')}>Confidentialité</a> · <a href={u('/mentions-legales')}>Mentions légales</a></p>
     </footer>
+    <script>
+      const entete = document.querySelector<HTMLElement>('header.site');
+      const bouton = entete?.querySelector<HTMLButtonElement>('.burger');
+      if (entete && bouton) {
+        entete.dataset.js = '';
+        const SEUIL_COMPACT = 56;
+        const SEUIL_ETENDU = 32;
+        let compact = false;
+        let planifie = false;
+
+        const ouvert = () => 'ouvert' in entete.dataset;
+        const ouvrir = (oui: boolean) => {
+          if (oui) entete.dataset.ouvert = '';
+          else delete entete.dataset.ouvert;
+          bouton.setAttribute('aria-expanded', String(oui));
+          bouton.setAttribute('aria-label', oui ? 'Fermer le menu' : 'Ouvrir le menu');
+        };
+        const majScroll = () => {
+          planifie = false;
+          const y = window.scrollY;
+          if (!compact && y > SEUIL_COMPACT) {
+            compact = true;
+            entete.dataset.compact = '';
+          } else if (compact && y < SEUIL_ETENDU) {
+            compact = false;
+            delete entete.dataset.compact;
+            ouvrir(false);
+          }
+        };
+
+        window.addEventListener('scroll', () => {
+          if (!planifie) {
+            planifie = true;
+            requestAnimationFrame(majScroll);
+          }
+        }, { passive: true });
+        bouton.addEventListener('click', () => ouvrir(!ouvert()));
+        document.addEventListener('click', (e) => {
+          if (ouvert() && !entete.contains(e.target as Node)) ouvrir(false);
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && ouvert()) {
+            ouvrir(false);
+            bouton.focus();
+          }
+        });
+        entete.addEventListener('focusout', (e) => {
+          const vers = e.relatedTarget as Node | null;
+          if (ouvert() && vers && !entete.contains(vers)) ouvrir(false);
+        });
+        window.addEventListener('pageshow', () => ouvrir(false));
+        majScroll();
+      }
+    </script>
   </body>
 </html>
