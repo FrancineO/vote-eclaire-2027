@@ -151,7 +151,7 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
       </div>
       <p>
         <button
-          class="btn sec"
+          class="btn ghost"
           type="button"
           onClick={() => {
             if (confirm('Effacer toutes vos réponses ?')) { effacer(); location.href = u('/questionnaire'); }

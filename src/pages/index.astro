@@ -10,14 +10,26 @@ const courte = questions.filter((q) => q.essentielle).length;
 ---
 <Base>
   <section class="hero">
+    <p class="eyebrow">Présidentielle 2027 · neutre et open source</p>
     <h1>Trouvez les candidats les plus <em>proches de vos idées</em></h1>
-    <p>{site.slogan}</p>
-    <p class="muted">Test de {courte}, {standard} ou {questions.length} questions au choix · aucune donnée collectée</p>
+    <p class="lead">{site.slogan}</p>
+    <p class="muted">Test de {courte}, {standard} ou {questions.length} questions au choix</p>
     <p class="row">
       <a class="btn light" href={u('/questionnaire')}>Trouver qui me ressemble</a>
     </p>
+    <ul class="trust">
+      <li>Gratuit</li>
+      <li>Sans inscription</li>
+      <li>Aucune donnée collectée</li>
+    </ul>
     <div class="tags-strip" aria-hidden="true">{candidats.map((c) => <i data-c={c.id} />)}</div>
   </section>
+
+  <ol class="steps">
+    <li><strong>Répondez</strong><span>À des affirmations concrètes, thème par thème. Vous pouvez passer une question ou la compter double.</span></li>
+    <li><strong>Comparez</strong><span>Votre proximité avec chaque candidat est calculée dans votre navigateur, au global et par thème.</span></li>
+    <li><strong>Approfondissez</strong><span>Points communs, désaccords et votes à l'Assemblée nationale quand ils existent.</span></li>
+  </ol>
 
   <h2>Les {candidats.length} candidats intégrés</h2>
   <p class="muted">Classés par ordre alphabétique. Chaque couleur identifie un mouvement.</p>

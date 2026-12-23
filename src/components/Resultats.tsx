@@ -160,7 +160,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
             <div class="avatar lg" aria-hidden="true">
               {cand(s.candidat).photo ? <img src={cand(s.candidat).photo!} alt="" width="72" height="72" /> : cand(s.candidat).nomFamille[0]}
             </div>
-            <div class="muted">{i + 1}{i === 0 ? 'er' : 'e'}</div>
+            <div class="rang">{i + 1}{i === 0 ? 'er' : 'e'}</div>
             <div class="pct">{pct(s.score) ?? '—'} %</div>
             <strong>{cand(s.candidat).nom}</strong>
             <br />

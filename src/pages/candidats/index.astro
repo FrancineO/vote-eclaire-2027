@@ -12,8 +12,8 @@ import { candidats, site } from '../../lib/data';
     {candidats.map((c) => (
       <a class="card cand" data-c={c.id} href={u(`/candidats/${c.id}`)}>
         <div class="row"><Avatar c={c} /><div><strong>{c.nom}</strong><br /><span class="tag">{c.parti}</span></div>{c.logo && <img class="logo-parti" src={c.logo} alt={`Logo ${c.parti}`} loading="lazy" />}</div>
-        <Couverture id={c.id} />
         <p class="muted">{c.bio}</p>
+        <Couverture id={c.id} />
       </a>
     ))}
   </div>

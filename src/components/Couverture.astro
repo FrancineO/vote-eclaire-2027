@@ -4,5 +4,6 @@ const { id } = Astro.props;
 const k = couverture(id);
 ---
 <p class="couv">
-  {k.renseignees} / {k.total} positions renseignées · <span class="etat">{k.sourcees === 0 ? 'estimations provisoires' : `${k.sourcees} sourcées`}</span>
+  <span>{k.renseignees} / {k.total} positions renseignées</span>
+  <span class:list={['etat', { ok: k.sourcees > 0 }]}>{k.sourcees === 0 ? 'estimations provisoires' : `${k.sourcees} sourcées`}</span>
 </p>
