@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import Contact from '../components/Contact';
+import { u } from '../lib/url';
+import { site } from '../lib/data';
+---
+<Base titre="Contact">
+  <h1>Contact</h1>
+  <p>Un bug, une position ou un axe de campagne inexact, une question à ajouter, une idée ? Écrivez à l'auteur du site. Le projet est bénévole : les réponses peuvent prendre du temps, mais chaque message est lu.</p>
+  <p class="muted">Ce formulaire ne transmet rien depuis ce site : il prépare un e-mail dans votre messagerie, que vous relisez avant de l'envoyer. Pour une correction, indiquez de préférence une source. N'indiquez pas vos opinions politiques ni de données personnelles inutiles. Détails dans la <a href={u('/confidentialite')}>page Confidentialité</a>.</p>
+  <Contact client:load adresse={site.contact} />
+  <noscript><p class="warn">JavaScript est désactivé : écrivez directement à <a href={`mailto:${site.contact}`}>{site.contact}</a>.</p></noscript>
+  <p class="muted">Vous préférez un suivi public ? Ouvrez une <a href={`${site.depot}/issues`}>issue sur le dépôt</a> (compte GitHub requis).</p>
+</Base>

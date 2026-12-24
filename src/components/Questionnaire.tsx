@@ -1,4 +1,5 @@
 import { u } from '../lib/url';
+import { lienContact } from '../lib/contact';
 import { useEffect, useState } from 'preact/hooks';
 import type { Question, Reponses, Theme, Valeur } from '../lib/types';
 import { LIBELLES_VALEUR, VALEURS } from '../lib/data';
@@ -125,6 +126,7 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
           {q.pour && <p><strong>Pour :</strong> {q.pour}</p>}
           {q.contre && <p><strong>Contre :</strong> {q.contre}</p>}
           <p><strong>Aujourd'hui :</strong> {q.explication}</p>
+          <p class="muted"><a href={lienContact({ type: 'correction', sujet: `Question « ${q.affirmation} »`, page: u('/questionnaire') })}>Signaler un problème sur cette question</a></p>
         </div>
       </details>
       <div key={`c-${q.id}`} class="choices slide" role="group" aria-label="Votre réponse">

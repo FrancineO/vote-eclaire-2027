@@ -1,5 +1,6 @@
 ---
 import { u } from '../lib/url';
+import { lienContact } from '../lib/contact';
 import Base from '../layouts/Base.astro';
 import { candidats, questions, positions, site, couverture, statsPositions } from '../lib/data';
 import votesJson from '../data/votes.json';
@@ -73,5 +74,5 @@ const lienQ = (id: string) => questions.find((q) => q.id === id);
     <li>Étendre les scrutins comparables aux {questions.length - votes.liens.length} questions qui n'en ont pas.</li>
     <li>Soumettre les positions aux équipes de campagne pour validation.</li>
   </ul>
-  <p>Une position vous paraît inexacte ? Écrivez à <a href={`mailto:${site.contact}`}>{site.contact}</a> ou ouvrez une <a href={`${site.depot}/issues`}>issue</a>, en indiquant la source : elle sera corrigée. Toutes les données sont ouvertes dans la page <a href={u('/donnees')}>Données</a>.</p>
+  <p>Une position vous paraît inexacte ? <a href={lienContact({ type: 'correction', sujet: 'Source ou position inexacte', page: Astro.url.pathname })}>Signalez-la</a> (ou écrivez à <a href={`mailto:${site.contact}`}>{site.contact}</a>), ou ouvrez une <a href={`${site.depot}/issues`}>issue</a>, en indiquant la source : elle sera corrigée. Toutes les données sont ouvertes dans la page <a href={u('/donnees')}>Données</a>.</p>
 </Base>

@@ -1,5 +1,6 @@
 ---
 import { u } from '../../lib/url';
+import { lienContact } from '../../lib/contact';
 import Avatar from '../../components/Avatar.astro';
 import Couverture from '../../components/Couverture.astro';
 import Base from '../../layouts/Base.astro';
@@ -11,6 +12,7 @@ export function getStaticPaths() {
 }
 const { c } = Astro.props;
 const cov = couverture(c.id);
+const page = Astro.url.pathname;
 ---
 <Base titre={c.nom}>
   <p><a href={u('/candidats')}>← Tous les candidats</a></p>
@@ -29,13 +31,14 @@ const cov = couverture(c.id);
       {c.liens.site && <a href={c.liens.site}>Site officiel</a>}
       {c.liens.candidature && <> · <a href={c.liens.candidature}>Source de la candidature</a></>}
       {c.liens.programme && <> · <a href={c.liens.programme}>Programme</a></>}
+      {' '}· <a href={lienContact({ type: 'correction', sujet: `Fiche de ${c.nom}`, page })}>Signaler une erreur</a>
     </p>
     {c.photoCredit && <p class="muted credit">Photo : {c.photoCredit}{c.liens.photo && <> (<a href={c.liens.photo}>source</a>)</>}{c.logoCredit && <> · {c.logoCredit}{c.liens.logo && <> (<a href={c.liens.logo}>source</a>)</>}</>}</p>}
   </section>
   <div class="card">
     <h2>Axes de campagne</h2>
     <ul>{c.propositions.map((p) => <li><span class="chip-theme">{themeParId.get(p.theme)?.libelle}</span> {p.texte} <a class="muted" href={p.source.url}>{p.source.titre}</a> <span class="muted">({p.source.date})</span></li>)}</ul>
-    <p class="muted">Mesures que le candidat met lui-même en avant, reformulées brièvement ; chacune renvoie à la source où elle est énoncée. <a href={u('/axes')}>Voir les axes de tous les candidats, par thème</a>.</p>
+    <p class="muted">Mesures que le candidat met lui-même en avant, reformulées brièvement ; chacune renvoie à la source où elle est énoncée. <a href={u('/axes')}>Voir les axes de tous les candidats, par thème</a>. Un axe inexact ou manquant ? <a href={lienContact({ type: 'correction', sujet: `Axes de campagne de ${c.nom}`, page })}>Signalez-le</a>.</p>
   </div>
   <h2>Positions sur les {questions.length} sujets</h2>
   <p class="warn">{cov.renseignees} positions sur {cov.total} sont rattachées à une source précise (dépliez un sujet pour la voir). Les {cov.total - cov.renseignees} autres sont inconnues : elles ne rapportent aucun point. Aucune n'est validée par la campagne.</p>
@@ -49,6 +52,7 @@ const cov = couverture(c.id);
             <summary>{q.affirmation} <Meter valeur={p?.valeur} /> <strong>{libelleValeur(p?.valeur)}</strong></summary>
             <p>{p?.justification}</p>
             <ul>{p?.sources.map((s) => <li><a href={s.url}>{s.titre}</a> ({s.date})</li>)}</ul>
+            <p class="muted signaler"><a href={lienContact({ type: 'correction', sujet: `Position de ${c.nom} sur « ${q.affirmation} »`, page })}>Signaler une erreur sur cette position</a></p>
           </details>
         );
       })}

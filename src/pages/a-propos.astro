@@ -1,5 +1,6 @@
 ---
 import { u } from '../lib/url';
+import { lienContact } from '../lib/contact';
 import Base from '../layouts/Base.astro';
 import { site } from '../lib/data';
 ---
@@ -8,5 +9,5 @@ import { site } from '../lib/data';
   <p>{site.nom} est un projet personnel et bénévole, sans financement politique, qui aide chacun à comparer ses opinions aux positions déclarées des mouvements politiques.</p>
   <p>Le code et les données sont ouverts : <a href={site.depot}>dépôt</a> · <a href={u('/donnees')}>données ouvertes</a> · <a href={u('/methodologie')}>méthodologie</a>.</p>
   <p>Vous pouvez <a href={u('/soutenir')}>soutenir le projet</a> si vous le souhaitez.</p>
-  <p>Contact : <a href={`mailto:${site.contact}`}>{site.contact}</a></p>
+  <p>Contact : <a href={lienContact()}>formulaire de contact</a> (bug, correction, suggestion) ou <a href={`mailto:${site.contact}`}>{site.contact}</a></p>
 </Base>

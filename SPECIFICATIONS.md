@@ -151,7 +151,7 @@ Pour chaque candidat officiel :
 - **À propos :** qui porte le projet, indépendance, absence de financement, contact.
 - **Mentions légales & confidentialité :** éditeur, hébergeur, traitement des données (cf. §6).
 - **Données ouvertes :** téléchargement du fichier JSON des questions et positions (licence ODbL ou Etalab 2.0).
-- **Signaler une erreur :** formulaire ou lien vers une issue GitHub / adresse e-mail.
+- **Signaler une erreur / contacter l'auteur :** page `/contact`, formulaire qui prépare un e-mail (`mailto:`) dans la messagerie du visiteur : aucun serveur, aucun service tiers, rien n'est transmis ni stocké par le site. Types de message : bug, correction (position, axe, question, source), suggestion, droit de réponse, autre. Des liens « Signaler une erreur » préremplissent le formulaire (type, sujet, page) depuis les fiches candidats (fiche, axes, chaque position), le questionnaire (chaque question), la page Axes, Sources et Méthodologie. Bouton « Copier le message » et aperçu en repli si aucune messagerie ne s'ouvre.
 
 ---
 

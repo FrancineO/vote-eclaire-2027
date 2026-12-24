@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { u } from '../lib/url';
 ---
 <Base titre="Confidentialité">
   <h1>Confidentialité</h1>
@@ -8,6 +9,7 @@ import Base from '../layouts/Base.astro';
     <li>Vos réponses sont stockées uniquement dans le <code>localStorage</code> de votre navigateur et le calcul s'effectue sur votre appareil.</li>
     <li>Le bouton « Effacer mes réponses » du questionnaire supprime ces données.</li>
     <li>Aucun cookie, aucun traceur publicitaire, aucun script ou police tiers.</li>
+    <li>Le <a href={u('/contact')}>formulaire de contact</a> ne transmet rien depuis le site : il prépare un e-mail dans votre messagerie, que vous relisez avant de l'envoyer. Si vous l'envoyez, votre adresse et votre message arrivent dans la boîte de l'auteur et ne servent qu'à vous répondre.</li>
   </ul>
   <p>Le lien « Soutenir » mène vers Liberapay ou Buy Me a Coffee, des services tiers qui ont leur propre politique de confidentialité. Nous ne recevons aucune information sur les donateurs en dehors de ce que ces plateformes nous transmettent, et vos réponses au questionnaire ne sont jamais transmises.</p>
 </Base>

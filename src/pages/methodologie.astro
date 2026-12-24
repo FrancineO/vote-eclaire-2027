@@ -1,5 +1,6 @@
 ---
 import { u } from '../lib/url';
+import { lienContact } from '../lib/contact';
 import Base from '../layouts/Base.astro';
 import { axes, questions, site, statsPositions } from '../lib/data';
 const axeDe = (id: string) => questions.filter((q) => q.axe?.id === id);
@@ -41,5 +42,5 @@ score(c)     = Σ poids × accord / Σ poids</pre>
     </section>
   ))}
   <h2>Limites et contestation</h2>
-  <p>L'outil mesure une proximité sur ces sujets uniquement et ne constitue pas une consigne de vote. Pour signaler une erreur : <a href={`mailto:${site.contact}`}>{site.contact}</a> ou une issue sur <a href={site.depot}>le dépôt</a>.</p>
+  <p>L'outil mesure une proximité sur ces sujets uniquement et ne constitue pas une consigne de vote. Pour signaler une erreur : <a href={lienContact({ page: Astro.url.pathname })}>formulaire de contact</a>, <a href={`mailto:${site.contact}`}>{site.contact}</a> ou une issue sur <a href={site.depot}>le dépôt</a>.</p>
 </Base>

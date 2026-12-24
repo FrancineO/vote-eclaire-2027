@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Axes from '../components/Axes';
 import { candidats, themes } from '../lib/data';
+import { lienContact } from '../lib/contact';
 
 const donnees = candidats.map(({ id, nom, nomFamille, parti, propositions }) => ({ id, nom, nomFamille, parti, propositions }));
 ---
@@ -9,4 +10,5 @@ const donnees = candidats.map(({ id, nom, nomFamille, parti, propositions }) => 
   <h1>Axes de campagne</h1>
   <p class="muted">Choisissez un thème pour voir, en quelques lignes, ce que chaque candidat met en avant sur ce sujet, ou parcourez les axes de chaque candidat. Le lien de la page est partageable.</p>
   <Axes client:load candidats={donnees} themes={themes} />
+  <p class="muted">Un axe inexact ou manquant ? <a href={lienContact({ type: 'correction', sujet: 'Axes de campagne', page: Astro.url.pathname })}>Signalez-le</a>, en indiquant la source.</p>
 </Base>

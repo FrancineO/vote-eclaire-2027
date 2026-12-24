@@ -35,6 +35,7 @@ const menu = [
       ['/sources', 'Sources'],
       ['/donnees', 'Données ouvertes'],
       ['/a-propos', 'À propos'],
+      ['/contact', 'Contact'],
       ['/soutenir', 'Soutenir le projet'],
     ],
   },
@@ -91,7 +92,7 @@ const menu = [
     <main id="contenu"><slot /></main>
     <footer>
       <p>Cet outil ne donne pas de consigne de vote. Vos réponses restent dans votre navigateur. Les couleurs sont un repère visuel et n'expriment aucune préférence.</p>
-      <p><a href={u('/methodologie')}>Méthodologie</a> · <a href={u('/sources')}>Sources</a> · <a href={u('/soutenir')}>Soutenir</a> · <a href={u('/a-propos')}>À propos</a> · <a href={u('/confidentialite')}>Confidentialité</a> · <a href={u('/mentions-legales')}>Mentions légales</a></p>
+      <p><a href={u('/methodologie')}>Méthodologie</a> · <a href={u('/sources')}>Sources</a> · <a href={u('/soutenir')}>Soutenir</a> · <a href={u('/a-propos')}>À propos</a> · <a href={u('/contact')}>Contact</a> · <a href={u('/confidentialite')}>Confidentialité</a> · <a href={u('/mentions-legales')}>Mentions légales</a></p>
     </footer>
     <script>
       const entete = document.querySelector<HTMLElement>('header.site');

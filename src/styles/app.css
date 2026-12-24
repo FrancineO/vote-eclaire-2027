@@ -609,3 +609,21 @@ main details.axe-candidat[data-c] { padding: 0.8rem 1.2rem; border-left: 5px sol
 .chip-theme { display: inline-block; margin-right: 0.4rem; padding: 0.05rem 0.55rem; border-radius: 999px; background: var(--bleu-soft); color: var(--bleu); font-size: 0.75rem; font-weight: 700; vertical-align: 0.05em; }
 .src { font-size: 0.85rem; }
 .sans-axe { margin-top: 1rem; }
+
+/* ---------- Contact ---------- */
+.form-contact { display: grid; gap: 1rem; margin: 1.2rem 0; }
+.form-contact label { display: grid; gap: 0.35rem; font-weight: 700; font-size: 0.95rem; }
+.form-contact label .muted { font-weight: 500; font-size: inherit; }
+.form-contact :is(input[type='text'], input[type='url'], select, textarea) { width: 100%; padding: 0.7rem 0.9rem; border: 1.5px solid var(--line-strong); border-radius: 12px; background: #fff; color: var(--ink); font: 500 1rem/1.4 var(--font); }
+.form-contact textarea { min-height: 9rem; resize: vertical; }
+.form-contact .aide { margin: -0.5rem 0 0; }
+.form-contact .compteur { justify-self: end; font-size: 0.8rem; font-weight: 500; color: var(--muted); }
+.form-contact .case { display: flex; gap: 0.6rem; align-items: flex-start; font-weight: 500; }
+.form-contact .case input { margin-top: 0.25rem; }
+.form-contact .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.form-contact [role='status'] > .warn { margin: 0; }
+.form-contact summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; gap: 0.5rem; }
+.form-contact summary::before { content: '▸'; transition: transform 0.15s; }
+.form-contact details[open] > summary::before { transform: rotate(90deg); }
+.apercu { margin: 0; padding: 0.8rem 1rem; border-radius: 12px; background: var(--soft); font: 500 0.85rem/1.5 var(--font); white-space: pre-wrap; overflow-wrap: anywhere; }
+.signaler { font-size: 0.85rem; }

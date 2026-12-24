@@ -1,5 +1,6 @@
 ---
 import { u } from '../lib/url';
+import { lienContact } from '../lib/contact';
 import Base from '../layouts/Base.astro';
 import { site } from '../lib/data';
 ---
@@ -27,7 +28,7 @@ import { site } from '../lib/data';
 
   <h2>Autres façons d'aider</h2>
   <ul>
-    <li><a href={`mailto:${site.contact}`}>Signaler une erreur</a> sur une position ou une source.</li>
+    <li><a href={lienContact({ type: 'correction' })}>Signaler une erreur</a> sur une position ou une source.</li>
     <li>Partager le site autour de vous, sans afficher vos résultats.</li>
     <li>Contribuer au <a href={site.depot}>code ou aux données</a>.</li>
   </ul>
