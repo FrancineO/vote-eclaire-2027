@@ -387,8 +387,8 @@ C'est **le facteur clé de crédibilité** du projet. Pour un projet individuel,
 
 ## 8. Design et expérience utilisateur
 
-- **Charte graphique neutre :** éviter les couleurs associées aux partis (rouge, bleu marine, vert, orange…). Palette suggérée : gris anthracite + une couleur d'accent non partisane (ex. violet ou turquoise), à vérifier.
-- **Candidats :** pas de couleur propre à chaque candidat ; distinction par nom + photo uniquement.
+- **Charte graphique :** couleurs principales jaune, noir et blanc sur fond chaud. De petites touches bleu-blanc-rouge (liserés en haut de page et du questionnaire, halos du bandeau d'accueil, pastilles des étapes, liens du texte) sont purement décoratives : elles reprennent le drapeau national, n'ont aucune valeur partisane et ne servent jamais à signaler une position, un score ou un classement.
+- **Candidats :** chaque mouvement a une couleur distincte pour faciliter la lecture (voir la page Méthodologie) ; elle n'a aucune valeur de recommandation.
 - **Ton :** tutoiement ou vouvoiement à arbitrer (vouvoiement recommandé pour le grand public, tutoiement possible pour la cible jeune).
 - **Écran d'accueil :** promesse claire (« 30 questions, 8 minutes, aucune donnée collectée ») + bouton unique.
 - **Maquettes à produire :** accueil, question (mobile), résultats, fiche candidat, comparateur (outil gratuit : Figma, Penpot).
