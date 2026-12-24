@@ -144,11 +144,8 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
       <p class="muted">« Neutre » signifie ni pour ni contre. Pas d'avis sur le sujet ? Choisissez « Sans avis » : la question ne comptera pas dans votre résultat.</p>
       <p class="muted kbdhint">Raccourcis : touches 1 à 5 pour répondre, flèches ← → pour naviguer.</p>
       <div class="actions">
-        <button class="btn sec" type="button" disabled={i === 0} onClick={() => setI(i - 1)}>← Précédent</button>
+        <button class="btn ghost prec" type="button" disabled={i === 0} onClick={() => setI(i - 1)}>← Précédent</button>
         <button class="btn sec" type="button" onClick={() => { maj(null, false); avancer(); }}>Sans avis</button>
-        <button class="btn" type="button" disabled={!r} onClick={avancer}>
-          {dernier ? 'Voir les résultats' : 'Suivant →'}
-        </button>
       </div>
       <p>
         <button
