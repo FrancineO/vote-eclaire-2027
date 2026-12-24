@@ -61,6 +61,8 @@ export interface Source {
 
 export interface Proposition {
   texte: string;
+  /** Identifiant d'un thème de themes.json : sert à regrouper les axes par thème. */
+  theme: string;
   source: Source;
 }
 

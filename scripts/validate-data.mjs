@@ -29,6 +29,7 @@ for (const c of candidats) {
   for (const [i, p] of c.propositions.entries()) {
     const ou = `${c.id}: proposition ${i + 1}`;
     if (typeof p.texte !== 'string' || !p.texte.trim() || p.texte.length > 160) err(`${ou} : texte vide ou > 160 caractères`);
+    if (!themeIds.has(p.theme)) err(`${ou} : thème inconnu ${p.theme}`);
     const s = p.source;
     if (!s || !s.titre || !/^\d{4}-\d{2}-\d{2}$/.test(s.date ?? '')) { err(`${ou} : source incomplète (titre, url, date)`); continue; }
     try {

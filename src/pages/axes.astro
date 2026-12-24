@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import Axes from '../components/Axes';
+import { candidats, themes } from '../lib/data';
+
+const donnees = candidats.map(({ id, nom, nomFamille, parti, propositions }) => ({ id, nom, nomFamille, parti, propositions }));
+---
+<Base titre="Axes de campagne">
+  <h1>Axes de campagne</h1>
+  <p class="muted">Choisissez un thème pour voir, en quelques lignes, ce que chaque candidat met en avant sur ce sujet, ou parcourez les axes de chaque candidat. Le lien de la page est partageable.</p>
+  <Axes client:load candidats={donnees} themes={themes} />
+</Base>

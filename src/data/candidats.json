@@ -11,6 +11,7 @@
     "propositions": [
       {
         "texte": "Porter le SMIC à 1 700 euros net.",
+        "theme": "travail",
         "source": {
           "titre": "Smic à 1.700 euros, retraite à 60 ans, nucléaire... Ce que prévoient les 1.069 mesures du programme de Jean-Luc Mélenchon pour 2027 (RTL/AFP)",
           "url": "https://www.rtl.fr/actu/politique/smic-a-1-700-euros-retraite-a-60-ans-nucleaire-ce-que-prevoient-les-1-069-mesures-du-programme-de-jean-luc-melenchon-pour-2027-7900693627",
@@ -19,6 +20,7 @@
       },
       {
         "texte": "Abroger la réforme des retraites (retour à 62 ans), puis restaurer la retraite à 60 ans à taux plein pour 40 années de cotisation.",
+        "theme": "travail",
         "source": {
           "titre": "Smic à 1.700 euros, retraite à 60 ans, nucléaire... Ce que prévoient les 1.069 mesures du programme de Jean-Luc Mélenchon pour 2027 (RTL/AFP)",
           "url": "https://www.rtl.fr/actu/politique/smic-a-1-700-euros-retraite-a-60-ans-nucleaire-ce-que-prevoient-les-1-069-mesures-du-programme-de-jean-luc-melenchon-pour-2027-7900693627",
@@ -27,6 +29,7 @@
       },
       {
         "texte": "Instaurer un « ISF climatique », évalué à 10 milliards d’euros.",
+        "theme": "ecologie",
         "source": {
           "titre": "Présidentielle 2027 : Jean-Luc Mélenchon table sur 106 milliards de recettes supplémentaires et 82 milliards de dépenses nouvelles pour 2027",
           "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
@@ -35,6 +38,7 @@
       },
       {
         "texte": "Remplacer les régions actuelles par treize régions organisées autour des bassins versants.",
+        "theme": "institutions",
         "source": {
           "titre": "Écorégions : Jean-Luc Mélenchon propose de redessiner la carte des régions",
           "url": "https://www.publicsenat.fr/actualites/politique/ecoregions-jean-luc-melenchon-propose-de-redessiner-la-carte-des-regions-pour-faire-de-la-france-la-premiere-republique-ecologique-du-monde",
@@ -43,6 +47,7 @@
       },
       {
         "texte": "Convoquer par référendum une Assemblée constituante chargée de proposer une nouvelle Constitution.",
+        "theme": "institutions",
         "source": {
           "titre": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
           "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
@@ -77,6 +82,7 @@
     "propositions": [
       {
         "texte": "Investir 200 milliards d’euros sur cinq ans dans la transition écologique.",
+        "theme": "ecologie",
         "source": {
           "titre": "Raphaël Glucksmann promet d'investir 200 milliards d'euros dans la transition écologique s'il est élu président",
           "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/raphael-glucksmann-promet-un-investissement-de-200-milliards-d-euros-dans-la-transition-ecologique-6373220",
@@ -85,6 +91,7 @@
       },
       {
         "texte": "Instaurer une contribution exceptionnelle de 5 % sur les patrimoines supérieurs à 100 millions d’euros.",
+        "theme": "economie",
         "source": {
           "titre": "Raphaël Glucksmann promet d'investir 200 milliards d'euros dans la transition écologique s'il est élu président",
           "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/raphael-glucksmann-promet-un-investissement-de-200-milliards-d-euros-dans-la-transition-ecologique-6373220",
@@ -93,6 +100,7 @@
       },
       {
         "texte": "Verser un chèque énergie de 500 euros à six millions de familles.",
+        "theme": "ecologie",
         "source": {
           "titre": "Raphaël Glucksmann promet d'investir 200 milliards d'euros dans la transition écologique s'il est élu président",
           "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/raphael-glucksmann-promet-un-investissement-de-200-milliards-d-euros-dans-la-transition-ecologique-6373220",
@@ -101,6 +109,7 @@
       },
       {
         "texte": "Augmenter les salaires des enseignants d’au moins 10 %, et jusqu’à 25 % en milieu de carrière.",
+        "theme": "education",
         "source": {
           "titre": "Présidentielle 2027 : Raphaël Glucksmann détaille son programme sur les services publics",
           "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
@@ -109,6 +118,7 @@
       },
       {
         "texte": "Élire l’Assemblée nationale à la proportionnelle.",
+        "theme": "institutions",
         "source": {
           "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
           "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
@@ -144,6 +154,7 @@
     "propositions": [
       {
         "texte": "Porter le SMIC à 2 200 € brut par mois.",
+        "theme": "travail",
         "source": {
           "titre": "Nos propositions",
           "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
@@ -152,6 +163,7 @@
       },
       {
         "texte": "Rétablir la retraite à taux plein à 60 ans.",
+        "theme": "travail",
         "source": {
           "titre": "Nos propositions",
           "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
@@ -160,6 +172,7 @@
       },
       {
         "texte": "Doubler la production d’électricité stable et décarbonée d’ici 2050.",
+        "theme": "ecologie",
         "source": {
           "titre": "Nos propositions",
           "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
@@ -168,6 +181,7 @@
       },
       {
         "texte": "Faire prendre en charge 100 % des soins prescrits par la Sécurité sociale.",
+        "theme": "sante",
         "source": {
           "titre": "Nos propositions",
           "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
@@ -176,6 +190,7 @@
       },
       {
         "texte": "Recruter 90 000 enseignantes et enseignants.",
+        "theme": "education",
         "source": {
           "titre": "Nos propositions",
           "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
@@ -210,6 +225,7 @@
     "propositions": [
       {
         "texte": "Supprimer la CSG sur les 3 000 premiers euros bruts de chaque salaire.",
+        "theme": "economie",
         "source": {
           "titre": "Le plan de Gabriel Attal pour les salaires",
           "url": "https://attalpresident.fr/actualites/gabriel-attal-plan-salaires-travail",
@@ -218,6 +234,7 @@
       },
       {
         "texte": "Remplacer toutes les absences de professeurs grâce à une permanence dans chaque établissement.",
+        "theme": "education",
         "source": {
           "titre": "Lettre à la communauté éducative, par Anne Genetet",
           "url": "https://attalpresident.fr/actualites/anne-genetet-lettre-communaute-educative",
@@ -226,6 +243,7 @@
       },
       {
         "texte": "Faire voter par le Parlement des quotas d’immigration fondés sur les besoins identifiés par les partenaires sociaux.",
+        "theme": "immigration",
         "source": {
           "titre": "Sur LCI, Gabriel Attal défend sa vision pour la France",
           "url": "https://attalpresident.fr/actualites/sur-lci-gabriel-attal-appelle-au-rassemblement-et-defend-sa-vision-pour-la-france",
@@ -234,6 +252,7 @@
       },
       {
         "texte": "Investir 200 milliards d’euros dans l’IA d’ici 2040, à parts égales entre public et privé.",
+        "theme": "economie",
         "source": {
           "titre": "L’intelligence artificielle au service des Français selon Gabriel Attal",
           "url": "https://attalpresident.fr/actualites/gabriel-attal-intelligence-artificielle-service-francais",
@@ -242,6 +261,7 @@
       },
       {
         "texte": "Réaliser 150 milliards d’euros d’économies publiques sur le quinquennat.",
+        "theme": "economie",
         "source": {
           "titre": "Gabriel Attal dans le Financial Times",
           "url": "https://attalpresident.fr/actualites/gabriel-attal-financial-times-fracture-generations",
@@ -278,6 +298,7 @@
     "propositions": [
       {
         "texte": "Réformer les retraites : âge légal de départ à 65 ans et 45 années de cotisations.",
+        "theme": "travail",
         "source": {
           "titre": "Le pari de la vérité : le livre-programme d’Édouard Philippe",
           "url": "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir",
@@ -286,6 +307,7 @@
       },
       {
         "texte": "Ouvrir le temps de travail à la négociation collective.",
+        "theme": "travail",
         "source": {
           "titre": "Le pari de la vérité : le livre-programme d’Édouard Philippe",
           "url": "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir",
@@ -294,6 +316,7 @@
       },
       {
         "texte": "Réduire de 250 000 le nombre de postes de fonctionnaires pendant le quinquennat.",
+        "theme": "economie",
         "source": {
           "titre": "Edouard Philippe présente son projet",
           "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
@@ -302,6 +325,7 @@
       },
       {
         "texte": "Réduire le nombre d’élèves par classe en maternelle et en primaire.",
+        "theme": "education",
         "source": {
           "titre": "Edouard Philippe présente son projet",
           "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
@@ -310,6 +334,7 @@
       },
       {
         "texte": "Instaurer un moratoire sur le regroupement familial.",
+        "theme": "immigration",
         "source": {
           "titre": "Édouard Philippe présente le volume 1 de son programme",
           "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa",
@@ -344,6 +369,7 @@
     "propositions": [
       {
         "texte": "Baisser les cotisations de 30 milliards d’euros par an.",
+        "theme": "economie",
         "source": {
           "titre": "Rendre 500 euros par an à tous les salariés",
           "url": "https://www.avecretailleau.fr/projet/mesure/rendre-30-milliards-d-euros-aux-salaries-et-aux-entreprises",
@@ -352,6 +378,7 @@
       },
       {
         "texte": "Ne pas remplacer 400 000 départs en retraite sur le quinquennat, sans licenciement.",
+        "theme": "economie",
         "source": {
           "titre": "Fonctionnement de l’État",
           "url": "https://www.avecretailleau.fr/projet/mesure/faire-mieux-le-fonctionnement-de-l-etat-revu-ses-agences",
@@ -360,6 +387,7 @@
       },
       {
         "texte": "Départ possible dès 63 ans ; taux plein garanti à 65 ans, quels que soient les trimestres ; ces âges évolueront avec l’espérance de vie.",
+        "theme": "travail",
         "source": {
           "titre": "Retraites : départ dès 63 ans et taux plein à 65 ans",
           "url": "https://www.avecretailleau.fr/projet/mesure/d",
@@ -368,6 +396,7 @@
       },
       {
         "texte": "Créer 1 000 établissements publics autonomes d’ici à 2032.",
+        "theme": "education",
         "source": {
           "titre": "Créer mille écoles autonomes dans l’école publique",
           "url": "https://www.avecretailleau.fr/projet/mesure/reconstruire-la-formation-et-le-recrutement-des-maitres",
@@ -376,6 +405,7 @@
       },
       {
         "texte": "Supprimer le droit du sol sous toutes ses formes.",
+        "theme": "immigration",
         "source": {
           "titre": "Supprimer le droit du sol",
           "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
@@ -410,6 +440,7 @@
     "propositions": [
       {
         "texte": "Baisser de trois points la CSG des actifs, pour augmenter le salaire net de chaque actif.",
+        "theme": "economie",
         "source": {
           "titre": "Présidentielle 2027 : retraites, immigration, santé… Que propose David Lisnard ?",
           "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
@@ -418,6 +449,7 @@
       },
       {
         "texte": "Ajouter un étage de capitalisation obligatoire et individuel aux retraites, en conservant un socle de répartition.",
+        "theme": "travail",
         "source": {
           "titre": "Lors de son meeting, David Lisnard prône le système de retraite par capitalisation",
           "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-nous-allons-batir-un-nouveau-modele-dans-son-meeting-david-lisnard-prone-le-systeme-de-retraite-par-capitalisation-2481694.html",
@@ -426,6 +458,7 @@
       },
       {
         "texte": "Instaurer progressivement un crédit scolarité : financement public équivalent, que la famille choisisse l’école publique ou privée.",
+        "theme": "education",
         "source": {
           "titre": "Quel candidat à la présidentielle 2027 propose le crédit scolarité ?",
           "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-le-credit-scolarite/",
@@ -434,6 +467,7 @@
       },
       {
         "texte": "Diviser par huit la délivrance de titres de séjour.",
+        "theme": "immigration",
         "source": {
           "titre": "Que propose David Lisnard sur l’immigration ?",
           "url": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-sur-l-immigration/",
@@ -442,6 +476,7 @@
       },
       {
         "texte": "Construire 20 000 places de prison, par délégation de service public et en faisant payer les détenus.",
+        "theme": "securite",
         "source": {
           "titre": "Quel candidat à la présidentielle 2027 propose de construire des places de prison ?",
           "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/",
@@ -476,6 +511,7 @@
     "propositions": [
       {
         "texte": "Abaisser de 20 % à 5,5 % la TVA sur le gaz, le fioul et l’électricité.",
+        "theme": "economie",
         "source": {
           "titre": "Pouvoir d'achat : Marine Le Pen propose une TVA à 0% sur les produits de première nécessité",
           "url": "https://www.capital.fr/votre-argent/pouvoir-d-achat-marine-le-pen-propose-une-tva-a-0-sur-les-produits-de-premiere-necessite-1531894",
@@ -484,6 +520,7 @@
       },
       {
         "texte": "Permettre un référendum d’initiative populaire à partir de deux millions de signatures.",
+        "theme": "institutions",
         "source": {
           "titre": "Le Pen toujours pour le référendum d’initiative populaire, mais à partir de 2 millions de signatures",
           "url": "https://www.lagazettefrance.fr/article/le-pen-toujours-pour-le-referendum-d-initiative-populaire-mais-a-partir-de-2-millions-de-signatures",
@@ -492,6 +529,7 @@
       },
       {
         "texte": "Départ à la retraite à 60-62 ans, avec 40 à 42 ans de cotisation selon la date du premier emploi réel.",
+        "theme": "travail",
         "source": {
           "titre": "Âge de départ, capitalisation… Marine Le Pen dévoile son projet de réforme des retraites",
           "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-60-a-62-ans-capitalisation-marine-le-pen-devoile-son-projet-de-reforme-des-retraites-2476352.html",
@@ -500,6 +538,7 @@
       },
       {
         "texte": "Donner aux Français la priorité d’accès au logement social.",
+        "theme": "logement",
         "source": {
           "titre": "Quelle société pour demain ? Revoyez les temps forts du débat organisé par LCI",
           "url": "https://www.tf1info.fr/politique/elections/presidentielle/quelle-societe-pour-demain-precarite-logement-retraites-revoyez-les-temps-forts-du-debat-organise-par-lci-en-association-avec-les-restos-du-coeur-2471255.html",
@@ -508,6 +547,7 @@
       },
       {
         "texte": "Réaliser 140 milliards d’euros nets d’économies d’ici 2032 par rapport à 2026.",
+        "theme": "economie",
         "source": {
           "titre": "Présidentielle 2027 : Marine Le Pen promet 140 milliards d’euros net d’économies d’ici à 2032",
           "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-a-2032_8224807.html",
@@ -542,6 +582,7 @@
     "propositions": [
       {
         "texte": "Expulser les étrangers au chômage depuis plus de six mois.",
+        "theme": "immigration",
         "source": {
           "titre": "Éric Zemmour au JDD : « Tout faire pour que notre avenir soit français »",
           "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
@@ -550,6 +591,7 @@
       },
       {
         "texte": "Réserver les aides sociales non contributives aux Français.",
+        "theme": "immigration",
         "source": {
           "titre": "Éric Zemmour au JDD : « Tout faire pour que notre avenir soit français »",
           "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
@@ -558,6 +600,7 @@
       },
       {
         "texte": "Supprimer la CSG sur les revenus d’activité.",
+        "theme": "economie",
         "source": {
           "titre": "Objectif Élysée 2027 : suppression de la CSG, hausse de 10 % des revenus, les annonces fiscales d’Éric Zemmour",
           "url": "https://www.europe1.fr/politique/objectif-elysee-2027-suppression-de-la-csg-hausse-de-10-des-revenus-les-annonces-fiscales-deric-zemmour-1245685",
@@ -566,6 +609,7 @@
       },
       {
         "texte": "Construire très rapidement 100 000 places de prison en préfabriqué.",
+        "theme": "securite",
         "source": {
           "titre": "Présidentielle : Éric Zemmour souhaite supprimer 800 000 postes dans la fonction publique (franceinfo)",
           "url": "https://www.radiofrance.fr/franceinfo/podcasts/nos-services-publics/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique-4014402",
@@ -574,6 +618,7 @@
       },
       {
         "texte": "Mettre fin au collège unique.",
+        "theme": "education",
         "source": {
           "titre": "Objectif Élysée 2027 : « Le vrai problème de l’école, c’est l’effondrement du niveau scolaire », clame Éric Zemmour",
           "url": "https://www.europe1.fr/societe/objectif-elysee-2027-le-vrai-probleme-de-lecole-cest-leffondrement-du-niveau-scolaire-clame-eric-zemmour-1245694",
@@ -608,6 +653,7 @@
     "propositions": [
       {
         "texte": "Baisser l’impôt sur le revenu pour les premières tranches.",
+        "theme": "economie",
         "source": {
           "titre": "Xavier Bertrand se présente comme le candidat des classes moyennes contre les extrêmes (AFP)",
           "url": "https://www.nousfrance.fr/2025/10/xavier-bertrand-se-presente-comme-le-candidat-des-classes-moyennes-contre-les-extremes-afp/",
@@ -616,6 +662,7 @@
       },
       {
         "texte": "Mettre en place des quotas migratoires.",
+        "theme": "immigration",
         "source": {
           "titre": "Xavier Bertrand se présente comme le candidat des classes moyennes contre les extrêmes (AFP)",
           "url": "https://www.nousfrance.fr/2025/10/xavier-bertrand-se-presente-comme-le-candidat-des-classes-moyennes-contre-les-extremes-afp/",
@@ -624,6 +671,7 @@
       },
       {
         "texte": "Ajouter un étage obligatoire de capitalisation aux retraites.",
+        "theme": "travail",
         "source": {
           "titre": "Présidentielle 2027 : Xavier Bertrand, un non-candidat en campagne (L’Opinion)",
           "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
@@ -632,6 +680,7 @@
       },
       {
         "texte": "Réinvestir intégralement dans la santé chaque euro économisé grâce à une meilleure organisation.",
+        "theme": "sante",
         "source": {
           "titre": "Santé : On ne redressera pas la France en renonçant à soigner les Français",
           "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-sante-priorite-nationale/",
@@ -640,6 +689,7 @@
       },
       {
         "texte": "Réunir les mandats de conseiller départemental et régional en un mandat territorial.",
+        "theme": "institutions",
         "source": {
           "titre": "Congrès des maires de l’Aisne : simplifier l’organisation territoriale",
           "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-congres-maires-aisne/",
@@ -672,6 +722,7 @@
     "propositions": [
       {
         "texte": "Supprimer progressivement les niches fiscales et sociales pendant le quinquennat, avec certaines exceptions.",
+        "theme": "economie",
         "source": {
           "titre": "Big Bang : La règle républicaine",
           "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
@@ -680,6 +731,7 @@
       },
       {
         "texte": "Basculer, sur deux quinquennats, plus de 200 Md€ de cotisations non contributives (famille, santé, handicap) vers la CSG.",
+        "theme": "economie",
         "source": {
           "titre": "Big Bang : La règle républicaine",
           "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
@@ -688,6 +740,7 @@
       },
       {
         "texte": "Instaurer un prix unique du carbone, dont les recettes seraient redistribuées à tous sous forme d’un dividende climat universel.",
+        "theme": "ecologie",
         "source": {
           "titre": "Big Bang : La règle républicaine",
           "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
@@ -696,6 +749,7 @@
       },
       {
         "texte": "Revaloriser d’au moins 10 % les salaires de l’ensemble des personnels scolaires.",
+        "theme": "education",
         "source": {
           "titre": "Refonder l'école pour refaire société",
           "url": "https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html",
@@ -704,6 +758,7 @@
       },
       {
         "texte": "Créer un Conseil de sécurité européen réunissant notamment les cinq plus grands États membres de l’Union.",
+        "theme": "europe",
         "source": {
           "titre": "Conférence de la Paix",
           "url": "https://lafrancehumaniste.fr/articles/conference-de-la-paix.html",
@@ -737,6 +792,7 @@
     "propositions": [
       {
         "texte": "Interdire les pesticides cancérogènes.",
+        "theme": "ecologie",
         "source": {
           "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
           "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
@@ -745,6 +801,7 @@
       },
       {
         "texte": "Aider les agriculteurs à se convertir à l’agriculture biologique.",
+        "theme": "ecologie",
         "source": {
           "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
           "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
@@ -753,6 +810,7 @@
       },
       {
         "texte": "Tout faire pour que la loi régulant l’installation des médecins, votée à l’Assemblée et bloquée au Sénat, soit adoptée.",
+        "theme": "sante",
         "source": {
           "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
           "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
@@ -761,6 +819,7 @@
       },
       {
         "texte": "Faire de l’adaptation des écoles aux canicules un chantier d’ampleur nationale, urgent, à mobiliser d’ici l’été prochain.",
+        "theme": "ecologie",
         "source": {
           "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
           "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
@@ -769,6 +828,7 @@
       },
       {
         "texte": "Fonder le budget de l’État sur des objectifs d’état de santé de la France plutôt que sur la croissance du PIB.",
+        "theme": "sante",
         "source": {
           "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
           "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
@@ -802,6 +862,7 @@
     "propositions": [
       {
         "texte": "Fixer le SMIC à 2 200 euros nets par mois.",
+        "theme": "travail",
         "source": {
           "titre": "Un système insoutenable !",
           "url": "https://www.lutte-ouvriere.org/portail/journal/systeme-insoutenable-210551.html",
@@ -810,6 +871,7 @@
       },
       {
         "texte": "Répartir le travail entre tous sans diminution de salaire.",
+        "theme": "travail",
         "source": {
           "titre": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud",
           "url": "https://portail.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
@@ -818,6 +880,7 @@
       },
       {
         "texte": "Si les patrons disent ne pas avoir les moyens, qu’ils lèvent le secret sur leurs comptabilités et rendent leurs comptes en banque publics.",
+        "theme": "economie",
         "source": {
           "titre": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud",
           "url": "https://portail.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
@@ -826,6 +889,7 @@
       },
       {
         "texte": "Régulariser les personnes sans papiers.",
+        "theme": "immigration",
         "source": {
           "titre": "18 décembre : contre le racisme et pour la régularisation",
           "url": "https://lutte-ouvriere.org/journal/article/18-decembre-contre-racisme-regularisation-210721.html",
@@ -859,6 +923,7 @@
     "propositions": [
       {
         "texte": "Organiser un référendum sur l’appartenance de la France à l’Union européenne.",
+        "theme": "europe",
         "source": {
           "titre": "Affaires européennes",
           "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
@@ -867,6 +932,7 @@
       },
       {
         "texte": "Instaurer un référendum d’initiative citoyenne sur la loi ou la Constitution, à partir d’un million de signatures d’électeurs inscrits.",
+        "theme": "institutions",
         "source": {
           "titre": "Refonder et moraliser notre démocratie",
           "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
@@ -875,6 +941,7 @@
       },
       {
         "texte": "Diviser par deux le prix de l’électricité dès la première année.",
+        "theme": "ecologie",
         "source": {
           "titre": "Économie et finances",
           "url": "https://www.debout-la-france.fr/projet/economie-travail/",
@@ -883,6 +950,7 @@
       },
       {
         "texte": "Limiter strictement le regroupement familial.",
+        "theme": "immigration",
         "source": {
           "titre": "Immigration et assimilation",
           "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
@@ -891,6 +959,7 @@
       },
       {
         "texte": "Recruter 10 000 policiers et gendarmes supplémentaires nets en cinq ans.",
+        "theme": "securite",
         "source": {
           "titre": "Sécurité",
           "url": "https://www.debout-la-france.fr/projet/securite/",
@@ -925,6 +994,7 @@
     "propositions": [
       {
         "texte": "Faire sortir la France de l’Union européenne.",
+        "theme": "europe",
         "source": {
           "titre": "Grandes orientations pour un projet patriote",
           "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
@@ -933,6 +1003,7 @@
       },
       {
         "texte": "Créer un référendum d’initiative citoyenne sur tout sujet et l’inscrire dans la Constitution.",
+        "theme": "institutions",
         "source": {
           "titre": "Grandes orientations pour un projet patriote",
           "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
@@ -941,6 +1012,7 @@
       },
       {
         "texte": "Rétablir le monopole public national d’EDF.",
+        "theme": "ecologie",
         "source": {
           "titre": "Grandes orientations pour un projet patriote",
           "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
@@ -949,6 +1021,7 @@
       },
       {
         "texte": "Baisser l’âge de départ à la retraite si les Français le désirent.",
+        "theme": "travail",
         "source": {
           "titre": "Grandes orientations pour un projet patriote",
           "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
@@ -957,6 +1030,7 @@
       },
       {
         "texte": "Rétablir les prix planchers pour assurer un revenu décent aux agriculteurs (selon le projet, uniquement possible en quittant l’UE).",
+        "theme": "economie",
         "source": {
           "titre": "Grandes orientations pour un projet patriote",
           "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
@@ -991,6 +1065,7 @@
     "propositions": [
       {
         "texte": "Déclencher l’article 50 pour faire sortir la France de l’Union européenne.",
+        "theme": "europe",
         "source": {
           "titre": "François Asselineau invité de François Boulo sur Praxis",
           "url": "https://upr.fr/medias/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026",
@@ -999,6 +1074,7 @@
       },
       {
         "texte": "Faire sortir la France de l’OTAN.",
+        "theme": "europe",
         "source": {
           "titre": "François Asselineau invité de François Boulo sur Praxis",
           "url": "https://upr.fr/medias/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026",
@@ -1007,6 +1083,7 @@
       },
       {
         "texte": "Revaloriser le salaire minimum.",
+        "theme": "travail",
         "source": {
           "titre": "François Asselineau reçoit Georges Kuzmanovic de Fréquence populaire",
           "url": "https://upr.fr/medias/francois-asselineau-recoit-georges-kuzmanovic-de-frequence-populaire-11-09-2026",
@@ -1015,6 +1092,7 @@
       },
       {
         "texte": "Inscrire la retraite par répartition dans la Constitution.",
+        "theme": "travail",
         "source": {
           "titre": "François Asselineau invité de Lucas del Castillo sur Radio VL",
           "url": "https://upr.fr/medias/francois-asselineau-invite-de-lucas-del-castillo-sur-radio-vl-18-12-2026",
@@ -1023,6 +1101,7 @@
       },
       {
         "texte": "Instaurer un référendum d’initiative citoyenne.",
+        "theme": "institutions",
         "source": {
           "titre": "Discours de rentrée 2026 de François Asselineau",
           "url": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
@@ -1056,6 +1135,7 @@
     "propositions": [
       {
         "texte": "Augmenter de 250 euros par mois les salaires nets jusqu’à 4 500 euros brut.",
+        "theme": "travail",
         "source": {
           "titre": "Discours du premier meeting — Le pouvoir d’achat",
           "url": "https://www.npolony.fr/discours/premier-meeting/le-pouvoir-d-achat",
@@ -1064,6 +1144,7 @@
       },
       {
         "texte": "Créer un fonds souverain d’au moins 400 milliards d’euros pour l’investissement productif.",
+        "theme": "economie",
         "source": {
           "titre": "Discours du premier meeting — Un New Deal productif",
           "url": "https://www.npolony.fr/discours/premier-meeting/un-new-deal-productif",
@@ -1072,6 +1153,7 @@
       },
       {
         "texte": "Augmenter d’au moins 20 % la rémunération des professeurs.",
+        "theme": "education",
         "source": {
           "titre": "Refonder un système éducatif qui garantit la promesse républicaine",
           "url": "https://www.npolony.fr/projet/ecole",
@@ -1080,6 +1162,7 @@
       },
       {
         "texte": "Instaurer un référendum d’initiative citoyenne.",
+        "theme": "institutions",
         "source": {
           "titre": "Discours du premier meeting — Responsabilité politique et souveraineté populaire",
           "url": "https://www.npolony.fr/discours/premier-meeting/responsabilite-politique-et-souverainete-populaire",
@@ -1088,6 +1171,7 @@
       },
       {
         "texte": "Déployer 20 000 médecins de plus dans les déserts médicaux via un service territorial obligatoire de trois ans pour les nouveaux médecins.",
+        "theme": "sante",
         "source": {
           "titre": "Discours du premier meeting — La santé",
           "url": "https://www.npolony.fr/discours/premier-meeting/la-sante",
@@ -1120,6 +1204,7 @@
     "propositions": [
       {
         "texte": "Porter le SMIC à 2 000 € net.",
+        "theme": "travail",
         "source": {
           "titre": "Notre programme — Axe 1 : Vivre, et plus survivre (anasse2027.fr)",
           "url": "https://anasse2027.fr/programme",
@@ -1128,6 +1213,7 @@
       },
       {
         "texte": "Instaurer la semaine de 28 heures sans baisse de salaire.",
+        "theme": "travail",
         "source": {
           "titre": "Notre programme — Axe 2 : Confisquer le pouvoir aux patrons (anasse2027.fr)",
           "url": "https://anasse2027.fr/programme",
@@ -1136,6 +1222,7 @@
       },
       {
         "texte": "Fixer la retraite à 60 ans, ou 55 ans pour les métiers pénibles, sans condition d’annuités.",
+        "theme": "travail",
         "source": {
           "titre": "Notre programme — Axe 1 : Vivre, et plus survivre (anasse2027.fr)",
           "url": "https://anasse2027.fr/programme",
@@ -1144,6 +1231,7 @@
       },
       {
         "texte": "Exproprier les secteurs stratégiques (énergie, transports, banques, santé…) et les placer sous le contrôle des travailleurs.",
+        "theme": "economie",
         "source": {
           "titre": "Notre programme — Axe 2 : Confisquer le pouvoir aux patrons (anasse2027.fr)",
           "url": "https://anasse2027.fr/programme",
@@ -1152,6 +1240,7 @@
       },
       {
         "texte": "Régulariser tous les sans-papiers, avec liberté de circulation et d’installation.",
+        "theme": "immigration",
         "source": {
           "titre": "Notre programme — Axe 3 : Unifier la nouvelle classe ouvrière (anasse2027.fr)",
           "url": "https://anasse2027.fr/programme",
@@ -1185,6 +1274,7 @@
     "propositions": [
       {
         "texte": "Augmenter les salaires d’au moins 400 euros.",
+        "theme": "travail",
         "source": {
           "titre": "De 2026 à 2027… la lutte continue !",
           "url": "https://www.npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue",
@@ -1193,6 +1283,7 @@
       },
       {
         "texte": "Interdire les licenciements.",
+        "theme": "travail",
         "source": {
           "titre": "De 2026 à 2027… la lutte continue !",
           "url": "https://www.npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue",
@@ -1201,6 +1292,7 @@
       },
       {
         "texte": "Exproprier les grands groupes sans indemnités ni rachat.",
+        "theme": "economie",
         "source": {
           "titre": "Compte-rendu du meeting du 28 novembre de lancement de notre campagne pour la Présidentielle à Paris",
           "url": "https://www.npa-revolutionnaires.org/articles/compte-rendu-du-meeting-du-28-novembre-de-lancement-de-notre-campagne-pour-la-presidentielle-a-paris",
@@ -1209,6 +1301,7 @@
       },
       {
         "texte": "Ouvrir les frontières.",
+        "theme": "immigration",
         "source": {
           "titre": "De 2026 à 2027… la lutte continue !",
           "url": "https://www.npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue",

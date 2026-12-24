@@ -123,7 +123,7 @@ Pour chaque candidat officiel :
 - Nom, photo (libre de droits ou fournie par l'équipe de campagne), parti / soutiens.
 - Biographie factuelle courte (≤ 500 caractères, même format pour tous).
 - Positions sur les 30 questions avec justification et sources.
-- Axes de campagne : 3 à 5 mesures que le candidat met lui-même en avant, en formulation brève, neutre et fidèle à la source (≤ 160 caractères), chacune avec un lien précis vers la source qui l'énonce et sa date.
+- Axes de campagne : 3 à 5 mesures que le candidat met lui-même en avant, en formulation brève, neutre et fidèle à la source (≤ 160 caractères), chacune rattachée à un thème du questionnaire et avec un lien précis vers la source qui l'énonce et sa date.
 - Liens officiels : site de campagne, programme PDF, réseaux sociaux.
 - Date de dernière mise à jour + lien vers l'historique (commit GitHub).
 
@@ -137,6 +137,11 @@ Pour chaque candidat officiel :
 - Affichage en colonnes par thème : position (pictogramme + libellé) + justification courte + source.
 - Filtre par thème.
 - URL partageable (ex. `/comparer?c=a,b&theme=ecologie`) – ne contient **aucune** donnée sur l'utilisateur.
+
+**Axes de campagne (`/axes`) :** vue courte complémentaire du comparateur, qui ne charge que les 3 à 5 mesures que chaque candidat met lui-même en avant.
+- « Par thème » : on choisit un thème et l'on voit, pour chaque candidat qui a un axe sur ce thème, ses axes (texte court, lien et date de la source). Les candidats sans axe sur le thème sont listés en une ligne, avec un rappel que cela ne signifie pas l'absence de position (lien vers la fiche et le comparateur). Un thème sans aucun axe recensé n'est pas proposé, et la page le signale.
+- « Par candidat » : liste alphabétique de tous les candidats, dépliable, chaque axe affichant son thème.
+- Ordre alphabétique, jamais d'ordre de mérite. URL partageable (`/axes?theme=ecologie`, `/axes?vue=candidat`).
 
 ---
 
@@ -346,7 +351,7 @@ C'est **le facteur clé de crédibilité** du projet. Pour un projet individuel,
   "nom": "…", "parti": "…", "photo": "/img/candidat-a.webp",
   "photo_credit": "…",
   "bio": "…",
-  "propositions": [{ "texte": "…", "source": { "titre": "…", "url": "…", "date": "AAAA-MM-JJ" } }],
+  "propositions": [{ "texte": "…", "theme": "ecologie", "source": { "titre": "…", "url": "…", "date": "AAAA-MM-JJ" } }],
   "liens": { "site": "…", "programme": "…" },
   "statut": "officiel"     // declare | officiel | qualifie_2nd_tour
 }]
@@ -374,6 +379,7 @@ C'est **le facteur clé de crédibilité** du projet. Pour un projet individuel,
 /candidats                Liste (ordre aléatoire)
 /candidats/[id]           F3 Fiche candidat
 /comparer                 F4 Comparateur
+/axes                     F4 Axes de campagne, par thème ou par candidat
 /classe                   F9 Créer / rejoindre une session
 /classe/[code]            F9 Tableau de bord enseignant
 /methodologie             F5
