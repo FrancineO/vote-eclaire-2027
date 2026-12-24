@@ -74,7 +74,7 @@ Le site **ne donne pas de consigne de vote** : il fournit un point de départ po
 - **Échelle de réponse (5 niveaux) :**
   `Tout à fait d'accord (+2)` · `Plutôt d'accord (+1)` · `Neutre (0)` · `Plutôt pas d'accord (−1)` · `Pas du tout d'accord (−2)`
 - **Options :**
-  - « Sans avis » (question exclue du calcul pour tous les candidats ; « Neutre » reste une réponse à part entière) ;
+  - « Sans avis » : sixième choix de la liste, au même niveau que les cinq autres (touche 6) ; la question est exclue du calcul pour tous les candidats ; « Neutre » reste une réponse à part entière ;
   - case « Ce sujet est important pour moi » → poids ×2.
 - **Aide contextuelle :** bouton « En savoir plus » sous chaque affirmation (2-3 lignes explicatives neutres, sans arguments orientés).
 - **Navigation :** barre de progression, retour à la question précédente, reprise possible (réponses stockées en `localStorage` uniquement, effaçables).

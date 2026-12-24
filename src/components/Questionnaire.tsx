@@ -59,8 +59,8 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
     if (!dernier) setI(i + 1);
     else location.href = u('/resultats');
   }
-  function repondre(v: Valeur) {
-    maj(v);
+  function repondre(v: Valeur | null) {
+    maj(v, v === null ? false : undefined);
     setTimeout(avancer, 180);
   }
 
@@ -70,6 +70,7 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
       if (choix || !q || cible.tagName === 'INPUT' || e.metaKey || e.ctrlKey) return;
       const n = Number(e.key);
       if (n >= 1 && n <= 5) repondre(VALEURS[n - 1]);
+      else if (n === 6) repondre(null);
       else if (e.key === 'ArrowRight' && r) avancer();
       else if (e.key === 'ArrowLeft' && i > 0) setI(i - 1);
     }
@@ -131,6 +132,11 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
             <kbd>{k + 1}</kbd>
           </button>
         ))}
+        <button type="button" data-v="aucun" aria-pressed={r !== undefined && r.valeur === null} onClick={() => repondre(null)}>
+          <span class="ico" aria-hidden="true">?</span>
+          <span class="lbl">Sans avis</span>
+          <kbd>6</kbd>
+        </button>
       </div>
       <label>
         <input
@@ -142,10 +148,9 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
         Ce sujet compte double pour moi
       </label>
       <p class="muted">« Neutre » signifie ni pour ni contre. Pas d'avis sur le sujet ? Choisissez « Sans avis » : la question ne comptera pas dans votre résultat.</p>
-      <p class="muted kbdhint">Raccourcis : touches 1 à 5 pour répondre, flèches ← → pour naviguer.</p>
+      <p class="muted kbdhint">Raccourcis : touches 1 à 6 pour répondre, flèches ← → pour naviguer.</p>
       <div class="actions">
         <button class="btn ghost prec" type="button" disabled={i === 0} onClick={() => setI(i - 1)}>← Précédent</button>
-        <button class="btn sec" type="button" onClick={() => { maj(null, false); avancer(); }}>Sans avis</button>
       </div>
       <p>
         <button

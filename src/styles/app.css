@@ -331,6 +331,7 @@ progress::-moz-progress-bar { background: var(--jaune); border-radius: 999px; }
 .choices button[data-v='0'] { --v: #475569; --vbg: #eef1f5; }
 .choices button[data-v='-1'] { --v: #c2410c; --vbg: #ffeedd; }
 .choices button[data-v='-2'] { --v: #b91c1c; --vbg: #fee4e4; }
+.choices button[data-v='aucun'] { --v: #64748b; --vbg: #f1f5f9; border-style: dashed; font-weight: 500; }
 .choices button:hover { border-color: var(--v); background: var(--vbg); }
 .choices .ico { flex: none; display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: var(--v); color: #fff; font-weight: 800; font-size: 0.95rem; }
 .choices .lbl { flex: 1; }
@@ -344,7 +345,7 @@ progress::-moz-progress-bar { background: var(--jaune); border-radius: 999px; }
 .quest details.info .info-corps { max-height: 42vh; overflow-y: auto; overscroll-behavior: contain; }
 .quest details.info .info-corps p { margin: 0.35rem 0; font-size: 0.9rem; line-height: 1.45; }
 
-.actions { display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center; justify-content: space-between; margin-top: 0.6rem; }
+.actions { display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center; margin-top: 0.6rem; }
 .actions .prec { font-size: 0.9rem; }
 .choix-longueur { display: grid; gap: 0.75rem; margin-top: 1rem; }
 .choix-longueur .card { margin: 0; }
