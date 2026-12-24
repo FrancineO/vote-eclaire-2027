@@ -47,6 +47,12 @@ describe('usagesParUrl', () => {
     expect(usages.get('https://exemple.fr/a')).toEqual([{ candidat: 'a', question: 'q01' }]);
     expect(resumerUsages(usages.get('https://exemple.fr/a'), { a: 'Alice' })).toBe('Alice (q01)');
   });
+
+  it('inclut les sources des axes de campagne', () => {
+    const candidats = [{ id: 'a', propositions: [{ texte: 'x', source: { titre: 't', url: 'https://exemple.fr/p', date: '2026-01-01' } }] }];
+    const usages = usagesParUrl([], candidats);
+    expect(resumerUsages(usages.get('https://exemple.fr/p'), { a: 'Alice' })).toBe('Alice (axes)');
+  });
 });
 
 describe('enParallele', () => {

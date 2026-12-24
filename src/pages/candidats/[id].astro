@@ -33,8 +33,9 @@ const cov = couverture(c.id);
     {c.photoCredit && <p class="muted credit">Photo : {c.photoCredit}{c.liens.photo && <> (<a href={c.liens.photo}>source</a>)</>}{c.logoCredit && <> · {c.logoCredit}{c.liens.logo && <> (<a href={c.liens.logo}>source</a>)</>}</>}</p>}
   </section>
   <div class="card">
-    <h2>Axes de campagne (à sourcer)</h2>
-    <ul>{c.propositions.map((p) => <li>{p}</li>)}</ul>
+    <h2>Axes de campagne</h2>
+    <ul>{c.propositions.map((p) => <li>{p.texte} <a class="muted" href={p.source.url}>{p.source.titre}</a> <span class="muted">({p.source.date})</span></li>)}</ul>
+    <p class="muted">Mesures que le candidat met lui-même en avant, reformulées brièvement ; chacune renvoie à la source où elle est énoncée.</p>
   </div>
   <h2>Positions sur les {questions.length} sujets</h2>
   <p class="warn">{cov.renseignees} positions sur {cov.total} sont rattachées à une source précise (dépliez un sujet pour la voir). Les {cov.total - cov.renseignees} autres sont inconnues : elles ne rapportent aucun point. Aucune n'est validée par la campagne.</p>

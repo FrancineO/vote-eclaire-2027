@@ -41,15 +41,19 @@ export const empreinte = (contenu) => crypto.createHash('sha256').update(contenu
 
 const estSourcee = (p) => p.valeur !== null;
 
-/** url → [{ candidat, question }] pour les positions réellement sourcées. */
-export function usagesParUrl(positions) {
+/** url → [{ candidat, question }] pour les positions réellement sourcées et les axes de campagne (question = « axes »). */
+export function usagesParUrl(positions, candidats = []) {
   const usages = new Map();
+  const ajouter = (url, usage) => {
+    if (!usages.has(url)) usages.set(url, []);
+    usages.get(url).push(usage);
+  };
   for (const p of positions) {
     if (!estSourcee(p)) continue;
-    for (const s of p.sources) {
-      if (!usages.has(s.url)) usages.set(s.url, []);
-      usages.get(s.url).push({ candidat: p.candidat, question: p.question });
-    }
+    for (const s of p.sources) ajouter(s.url, { candidat: p.candidat, question: p.question });
+  }
+  for (const c of candidats) {
+    for (const p of c.propositions ?? []) ajouter(p.source.url, { candidat: c.id, question: 'axes' });
   }
   return usages;
 }

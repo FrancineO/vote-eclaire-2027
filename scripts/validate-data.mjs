@@ -25,7 +25,19 @@ for (const q of questions) {
 }
 for (const c of candidats) {
   if (c.bio.length > 500) err(`${c.id}: bio > 500 caractères`);
-  if (c.propositions.length !== 5) err(`${c.id}: 5 propositions attendues`);
+  if (c.propositions.length < 3 || c.propositions.length > 5) err(`${c.id}: entre 3 et 5 propositions attendues`);
+  for (const [i, p] of c.propositions.entries()) {
+    const ou = `${c.id}: proposition ${i + 1}`;
+    if (typeof p.texte !== 'string' || !p.texte.trim() || p.texte.length > 160) err(`${ou} : texte vide ou > 160 caractères`);
+    const s = p.source;
+    if (!s || !s.titre || !/^\d{4}-\d{2}-\d{2}$/.test(s.date ?? '')) { err(`${ou} : source incomplète (titre, url, date)`); continue; }
+    try {
+      const u = new URL(s.url);
+      if (u.protocol !== 'https:' && u.protocol !== 'http:') err(`${ou} : URL non web ${s.url}`);
+      if (u.pathname === '/' && !u.search) err(`${ou} : source sans page précise ${s.url}`);
+      if (u.hostname.endsWith('wikipedia.org')) err(`${ou} : Wikipédia n'est pas une source admise`);
+    } catch { err(`${ou} : URL invalide ${s.url}`); }
+  }
 }
 
 const css = fs.readFileSync(new URL('../src/styles/couleurs.css', import.meta.url), 'utf8');

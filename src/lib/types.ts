@@ -44,7 +44,8 @@ export interface Candidat {
   logo: string | null;
   logoCredit: string | null;
   bio: string;
-  propositions: string[];
+  /** Axes de campagne : de 3 à 5 mesures que le candidat met lui-même en avant, chacune rattachée à la source où elle est énoncée. */
+  propositions: Proposition[];
   liens: { site?: string; programme?: string; [cle: string]: string | undefined };
   /** Domaines de campagne ou de parti surveillés chaque semaine pour détecter une modification de programme. */
   sitesCampagne?: string[];
@@ -56,6 +57,11 @@ export interface Source {
   titre: string;
   url: string;
   date: string;
+}
+
+export interface Proposition {
+  texte: string;
+  source: Source;
 }
 
 export interface Position {

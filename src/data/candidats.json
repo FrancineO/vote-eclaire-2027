@@ -9,11 +9,46 @@
     "photoCredit": "jlm2017.fr — CC BY 4.0 — Wikimedia Commons",
     "bio": "Fondateur de La France insoumise, candidat pour la quatrième fois (21,95 % au 1er tour en 2022). Les militants Écologistes ont approuvé le 13 décembre 2026, à 67 %, un accord de coalition avec LFI : leur candidate Marine Tondelier s'est désistée.",
     "propositions": [
-      "Planification écologique pilotée par l'État.",
-      "Abroger la réforme des retraites et revenir à un départ à 60 ans.",
-      "Augmenter le SMIC et les salaires.",
-      "Rétablir l'impôt sur la fortune et renforcer la fiscalité des hauts patrimoines.",
-      "Passer à une VIe République (assemblée constituante, référendum d'initiative citoyenne)."
+      {
+        "texte": "Porter le SMIC à 1 700 euros net.",
+        "source": {
+          "titre": "Smic à 1.700 euros, retraite à 60 ans, nucléaire... Ce que prévoient les 1.069 mesures du programme de Jean-Luc Mélenchon pour 2027 (RTL/AFP)",
+          "url": "https://www.rtl.fr/actu/politique/smic-a-1-700-euros-retraite-a-60-ans-nucleaire-ce-que-prevoient-les-1-069-mesures-du-programme-de-jean-luc-melenchon-pour-2027-7900693627",
+          "date": "2026-11-07"
+        }
+      },
+      {
+        "texte": "Abroger la réforme des retraites (retour à 62 ans), puis restaurer la retraite à 60 ans à taux plein pour 40 années de cotisation.",
+        "source": {
+          "titre": "Smic à 1.700 euros, retraite à 60 ans, nucléaire... Ce que prévoient les 1.069 mesures du programme de Jean-Luc Mélenchon pour 2027 (RTL/AFP)",
+          "url": "https://www.rtl.fr/actu/politique/smic-a-1-700-euros-retraite-a-60-ans-nucleaire-ce-que-prevoient-les-1-069-mesures-du-programme-de-jean-luc-melenchon-pour-2027-7900693627",
+          "date": "2026-11-07"
+        }
+      },
+      {
+        "texte": "Instaurer un « ISF climatique », évalué à 10 milliards d’euros.",
+        "source": {
+          "titre": "Présidentielle 2027 : Jean-Luc Mélenchon table sur 106 milliards de recettes supplémentaires et 82 milliards de dépenses nouvelles pour 2027",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
+          "date": "2026-10-14"
+        }
+      },
+      {
+        "texte": "Remplacer les régions actuelles par treize régions organisées autour des bassins versants.",
+        "source": {
+          "titre": "Écorégions : Jean-Luc Mélenchon propose de redessiner la carte des régions",
+          "url": "https://www.publicsenat.fr/actualites/politique/ecoregions-jean-luc-melenchon-propose-de-redessiner-la-carte-des-regions-pour-faire-de-la-france-la-premiere-republique-ecologique-du-monde",
+          "date": "2026-07-02"
+        }
+      },
+      {
+        "texte": "Convoquer par référendum une Assemblée constituante chargée de proposer une nouvelle Constitution.",
+        "source": {
+          "titre": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+          "date": "2026-12-21"
+        }
+      }
     ],
     "liens": {
       "site": "https://lafranceinsoumise.fr",
@@ -26,7 +61,7 @@
       "lafranceinsoumise.fr"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": "/logos/melenchon.png",
     "logoCredit": "Logo de La France insoumise — Public domain (marque déposée) — Wikimedia Commons"
   },
@@ -40,11 +75,46 @@
     "photoCredit": "European Union 2024 - Source : EP — European Parliament — Wikimedia Commons",
     "bio": "Eurodéputé, cofondateur de Place publique. Vainqueur dès le premier tour de la primaire sociale-démocrate des 9 et 10 octobre 2026, devant Olivier Faure, Ségolène Royal, Emmanuel Maurel et Jérôme Guedj.",
     "propositions": [
-      "Réindustrialisation et transition écologique à l'échelle européenne.",
-      "Renforcer la défense européenne et le soutien à l'Ukraine.",
-      "Taxer davantage les très hauts patrimoines.",
-      "Réinvestir dans les services publics (santé, école).",
-      "Protéger l'industrie européenne par une politique commerciale plus ferme."
+      {
+        "texte": "Investir 200 milliards d’euros sur cinq ans dans la transition écologique.",
+        "source": {
+          "titre": "Raphaël Glucksmann promet d'investir 200 milliards d'euros dans la transition écologique s'il est élu président",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/raphael-glucksmann-promet-un-investissement-de-200-milliards-d-euros-dans-la-transition-ecologique-6373220",
+          "date": "2026-11-09"
+        }
+      },
+      {
+        "texte": "Instaurer une contribution exceptionnelle de 5 % sur les patrimoines supérieurs à 100 millions d’euros.",
+        "source": {
+          "titre": "Raphaël Glucksmann promet d'investir 200 milliards d'euros dans la transition écologique s'il est élu président",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/raphael-glucksmann-promet-un-investissement-de-200-milliards-d-euros-dans-la-transition-ecologique-6373220",
+          "date": "2026-11-09"
+        }
+      },
+      {
+        "texte": "Verser un chèque énergie de 500 euros à six millions de familles.",
+        "source": {
+          "titre": "Raphaël Glucksmann promet d'investir 200 milliards d'euros dans la transition écologique s'il est élu président",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/raphael-glucksmann-promet-un-investissement-de-200-milliards-d-euros-dans-la-transition-ecologique-6373220",
+          "date": "2026-11-09"
+        }
+      },
+      {
+        "texte": "Augmenter les salaires des enseignants d’au moins 10 %, et jusqu’à 25 % en milieu de carrière.",
+        "source": {
+          "titre": "Présidentielle 2027 : Raphaël Glucksmann détaille son programme sur les services publics",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
+          "date": "2026-11-12"
+        }
+      },
+      {
+        "texte": "Élire l’Assemblée nationale à la proportionnelle.",
+        "source": {
+          "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+          "date": "2026-12-18"
+        }
+      }
     ],
     "liens": {
       "site": "https://placepublique.eu",
@@ -58,7 +128,7 @@
       "glucks2027.fr"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": "/logos/glucksmann.png",
     "logoCredit": "Logo de Place publique — Public domain (marque déposée) — Wikimedia Commons"
   },
@@ -72,11 +142,46 @@
     "photoCredit": "Zouhair NAKARA — CC BY-SA 4.0 — Wikimedia Commons",
     "bio": "Secrétaire national du PCF et député du Nord, déjà candidat en 2022. Il a officialisé sa candidature le 6 septembre 2026, après un vote des militants qui l'a validée à 72 %.",
     "propositions": [
-      "Augmenter les salaires et le SMIC.",
-      "Retraite à 60 ans.",
-      "Défendre l'industrie et les services publics.",
-      "Relancer et maintenir le nucléaire civil.",
-      "Sécurité et laïcité exigeantes."
+      {
+        "texte": "Porter le SMIC à 2 200 € brut par mois.",
+        "source": {
+          "titre": "Nos propositions",
+          "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+          "date": "2026-11-30"
+        }
+      },
+      {
+        "texte": "Rétablir la retraite à taux plein à 60 ans.",
+        "source": {
+          "titre": "Nos propositions",
+          "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+          "date": "2026-11-30"
+        }
+      },
+      {
+        "texte": "Doubler la production d’électricité stable et décarbonée d’ici 2050.",
+        "source": {
+          "titre": "Nos propositions",
+          "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+          "date": "2026-11-30"
+        }
+      },
+      {
+        "texte": "Faire prendre en charge 100 % des soins prescrits par la Sécurité sociale.",
+        "source": {
+          "titre": "Nos propositions",
+          "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+          "date": "2026-11-30"
+        }
+      },
+      {
+        "texte": "Recruter 90 000 enseignantes et enseignants.",
+        "source": {
+          "titre": "Nos propositions",
+          "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+          "date": "2026-11-30"
+        }
+      }
     ],
     "liens": {
       "site": "https://www.pcf.fr",
@@ -89,7 +194,7 @@
       "fabienroussel2027.fr"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": "/logos/roussel.png",
     "logoCredit": "Logo de Parti communiste français — Public domain (marque déposée) — Wikimedia Commons"
   },
@@ -103,11 +208,46 @@
     "photoCredit": "Ismail Aissoub — CC BY 4.0 — Wikimedia Commons",
     "bio": "Ancien Premier ministre. A officialisé sa candidature le 22 mai 2026 autour de priorités liées à l'école, aux salaires, aux frontières et à l'intelligence artificielle. Il partage l'espace central avec Édouard Philippe (Horizons).",
     "propositions": [
-      "Priorité à l'école et à l'autorité.",
-      "Faire mieux rémunérer le travail (salaires).",
-      "Renforcer le contrôle des frontières.",
-      "Faire de la France un pays de pointe en intelligence artificielle.",
-      "Protéger les mineurs en ligne (réseaux sociaux)."
+      {
+        "texte": "Supprimer la CSG sur les 3 000 premiers euros bruts de chaque salaire.",
+        "source": {
+          "titre": "Le plan de Gabriel Attal pour les salaires",
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-plan-salaires-travail",
+          "date": "2026-12-14"
+        }
+      },
+      {
+        "texte": "Remplacer toutes les absences de professeurs grâce à une permanence dans chaque établissement.",
+        "source": {
+          "titre": "Lettre à la communauté éducative, par Anne Genetet",
+          "url": "https://attalpresident.fr/actualites/anne-genetet-lettre-communaute-educative",
+          "date": "2026-12-23"
+        }
+      },
+      {
+        "texte": "Faire voter par le Parlement des quotas d’immigration fondés sur les besoins identifiés par les partenaires sociaux.",
+        "source": {
+          "titre": "Sur LCI, Gabriel Attal défend sa vision pour la France",
+          "url": "https://attalpresident.fr/actualites/sur-lci-gabriel-attal-appelle-au-rassemblement-et-defend-sa-vision-pour-la-france",
+          "date": "2026-11-28"
+        }
+      },
+      {
+        "texte": "Investir 200 milliards d’euros dans l’IA d’ici 2040, à parts égales entre public et privé.",
+        "source": {
+          "titre": "L’intelligence artificielle au service des Français selon Gabriel Attal",
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-intelligence-artificielle-service-francais",
+          "date": "2026-12-19"
+        }
+      },
+      {
+        "texte": "Réaliser 150 milliards d’euros d’économies publiques sur le quinquennat.",
+        "source": {
+          "titre": "Gabriel Attal dans le Financial Times",
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-financial-times-fracture-generations",
+          "date": "2026-12-19"
+        }
+      }
     ],
     "liens": {
       "site": "https://www.parti-renaissance.fr",
@@ -122,7 +262,7 @@
       "parti.re"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": "/logos/attal.png",
     "logoCredit": "Logo de Renaissance — CC BY-SA 4.0 (marque déposée) — Wikimedia Commons"
   },
@@ -136,11 +276,46 @@
     "photoCredit": "Wasasaq8 — CC0 — Wikimedia Commons",
     "bio": "Ancien Premier ministre et président de Horizons. Candidat déclaré dès septembre 2024, il veut s'attaquer aux « quatre ou cinq grands blocages » du pays. Il est en concurrence avec Gabriel Attal pour représenter le centre.",
     "propositions": [
-      "Réformer en profondeur le financement des retraites et le travail.",
-      "Réduire la dépense publique et le déficit.",
-      "Simplifier l'action publique et décentraliser.",
-      "Maintenir le soutien à l'Ukraine et renforcer la défense.",
-      "Poursuivre le nucléaire et la transition énergétique."
+      {
+        "texte": "Réformer les retraites : âge légal de départ à 65 ans et 45 années de cotisations.",
+        "source": {
+          "titre": "Le pari de la vérité : le livre-programme d’Édouard Philippe",
+          "url": "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir",
+          "date": "2026-12-09"
+        }
+      },
+      {
+        "texte": "Ouvrir le temps de travail à la négociation collective.",
+        "source": {
+          "titre": "Le pari de la vérité : le livre-programme d’Édouard Philippe",
+          "url": "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir",
+          "date": "2026-12-09"
+        }
+      },
+      {
+        "texte": "Réduire de 250 000 le nombre de postes de fonctionnaires pendant le quinquennat.",
+        "source": {
+          "titre": "Edouard Philippe présente son projet",
+          "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+          "date": "2026-11-18"
+        }
+      },
+      {
+        "texte": "Réduire le nombre d’élèves par classe en maternelle et en primaire.",
+        "source": {
+          "titre": "Edouard Philippe présente son projet",
+          "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+          "date": "2026-11-18"
+        }
+      },
+      {
+        "texte": "Instaurer un moratoire sur le regroupement familial.",
+        "source": {
+          "titre": "Édouard Philippe présente le volume 1 de son programme",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa",
+          "date": "2026-11-18"
+        }
+      }
     ],
     "liens": {
       "site": "https://www.horizonsleparti.fr",
@@ -153,7 +328,7 @@
       "horizonsleparti.fr"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": "/logos/philippe.png",
     "logoCredit": "Logo de Horizons — Public domain (marque déposée) — Wikimedia Commons"
   },
@@ -167,11 +342,46 @@
     "photoCredit": "Anthonymontardyfr — CC BY 4.0 — Wikimedia Commons",
     "bio": "Sénateur de la Vendée, président de LR et ancien ministre de l'Intérieur. Désigné candidat par les adhérents LR à la mi-avril 2026. Sa candidature a suscité deux dissidences à droite : David Lisnard et Xavier Bertrand.",
     "propositions": [
-      "Rétablir l'autorité et la sécurité.",
-      "Maîtriser l'immigration, y compris par la voie constitutionnelle.",
-      "Réduire la dépense publique et alléger la fiscalité.",
-      "Défendre agriculteurs et ruralité.",
-      "Refuser le retour en arrière sur les retraites."
+      {
+        "texte": "Baisser les cotisations de 30 milliards d’euros par an.",
+        "source": {
+          "titre": "Rendre 500 euros par an à tous les salariés",
+          "url": "https://www.avecretailleau.fr/projet/mesure/rendre-30-milliards-d-euros-aux-salaries-et-aux-entreprises",
+          "date": "2026-09-24"
+        }
+      },
+      {
+        "texte": "Ne pas remplacer 400 000 départs en retraite sur le quinquennat, sans licenciement.",
+        "source": {
+          "titre": "Fonctionnement de l’État",
+          "url": "https://www.avecretailleau.fr/projet/mesure/faire-mieux-le-fonctionnement-de-l-etat-revu-ses-agences",
+          "date": "2026-11-12"
+        }
+      },
+      {
+        "texte": "Départ possible dès 63 ans ; taux plein garanti à 65 ans, quels que soient les trimestres ; ces âges évolueront avec l’espérance de vie.",
+        "source": {
+          "titre": "Retraites : départ dès 63 ans et taux plein à 65 ans",
+          "url": "https://www.avecretailleau.fr/projet/mesure/d",
+          "date": "2026-10-15"
+        }
+      },
+      {
+        "texte": "Créer 1 000 établissements publics autonomes d’ici à 2032.",
+        "source": {
+          "titre": "Créer mille écoles autonomes dans l’école publique",
+          "url": "https://www.avecretailleau.fr/projet/mesure/reconstruire-la-formation-et-le-recrutement-des-maitres",
+          "date": "2026-09-24"
+        }
+      },
+      {
+        "texte": "Supprimer le droit du sol sous toutes ses formes.",
+        "source": {
+          "titre": "Supprimer le droit du sol",
+          "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
+          "date": "2026-11-30"
+        }
+      }
     ],
     "liens": {
       "site": "https://republicains.fr",
@@ -184,7 +394,7 @@
       "republicains.fr"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": "/logos/retailleau.png",
     "logoCredit": "Logo de Les Républicains — Public domain (marque déposée) — Wikimedia Commons"
   },
@@ -198,11 +408,46 @@
     "photoCredit": "Grégor Sauvagère — CC BY-SA 4.0 — Wikimedia Commons",
     "bio": "Maire de Cannes. A quitté LR fin mars 2026 et annoncé sa candidature avec son parti Nouvelle Énergie, sur une ligne libérale. Il figure dans le trio de tête de plusieurs sondages de décembre 2026.",
     "propositions": [
-      "Baisser fortement les impôts et la dépense publique.",
-      "Libérer l'initiative et simplifier l'État.",
-      "Décentraliser et renforcer le rôle des maires.",
-      "Renforcer la sécurité, notamment locale.",
-      "Allonger la durée du travail."
+      {
+        "texte": "Baisser de trois points la CSG des actifs, pour augmenter le salaire net de chaque actif.",
+        "source": {
+          "titre": "Présidentielle 2027 : retraites, immigration, santé… Que propose David Lisnard ?",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "date": "2026-12-14"
+        }
+      },
+      {
+        "texte": "Ajouter un étage de capitalisation obligatoire et individuel aux retraites, en conservant un socle de répartition.",
+        "source": {
+          "titre": "Lors de son meeting, David Lisnard prône le système de retraite par capitalisation",
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-nous-allons-batir-un-nouveau-modele-dans-son-meeting-david-lisnard-prone-le-systeme-de-retraite-par-capitalisation-2481694.html",
+          "date": "2026-12-13"
+        }
+      },
+      {
+        "texte": "Instaurer progressivement un crédit scolarité : financement public équivalent, que la famille choisisse l’école publique ou privée.",
+        "source": {
+          "titre": "Quel candidat à la présidentielle 2027 propose le crédit scolarité ?",
+          "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-le-credit-scolarite/",
+          "date": "2026-12-11"
+        }
+      },
+      {
+        "texte": "Diviser par huit la délivrance de titres de séjour.",
+        "source": {
+          "titre": "Que propose David Lisnard sur l’immigration ?",
+          "url": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-sur-l-immigration/",
+          "date": "2026-11-27"
+        }
+      },
+      {
+        "texte": "Construire 20 000 places de prison, par délégation de service public et en faisant payer les détenus.",
+        "source": {
+          "titre": "Quel candidat à la présidentielle 2027 propose de construire des places de prison ?",
+          "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/",
+          "date": "2026-11-27"
+        }
+      }
     ],
     "liens": {
       "site": "https://www.unenouvelleenergie.fr",
@@ -215,7 +460,7 @@
       "ambitionfrance.org"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": "/logos/lisnard.png",
     "logoCredit": "Logo de Nouvelle Énergie — CC BY-SA 4.0 (marque déposée) — Wikimedia Commons"
   },
@@ -229,11 +474,46 @@
     "photoCredit": "Vox España — CC0 — Wikimedia Commons",
     "bio": "Présidente du groupe RN à l'Assemblée. Condamnée en appel le 7 juillet 2026 (affaire des assistants parlementaires européens) à trois ans de prison dont un sous bracelet électronique et 45 mois d'inéligibilité dont 30 avec sursis ; elle reste éligible (un pourvoi en cassation, annoncé, suspend les peines) et a annoncé sa candidature le soir même.",
     "propositions": [
-      "Maîtriser l'immigration, avec un référendum.",
-      "Retraite à 62 ans pour les carrières longues et mesures de pouvoir d'achat.",
-      "Relancer le nucléaire et mettre fin à l'éolien.",
-      "Faire primer le droit national sur le droit européen.",
-      "Introduire la proportionnelle et le référendum d'initiative citoyenne."
+      {
+        "texte": "Abaisser de 20 % à 5,5 % la TVA sur le gaz, le fioul et l’électricité.",
+        "source": {
+          "titre": "Pouvoir d'achat : Marine Le Pen propose une TVA à 0% sur les produits de première nécessité",
+          "url": "https://www.capital.fr/votre-argent/pouvoir-d-achat-marine-le-pen-propose-une-tva-a-0-sur-les-produits-de-premiere-necessite-1531894",
+          "date": "2026-11-16"
+        }
+      },
+      {
+        "texte": "Permettre un référendum d’initiative populaire à partir de deux millions de signatures.",
+        "source": {
+          "titre": "Le Pen toujours pour le référendum d’initiative populaire, mais à partir de 2 millions de signatures",
+          "url": "https://www.lagazettefrance.fr/article/le-pen-toujours-pour-le-referendum-d-initiative-populaire-mais-a-partir-de-2-millions-de-signatures",
+          "date": "2026-12-09"
+        }
+      },
+      {
+        "texte": "Départ à la retraite à 60-62 ans, avec 40 à 42 ans de cotisation selon la date du premier emploi réel.",
+        "source": {
+          "titre": "Âge de départ, capitalisation… Marine Le Pen dévoile son projet de réforme des retraites",
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-60-a-62-ans-capitalisation-marine-le-pen-devoile-son-projet-de-reforme-des-retraites-2476352.html",
+          "date": "2026-11-17"
+        }
+      },
+      {
+        "texte": "Donner aux Français la priorité d’accès au logement social.",
+        "source": {
+          "titre": "Quelle société pour demain ? Revoyez les temps forts du débat organisé par LCI",
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/quelle-societe-pour-demain-precarite-logement-retraites-revoyez-les-temps-forts-du-debat-organise-par-lci-en-association-avec-les-restos-du-coeur-2471255.html",
+          "date": "2026-11-16"
+        }
+      },
+      {
+        "texte": "Réaliser 140 milliards d’euros nets d’économies d’ici 2032 par rapport à 2026.",
+        "source": {
+          "titre": "Présidentielle 2027 : Marine Le Pen promet 140 milliards d’euros net d’économies d’ici à 2032",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-a-2032_8224807.html",
+          "date": "2026-10-06"
+        }
+      }
     ],
     "liens": {
       "site": "https://rassemblementnational.fr",
@@ -260,11 +540,46 @@
     "photoCredit": "Anh De France — CC0 — Wikimedia Commons",
     "bio": "Fondateur de Reconquête, candidat en 2022 (environ 7 % au 1er tour). Il a officialisé sa candidature pour 2027 le 17 septembre 2026 sur BFMTV.",
     "propositions": [
-      "Arrêter l'immigration et expulser davantage.",
-      "Supprimer le droit du sol.",
-      "Réarmer le pays et réindustrialiser.",
-      "Baisser les charges des entreprises.",
-      "Faire primer le droit national sur le droit européen."
+      {
+        "texte": "Expulser les étrangers au chômage depuis plus de six mois.",
+        "source": {
+          "titre": "Éric Zemmour au JDD : « Tout faire pour que notre avenir soit français »",
+          "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
+          "date": "2026-11-15"
+        }
+      },
+      {
+        "texte": "Réserver les aides sociales non contributives aux Français.",
+        "source": {
+          "titre": "Éric Zemmour au JDD : « Tout faire pour que notre avenir soit français »",
+          "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
+          "date": "2026-11-15"
+        }
+      },
+      {
+        "texte": "Supprimer la CSG sur les revenus d’activité.",
+        "source": {
+          "titre": "Objectif Élysée 2027 : suppression de la CSG, hausse de 10 % des revenus, les annonces fiscales d’Éric Zemmour",
+          "url": "https://www.europe1.fr/politique/objectif-elysee-2027-suppression-de-la-csg-hausse-de-10-des-revenus-les-annonces-fiscales-deric-zemmour-1245685",
+          "date": "2026-11-26"
+        }
+      },
+      {
+        "texte": "Construire très rapidement 100 000 places de prison en préfabriqué.",
+        "source": {
+          "titre": "Présidentielle : Éric Zemmour souhaite supprimer 800 000 postes dans la fonction publique (franceinfo)",
+          "url": "https://www.radiofrance.fr/franceinfo/podcasts/nos-services-publics/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique-4014402",
+          "date": "2026-11-12"
+        }
+      },
+      {
+        "texte": "Mettre fin au collège unique.",
+        "source": {
+          "titre": "Objectif Élysée 2027 : « Le vrai problème de l’école, c’est l’effondrement du niveau scolaire », clame Éric Zemmour",
+          "url": "https://www.europe1.fr/societe/objectif-elysee-2027-le-vrai-probleme-de-lecole-cest-leffondrement-du-niveau-scolaire-clame-eric-zemmour-1245694",
+          "date": "2026-11-26"
+        }
+      }
     ],
     "liens": {
       "site": "https://www.reconquete.fr",
@@ -277,7 +592,7 @@
       "reconquete.fr"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": "/logos/zemmour.png",
     "logoCredit": "Logo de Reconquête — Public domain (marque déposée) — Wikimedia Commons"
   },
@@ -291,11 +606,46 @@
     "photoCredit": "Claudio Centonze / European Union, 2025 / EC - Audiovisual Service — CC BY 4.0 — Wikimedia Commons",
     "bio": "Président de la région Hauts-de-France, ancien ministre. Ex-Les Républicains, il a officialisé sa candidature en août 2026, sans passer par une primaire, sur une ligne de droite sociale et d'autorité.",
     "propositions": [
-      "Restaurer l'autorité de l'État et la sécurité.",
-      "Relancer l'industrie et l'emploi dans les territoires.",
-      "Valoriser le travail et réduire les aides sans contrepartie.",
-      "Maîtriser les dépenses publiques.",
-      "Renforcer la défense et la souveraineté industrielle."
+      {
+        "texte": "Baisser l’impôt sur le revenu pour les premières tranches.",
+        "source": {
+          "titre": "Xavier Bertrand se présente comme le candidat des classes moyennes contre les extrêmes (AFP)",
+          "url": "https://www.nousfrance.fr/2025/10/xavier-bertrand-se-presente-comme-le-candidat-des-classes-moyennes-contre-les-extremes-afp/",
+          "date": "2025-10-25"
+        }
+      },
+      {
+        "texte": "Mettre en place des quotas migratoires.",
+        "source": {
+          "titre": "Xavier Bertrand se présente comme le candidat des classes moyennes contre les extrêmes (AFP)",
+          "url": "https://www.nousfrance.fr/2025/10/xavier-bertrand-se-presente-comme-le-candidat-des-classes-moyennes-contre-les-extremes-afp/",
+          "date": "2025-10-25"
+        }
+      },
+      {
+        "texte": "Ajouter un étage obligatoire de capitalisation aux retraites.",
+        "source": {
+          "titre": "Présidentielle 2027 : Xavier Bertrand, un non-candidat en campagne (L’Opinion)",
+          "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+          "date": "2026-08-19"
+        }
+      },
+      {
+        "texte": "Réinvestir intégralement dans la santé chaque euro économisé grâce à une meilleure organisation.",
+        "source": {
+          "titre": "Santé : On ne redressera pas la France en renonçant à soigner les Français",
+          "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-sante-priorite-nationale/",
+          "date": "2026-12-10"
+        }
+      },
+      {
+        "texte": "Réunir les mandats de conseiller départemental et régional en un mandat territorial.",
+        "source": {
+          "titre": "Congrès des maires de l’Aisne : simplifier l’organisation territoriale",
+          "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-congres-maires-aisne/",
+          "date": "2026-11-13"
+        }
+      }
     ],
     "liens": {
       "site": "https://www.nousfrance.fr",
@@ -306,7 +656,7 @@
       "nousfrance.fr"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": null,
     "logoCredit": null
   },
@@ -320,11 +670,46 @@
     "photoCredit": "Georges Seguin (Okki) — CC BY-SA 3.0 — Wikimedia Commons",
     "bio": "Ancien Premier ministre et ministre des Affaires étrangères, connu pour son discours à l'ONU de 2003. Il a officialisé sa candidature le 20 novembre 2026, comme alternative au macronisme, à LFI et au RN.",
     "propositions": [
-      "Une diplomatie française indépendante, centrée sur le dialogue.",
-      "Redonner une visée à l'action publique, au-delà des clivages.",
-      "Défendre un modèle social et la place de la France en Europe.",
-      "Une souveraineté assumée dans les grandes crises internationales.",
-      "Rassembler contre le « pourrissement » du débat public."
+      {
+        "texte": "Supprimer progressivement les niches fiscales et sociales pendant le quinquennat, avec certaines exceptions.",
+        "source": {
+          "titre": "Big Bang : La règle républicaine",
+          "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+          "date": "2026-08-28"
+        }
+      },
+      {
+        "texte": "Basculer, sur deux quinquennats, plus de 200 Md€ de cotisations non contributives (famille, santé, handicap) vers la CSG.",
+        "source": {
+          "titre": "Big Bang : La règle républicaine",
+          "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+          "date": "2026-08-28"
+        }
+      },
+      {
+        "texte": "Instaurer un prix unique du carbone, dont les recettes seraient redistribuées à tous sous forme d’un dividende climat universel.",
+        "source": {
+          "titre": "Big Bang : La règle républicaine",
+          "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+          "date": "2026-08-28"
+        }
+      },
+      {
+        "texte": "Revaloriser d’au moins 10 % les salaires de l’ensemble des personnels scolaires.",
+        "source": {
+          "titre": "Refonder l'école pour refaire société",
+          "url": "https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html",
+          "date": "2026-09-01"
+        }
+      },
+      {
+        "texte": "Créer un Conseil de sécurité européen réunissant notamment les cinq plus grands États membres de l’Union.",
+        "source": {
+          "titre": "Conférence de la Paix",
+          "url": "https://lafrancehumaniste.fr/articles/conference-de-la-paix.html",
+          "date": "2026-11-12"
+        }
+      }
     ],
     "liens": {
       "site": "https://lafrancehumaniste.fr",
@@ -336,7 +721,7 @@
       "lafrancehumaniste.fr"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": "/logos/villepin.png",
     "logoCredit": "Logo de La France humaniste — CC BY-SA 4.0 — Wikimedia Commons"
   },
@@ -350,11 +735,46 @@
     "photoCredit": "DeuxSevres79 — CC BY-SA 4.0 — Wikimedia Commons",
     "bio": "Députée des Deux-Sèvres, ancienne ministre de l'Écologie et présidente de Génération écologie. Candidate déclarée à la présidentielle de 2027 sur une ligne d'écologie politique indépendante.",
     "propositions": [
-      "Placer l'écologie au centre de toutes les politiques publiques.",
-      "Sortir progressivement des énergies fossiles.",
-      "Protéger l'agriculture paysanne et la biodiversité.",
-      "Renforcer les services publics et la justice fiscale.",
-      "Réformer les institutions pour plus de démocratie."
+      {
+        "texte": "Interdire les pesticides cancérogènes.",
+        "source": {
+          "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
+          "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
+          "date": "2026-12-24"
+        }
+      },
+      {
+        "texte": "Aider les agriculteurs à se convertir à l’agriculture biologique.",
+        "source": {
+          "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
+          "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
+          "date": "2026-12-24"
+        }
+      },
+      {
+        "texte": "Tout faire pour que la loi régulant l’installation des médecins, votée à l’Assemblée et bloquée au Sénat, soit adoptée.",
+        "source": {
+          "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
+          "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
+          "date": "2026-12-24"
+        }
+      },
+      {
+        "texte": "Faire de l’adaptation des écoles aux canicules un chantier d’ampleur nationale, urgent, à mobiliser d’ici l’été prochain.",
+        "source": {
+          "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
+          "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
+          "date": "2026-12-24"
+        }
+      },
+      {
+        "texte": "Fonder le budget de l’État sur des objectifs d’état de santé de la France plutôt que sur la croissance du PIB.",
+        "source": {
+          "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
+          "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
+          "date": "2026-12-24"
+        }
+      }
     ],
     "liens": {
       "site": "https://www.delphinebatho.fr",
@@ -366,7 +786,7 @@
       "generationecologie.fr"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": null,
     "logoCredit": null
   },
@@ -380,11 +800,38 @@
     "photoCredit": "Kokluts — CC BY-SA 4.0 — Wikimedia Commons",
     "bio": "Porte-parole de Lutte ouvrière, candidate à la présidentielle en 2012, 2017 et 2022 (0,56 % en 2022). Elle porte la voix des travailleurs et la perspective d'un renversement du capitalisme.",
     "propositions": [
-      "Interdire les licenciements et répartir le travail entre tous.",
-      "Augmenter fortement les salaires et les pensions.",
-      "Contrôle des travailleurs sur les comptes des entreprises.",
-      "Lever le secret des affaires.",
-      "Défendre les droits de tous les travailleurs, quelle que soit leur origine."
+      {
+        "texte": "Fixer le SMIC à 2 200 euros nets par mois.",
+        "source": {
+          "titre": "Un système insoutenable !",
+          "url": "https://www.lutte-ouvriere.org/portail/journal/systeme-insoutenable-210551.html",
+          "date": "2026-12-09"
+        }
+      },
+      {
+        "texte": "Répartir le travail entre tous sans diminution de salaire.",
+        "source": {
+          "titre": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud",
+          "url": "https://portail.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+          "date": "2026-09-29"
+        }
+      },
+      {
+        "texte": "Si les patrons disent ne pas avoir les moyens, qu’ils lèvent le secret sur leurs comptabilités et rendent leurs comptes en banque publics.",
+        "source": {
+          "titre": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud",
+          "url": "https://portail.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+          "date": "2026-09-29"
+        }
+      },
+      {
+        "texte": "Régulariser les personnes sans papiers.",
+        "source": {
+          "titre": "18 décembre : contre le racisme et pour la régularisation",
+          "url": "https://lutte-ouvriere.org/journal/article/18-decembre-contre-racisme-regularisation-210721.html",
+          "date": "2026-12-16"
+        }
+      }
     ],
     "liens": {
       "site": "https://www.lutte-ouvriere.org",
@@ -396,7 +843,7 @@
       "lutte-ouvriere.org"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": "/logos/arthaud.png",
     "logoCredit": "Logo de Lutte ouvrière — domaine public — Wikimedia Commons"
   },
@@ -410,11 +857,46 @@
     "photoCredit": "Debout la France — CC BY-SA 4.0 — Wikimedia Commons",
     "bio": "Maire d'Yerres (Essonne) depuis 2026, ancien député, président de Debout la France, candidat à la présidentielle en 2002, 2012, 2017 et 2022. Souverainiste, il plaide pour une sortie de l'Union européenne telle qu'elle existe.",
     "propositions": [
-      "Sortir de l'Union européenne actuelle et reconstruire une Europe de coopération.",
-      "Restaurer l'autorité de l'État et la sécurité.",
-      "Réindustrialiser et protéger les frontières économiques.",
-      "Contrôler fortement l'immigration.",
-      "Instaurer le référendum d'initiative citoyenne."
+      {
+        "texte": "Organiser un référendum sur l’appartenance de la France à l’Union européenne.",
+        "source": {
+          "titre": "Affaires européennes",
+          "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+          "date": "2026-11-25"
+        }
+      },
+      {
+        "texte": "Instaurer un référendum d’initiative citoyenne sur la loi ou la Constitution, à partir d’un million de signatures d’électeurs inscrits.",
+        "source": {
+          "titre": "Refonder et moraliser notre démocratie",
+          "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+          "date": "2026-12-14"
+        }
+      },
+      {
+        "texte": "Diviser par deux le prix de l’électricité dès la première année.",
+        "source": {
+          "titre": "Économie et finances",
+          "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+          "date": "2026-12-15"
+        }
+      },
+      {
+        "texte": "Limiter strictement le regroupement familial.",
+        "source": {
+          "titre": "Immigration et assimilation",
+          "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+          "date": "2026-12-15"
+        }
+      },
+      {
+        "texte": "Recruter 10 000 policiers et gendarmes supplémentaires nets en cinq ans.",
+        "source": {
+          "titre": "Sécurité",
+          "url": "https://www.debout-la-france.fr/projet/securite/",
+          "date": "2026-12-04"
+        }
+      }
     ],
     "liens": {
       "site": "https://www.debout-la-france.fr",
@@ -441,11 +923,46 @@
     "photoCredit": "Films et documetnaires — CC BY 4.0 — Wikimedia Commons",
     "bio": "Ancien vice-président du Front national, président des Patriotes. Souverainiste, il défend la sortie de l'UE, de l'euro et de l'OTAN. Il a indiqué qu'il se retirerait si Philippe de Villiers se présentait.",
     "propositions": [
-      "Sortir de l'Union européenne, de l'euro et de l'OTAN.",
-      "Relocaliser l'industrie et protéger l'économie nationale.",
-      "Défendre les services publics et le pouvoir d'achat.",
-      "Restreindre fortement l'immigration.",
-      "Instaurer le référendum d'initiative citoyenne."
+      {
+        "texte": "Faire sortir la France de l’Union européenne.",
+        "source": {
+          "titre": "Grandes orientations pour un projet patriote",
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "date": "2026-09-24"
+        }
+      },
+      {
+        "texte": "Créer un référendum d’initiative citoyenne sur tout sujet et l’inscrire dans la Constitution.",
+        "source": {
+          "titre": "Grandes orientations pour un projet patriote",
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "date": "2026-09-24"
+        }
+      },
+      {
+        "texte": "Rétablir le monopole public national d’EDF.",
+        "source": {
+          "titre": "Grandes orientations pour un projet patriote",
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "date": "2026-09-24"
+        }
+      },
+      {
+        "texte": "Baisser l’âge de départ à la retraite si les Français le désirent.",
+        "source": {
+          "titre": "Grandes orientations pour un projet patriote",
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "date": "2026-09-24"
+        }
+      },
+      {
+        "texte": "Rétablir les prix planchers pour assurer un revenu décent aux agriculteurs (selon le projet, uniquement possible en quittant l’UE).",
+        "source": {
+          "titre": "Grandes orientations pour un projet patriote",
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "date": "2026-09-24"
+        }
+      }
     ],
     "liens": {
       "site": "https://lespatriotes.fr",
@@ -458,7 +975,7 @@
       "lafrancede2027.fr"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": null,
     "logoCredit": null
   },
@@ -472,11 +989,46 @@
     "photoCredit": "Union Populaire Républicaine — CC BY-SA 4.0 — Wikimedia Commons",
     "bio": "Fondateur et président de l'Union populaire républicaine, candidat à la présidentielle en 2017 (0,92 %) et 2022 (parrainages insuffisants). Il défend la sortie de l'Union européenne, de l'euro et de l'OTAN.",
     "propositions": [
-      "Sortir de l'Union européenne, de l'euro et de l'OTAN.",
-      "Retrouver la souveraineté monétaire et budgétaire.",
-      "Défendre l'indépendance nationale en matière de défense.",
-      "Instaurer le référendum d'initiative citoyenne.",
-      "Protéger l'industrie et l'agriculture françaises."
+      {
+        "texte": "Déclencher l’article 50 pour faire sortir la France de l’Union européenne.",
+        "source": {
+          "titre": "François Asselineau invité de François Boulo sur Praxis",
+          "url": "https://upr.fr/medias/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026",
+          "date": "2026-12-12"
+        }
+      },
+      {
+        "texte": "Faire sortir la France de l’OTAN.",
+        "source": {
+          "titre": "François Asselineau invité de François Boulo sur Praxis",
+          "url": "https://upr.fr/medias/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026",
+          "date": "2026-12-12"
+        }
+      },
+      {
+        "texte": "Revaloriser le salaire minimum.",
+        "source": {
+          "titre": "François Asselineau reçoit Georges Kuzmanovic de Fréquence populaire",
+          "url": "https://upr.fr/medias/francois-asselineau-recoit-georges-kuzmanovic-de-frequence-populaire-11-09-2026",
+          "date": "2026-09-11"
+        }
+      },
+      {
+        "texte": "Inscrire la retraite par répartition dans la Constitution.",
+        "source": {
+          "titre": "François Asselineau invité de Lucas del Castillo sur Radio VL",
+          "url": "https://upr.fr/medias/francois-asselineau-invite-de-lucas-del-castillo-sur-radio-vl-18-12-2026",
+          "date": "2026-12-20"
+        }
+      },
+      {
+        "texte": "Instaurer un référendum d’initiative citoyenne.",
+        "source": {
+          "titre": "Discours de rentrée 2026 de François Asselineau",
+          "url": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
+          "date": "2026-09-30"
+        }
+      }
     ],
     "liens": {
       "site": "https://www.upr.fr",
@@ -488,7 +1040,7 @@
       "upr.fr"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": "/logos/asselineau.png",
     "logoCredit": "Logo de l'Union populaire républicaine — domaine public — Wikimedia Commons"
   },
@@ -502,11 +1054,46 @@
     "photoCredit": "Georges Biard — CC BY-SA 3.0 — Wikimedia Commons",
     "bio": "Journaliste et essayiste, ancienne directrice de la rédaction de Marianne. Candidate déclarée à la présidentielle de 2027 sur une ligne républicaine et souverainiste, centrée sur l'école et le débat démocratique.",
     "propositions": [
-      "Refonder l'école et la transmission des savoirs.",
-      "Défendre une laïcité exigeante et la République.",
-      "Retrouver des marges de souveraineté en Europe.",
-      "Réorienter l'économie vers l'industrie et le long terme.",
-      "Rénover le débat démocratique."
+      {
+        "texte": "Augmenter de 250 euros par mois les salaires nets jusqu’à 4 500 euros brut.",
+        "source": {
+          "titre": "Discours du premier meeting — Le pouvoir d’achat",
+          "url": "https://www.npolony.fr/discours/premier-meeting/le-pouvoir-d-achat",
+          "date": "2026-12-12"
+        }
+      },
+      {
+        "texte": "Créer un fonds souverain d’au moins 400 milliards d’euros pour l’investissement productif.",
+        "source": {
+          "titre": "Discours du premier meeting — Un New Deal productif",
+          "url": "https://www.npolony.fr/discours/premier-meeting/un-new-deal-productif",
+          "date": "2026-12-12"
+        }
+      },
+      {
+        "texte": "Augmenter d’au moins 20 % la rémunération des professeurs.",
+        "source": {
+          "titre": "Refonder un système éducatif qui garantit la promesse républicaine",
+          "url": "https://www.npolony.fr/projet/ecole",
+          "date": "2026-12-21"
+        }
+      },
+      {
+        "texte": "Instaurer un référendum d’initiative citoyenne.",
+        "source": {
+          "titre": "Discours du premier meeting — Responsabilité politique et souveraineté populaire",
+          "url": "https://www.npolony.fr/discours/premier-meeting/responsabilite-politique-et-souverainete-populaire",
+          "date": "2026-12-12"
+        }
+      },
+      {
+        "texte": "Déployer 20 000 médecins de plus dans les déserts médicaux via un service territorial obligatoire de trois ans pour les nouveaux médecins.",
+        "source": {
+          "titre": "Discours du premier meeting — La santé",
+          "url": "https://www.npolony.fr/discours/premier-meeting/la-sante",
+          "date": "2026-12-12"
+        }
+      }
     ],
     "liens": {
       "site": "https://www.npolony.fr",
@@ -517,7 +1104,7 @@
       "npolony.fr"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": null,
     "logoCredit": null
   },
@@ -531,11 +1118,46 @@
     "photoCredit": "PabloMorao27 — CC BY-SA 4.0 — Wikimedia Commons",
     "bio": "Syndicaliste cheminot (SUD-Rail) et porte-parole de Révolution permanente. Candidat déclaré depuis le 1er juin 2026, sur une ligne anticapitaliste et révolutionnaire.",
     "propositions": [
-      "Rompre avec le capitalisme et planifier l'économie.",
-      "Augmenter les salaires et partager le temps de travail.",
-      "Régulariser tous les sans-papiers et ouvrir les frontières.",
-      "Abroger les contre-réformes des retraites.",
-      "Défendre les droits des femmes et des minorités."
+      {
+        "texte": "Porter le SMIC à 2 000 € net.",
+        "source": {
+          "titre": "Notre programme — Axe 1 : Vivre, et plus survivre (anasse2027.fr)",
+          "url": "https://anasse2027.fr/programme",
+          "date": "2026-12-24"
+        }
+      },
+      {
+        "texte": "Instaurer la semaine de 28 heures sans baisse de salaire.",
+        "source": {
+          "titre": "Notre programme — Axe 2 : Confisquer le pouvoir aux patrons (anasse2027.fr)",
+          "url": "https://anasse2027.fr/programme",
+          "date": "2026-12-24"
+        }
+      },
+      {
+        "texte": "Fixer la retraite à 60 ans, ou 55 ans pour les métiers pénibles, sans condition d’annuités.",
+        "source": {
+          "titre": "Notre programme — Axe 1 : Vivre, et plus survivre (anasse2027.fr)",
+          "url": "https://anasse2027.fr/programme",
+          "date": "2026-12-24"
+        }
+      },
+      {
+        "texte": "Exproprier les secteurs stratégiques (énergie, transports, banques, santé…) et les placer sous le contrôle des travailleurs.",
+        "source": {
+          "titre": "Notre programme — Axe 2 : Confisquer le pouvoir aux patrons (anasse2027.fr)",
+          "url": "https://anasse2027.fr/programme",
+          "date": "2026-12-24"
+        }
+      },
+      {
+        "texte": "Régulariser tous les sans-papiers, avec liberté de circulation et d’installation.",
+        "source": {
+          "titre": "Notre programme — Axe 3 : Unifier la nouvelle classe ouvrière (anasse2027.fr)",
+          "url": "https://anasse2027.fr/programme",
+          "date": "2026-12-24"
+        }
+      }
     ],
     "liens": {
       "site": "https://www.revolutionpermanente.fr",
@@ -547,7 +1169,7 @@
       "anasse2027.fr"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": null,
     "logoCredit": null
   },
@@ -561,11 +1183,38 @@
     "photoCredit": null,
     "bio": "Conductrice de bus de 30 ans, porte-parole du NPA-Révolutionnaires, désignée candidate en juin 2026. Elle veut porter une voix ouvrière et indépendante, dans la lignée d'Olivier Besancenot et Philippe Poutou.",
     "propositions": [
-      "Défendre les droits et les salaires des travailleurs.",
-      "Interdire les licenciements.",
-      "Régularisation de tous les sans-papiers.",
-      "Lutter contre le racisme et les oppressions.",
-      "Planifier une transition écologique sous contrôle populaire."
+      {
+        "texte": "Augmenter les salaires d’au moins 400 euros.",
+        "source": {
+          "titre": "De 2026 à 2027… la lutte continue !",
+          "url": "https://www.npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue",
+          "date": "2026-12-21"
+        }
+      },
+      {
+        "texte": "Interdire les licenciements.",
+        "source": {
+          "titre": "De 2026 à 2027… la lutte continue !",
+          "url": "https://www.npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue",
+          "date": "2026-12-21"
+        }
+      },
+      {
+        "texte": "Exproprier les grands groupes sans indemnités ni rachat.",
+        "source": {
+          "titre": "Compte-rendu du meeting du 28 novembre de lancement de notre campagne pour la Présidentielle à Paris",
+          "url": "https://www.npa-revolutionnaires.org/articles/compte-rendu-du-meeting-du-28-novembre-de-lancement-de-notre-campagne-pour-la-presidentielle-a-paris",
+          "date": "2026-12-12"
+        }
+      },
+      {
+        "texte": "Ouvrir les frontières.",
+        "source": {
+          "titre": "De 2026 à 2027… la lutte continue !",
+          "url": "https://www.npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue",
+          "date": "2026-12-21"
+        }
+      }
     ],
     "liens": {
       "site": "https://www.npa-revolutionnaires.org",
@@ -575,7 +1224,7 @@
       "npa-revolutionnaires.org"
     ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": null,
     "logoCredit": null
   }

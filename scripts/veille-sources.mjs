@@ -10,7 +10,7 @@ const positions = lireDonnees('positions');
 const etat = lireDonnees('veille-sources');
 const noms = Object.fromEntries(candidats.map((c) => [c.id, c.nom]));
 const sites = Object.fromEntries(candidats.map((c) => [c.id, c.sitesCampagne ?? []]));
-const usages = usagesParUrl(positions);
+const usages = usagesParUrl(positions, candidats);
 
 const estPageCampagne = (url) => usages.get(url).some((u) => estSiteCampagne(url, sites[u.candidat]));
 const pause = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -67,7 +67,7 @@ for (const r of resultats) {
 
 const lignes = [
   ...morts.map((r) => `**Lien mort** (${r.detail}) : ${r.url} — utilisé par ${resumerUsages(usages.get(r.url), noms)}`),
-  ...modifiees.map((r) => `**Page de campagne modifiée** depuis le ${etat[r.url].vuLe} : ${r.url} — position(s) à relire : ${resumerUsages(usages.get(r.url), noms)}`),
+  ...modifiees.map((r) => `**Page de campagne modifiée** depuis le ${etat[r.url].vuLe} : ${r.url} — position(s) ou axe(s) à relire : ${resumerUsages(usages.get(r.url), noms)}`),
 ];
 if (!drapeau('--accepter')) ajouterSources(lignes);
 if (ajoutees) ajouterRapport('Veille des sources', [`${ajoutees} empreinte(s) de pages de campagne ajoutée(s) (référence pour détecter les modifications).`]);

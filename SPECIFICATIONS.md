@@ -123,7 +123,7 @@ Pour chaque candidat officiel :
 - Nom, photo (libre de droits ou fournie par l'équipe de campagne), parti / soutiens.
 - Biographie factuelle courte (≤ 500 caractères, même format pour tous).
 - Positions sur les 30 questions avec justification et sources.
-- 5 propositions phares (citées du programme, pas reformulées).
+- Axes de campagne : 3 à 5 mesures que le candidat met lui-même en avant, en formulation brève, neutre et fidèle à la source (≤ 160 caractères), chacune avec un lien précis vers la source qui l'énonce et sa date.
 - Liens officiels : site de campagne, programme PDF, réseaux sociaux.
 - Date de dernière mise à jour + lien vers l'historique (commit GitHub).
 
@@ -231,7 +231,7 @@ C'est **le facteur clé de crédibilité** du projet. Pour un projet individuel,
 ### 4.4 Mises à jour automatiques (GitHub Actions, chaque lundi)
 - **Candidatures :** `scripts/maj-candidats.mjs` lit la liste data.gouv.fr (licence ouverte, clé `dataGouv` de chaque candidat) et recalcule « autres candidatures déclarées ». Un candidat intégré qui se retire ou disparaît de la liste n'est jamais supprimé automatiquement : une issue est ouverte.
 - **Votes :** `scripts/maj-votes.mjs` recalcule les chiffres des scrutins déjà liés à une question (données ouvertes de l'Assemblée nationale) et signale, par une issue, les nouveaux votes sur un texte entier. Le lien d'un vote à une question reste un choix éditorial : `node scripts/maj-votes.mjs --ajouter <n°> --question qXX --sens 1 --lien direct --note "…"`.
-- **Sources :** `scripts/veille-sources.mjs` ouvre chaque URL citée par une position sourcée. Un lien mort (404/410, domaine disparu, redirection vers l'accueil, confirmé par une seconde tentative) est signalé ; les erreurs temporaires (403, 5xx, délai dépassé) sont ignorées. Pour les pages des sites de campagne (`sitesCampagne` dans `candidats.json`), une empreinte du texte visible est conservée dans `src/data/veille-sources.json` : une page modifiée est signalée chaque semaine jusqu'à relecture, puis `npm run veille:sources -- --accepter` enregistre la nouvelle empreinte. Le résultat alimente une issue unique « Veille des sources », mise à jour sur place et fermée quand il n'y a plus rien à signaler.
+- **Sources :** `scripts/veille-sources.mjs` ouvre chaque URL citée par une position sourcée ou par un axe de campagne. Un lien mort (404/410, domaine disparu, redirection vers l'accueil, confirmé par une seconde tentative) est signalé ; les erreurs temporaires (403, 5xx, délai dépassé) sont ignorées. Pour les pages des sites de campagne (`sitesCampagne` dans `candidats.json`), une empreinte du texte visible est conservée dans `src/data/veille-sources.json` : une page modifiée est signalée chaque semaine jusqu'à relecture, puis `npm run veille:sources -- --accepter` enregistre la nouvelle empreinte. Le résultat alimente une issue unique « Veille des sources », mise à jour sur place et fermée quand il n'y a plus rien à signaler.
 - **Positions :** jamais modifiées automatiquement.
 - **Publication :** le workflow `maj-donnees.yml` valide les données et ouvre une pull request ; rien n'est publié sans relecture et fusion.
 
@@ -346,7 +346,7 @@ C'est **le facteur clé de crédibilité** du projet. Pour un projet individuel,
   "nom": "…", "parti": "…", "photo": "/img/candidat-a.webp",
   "photo_credit": "…",
   "bio": "…",
-  "propositions": ["…"],
+  "propositions": [{ "texte": "…", "source": { "titre": "…", "url": "…", "date": "AAAA-MM-JJ" } }],
   "liens": { "site": "…", "programme": "…" },
   "statut": "officiel"     // declare | officiel | qualifie_2nd_tour
 }]
