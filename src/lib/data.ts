@@ -25,6 +25,15 @@ export const statsCandidats = {
   date: new Date(`${site.candidatsAu}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Paris' }),
 };
 
+const estProvisoire = (p: Position) => p.valeur !== null && p.justification.startsWith('Estimation provisoire');
+/** Répartition de toutes les positions, pour que les textes de transparence restent exacts. */
+export const statsPositions = {
+  total: positions.length,
+  sourcees: positions.filter((p) => p.valeur !== null && !estProvisoire(p)).length,
+  provisoires: positions.filter(estProvisoire).length,
+  inconnues: positions.filter((p) => p.valeur === null).length,
+};
+
 export const themeParId = new Map(themes.map((t) => [t.id, t]));
 export const questionParId = new Map(questions.map((q) => [q.id, q]));
 export const candidatParId = new Map(candidats.map((c) => [c.id, c]));

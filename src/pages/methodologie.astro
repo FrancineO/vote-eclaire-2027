@@ -1,7 +1,7 @@
 ---
 import { u } from '../lib/url';
 import Base from '../layouts/Base.astro';
-import { axes, questions, site } from '../lib/data';
+import { axes, questions, site, statsPositions } from '../lib/data';
 const axeDe = (id: string) => questions.filter((q) => q.axe?.id === id);
 ---
 <Base titre="Méthodologie">
@@ -17,10 +17,10 @@ const axeDe = (id: string) => questions.filter((q) => q.axe?.id === id);
   <h2>Positions des candidats</h2>
   <p>Les positions sont déterminées, par ordre de priorité, à partir du programme officiel, des déclarations publiques récentes et des votes des députés à l'Assemblée nationale. Chaque position est une valeur de −2 à +2 (ou « inconnue »), accompagnée d'une justification et de sources.</p>
   <p>Le détail des sources, candidat par candidat, et la liste des scrutins utilisés sont sur la page <a href={u('/sources')}>Sources des positions</a>.</p>
-  <p class="warn">Les positions actuelles sont <strong>provisoires</strong> : elles n'ont pas encore été validées par les équipes des mouvements et doivent être rattachées à des scrutins et passages de programme précis.</p>
-  <p>Chaque fiche candidat indique le nombre de positions renseignées et leur niveau de documentation : « estimations provisoires » tant qu'elles ne sont pas rattachées à un passage de programme ou à un vote précis, puis « sourcées » et « validées par la campagne » lorsque c'est le cas.</p>
+  <p class="warn">Chaque position est rattachée, quand c'est possible, à une source précise : <strong>{statsPositions.sourcees} positions sur {statsPositions.total}</strong> le sont aujourd'hui. {statsPositions.provisoires} restent des estimations provisoires en attente de source, et aucune n'a encore été validée par les équipes des mouvements.</p>
+  <p>Pour chaque position sourcée, la justification cite le passage de programme, la déclaration datée ou le vote sur lequel elle repose. Une position est dite « explicite » quand la source traite exactement le sujet posé, et « indirecte » quand elle se déduit d'une mesure voisine ; dans ce dernier cas la justification le signale et la valeur reste prudente (±1 plutôt que ±2). Quand un candidat ne s'est pas prononcé, ou que les sources se contredisent, la position est « inconnue » et ne rapporte aucun point : on ne devine jamais une position à partir de l'étiquette politique d'un mouvement. Chaque fiche candidat indique le nombre de positions sourcées, et les positions « validées par la campagne » seront signalées comme telles le jour où une équipe les aura confirmées.</p>
   <h2>Mises à jour des données</h2>
-  <p>Chaque semaine, un programme vérifie la liste officielle des candidatures (data.gouv.fr) et les nouveaux votes de l'Assemblée nationale (données ouvertes), puis propose les changements sous forme de demande de modification publique. Rien n'est publié sans relecture humaine, et les positions des candidats ne sont jamais modifiées automatiquement.</p>
+  <p>Chaque semaine, un programme vérifie la liste officielle des candidatures (data.gouv.fr) et les nouveaux votes de l'Assemblée nationale (données ouvertes), puis propose les changements sous forme de demande de modification publique. Il contrôle aussi que les liens cités comme sources sont toujours accessibles et signale les pages de programme ou de campagne dont le contenu a changé, afin qu'une position ne reste pas appuyée sur un texte modifié. Rien n'est publié sans relecture humaine, et les positions des candidats ne sont jamais modifiées automatiquement.</p>
   <h2>Ordre des questions et des égalités</h2>
   <p>Pour ne pas favoriser un thème ou un candidat, les questions sont posées dans un ordre aléatoire propre à chaque test, qui reste stable tant que vous reprenez le même test. Les candidats à égalité exacte sont classés dans un ordre aléatoire. Sur la page de résultats, vous pouvez à tout moment affiner votre résultat en répondant à d'autres questions : les réponses déjà données sont conservées.</p>
   <h2>Algorithme</h2>

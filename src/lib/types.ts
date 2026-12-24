@@ -46,6 +46,8 @@ export interface Candidat {
   bio: string;
   propositions: string[];
   liens: { site?: string; programme?: string; [cle: string]: string | undefined };
+  /** Domaines de campagne ou de parti surveillés chaque semaine pour détecter une modification de programme. */
+  sitesCampagne?: string[];
   statut: 'declare' | 'officiel' | 'qualifie_2nd_tour';
   misAJour: string;
 }

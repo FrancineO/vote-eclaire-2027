@@ -3,7 +3,7 @@
   "slogan": "Comparez vos idées aux programmes des candidats à l'élection présidentielle 2027.",
   "url": "https://francineo.github.io/vote-eclaire-2027",
   "modeDemo": true,
-  "messageDemo": "Version bêta : {integres} candidats intégrés au {date}, sur {declarees} candidatures déclarées. Les positions sont des estimations provisoires, en cours de sourçage par scrutin et programme, et non encore validées par les campagnes.",
+  "messageDemo": "Version bêta : {integres} candidats intégrés au {date}, sur {declarees} candidatures déclarées. {sourcees} % des positions sont rattachées à une source précise (programme, déclaration datée ou vote) ; les {provisoires} % restants sont des estimations provisoires. Aucune n'est encore validée par les campagnes.",
   "contact": "francine.o@live.com",
   "soutien": "https://liberapay.com/francineo",
   "soutienUnique": "https://buymeacoffee.com/francineo",

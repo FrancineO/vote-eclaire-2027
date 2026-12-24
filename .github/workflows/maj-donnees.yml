@@ -17,6 +17,7 @@ concurrency:
 jobs:
   maj:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -28,14 +29,17 @@ jobs:
       - run: npm ci
       - run: npm run maj:candidats
       - run: npm run maj:votes
+      # La veille ne modifie aucune position : un échec réseau ne doit pas bloquer le reste.
+      - run: npm run veille:sources
+        continue-on-error: true
       # Les pull requests créées avec GITHUB_TOKEN ne déclenchent pas d'autre workflow : on valide ici.
       - run: npm run validate:data
       - run: npm test
       - name: Rapport
         run: |
-          touch rapport-maj.md alerte-maj.md veille-maj.md
-          cat rapport-maj.md alerte-maj.md veille-maj.md >> "$GITHUB_STEP_SUMMARY"
-          [ -s rapport-maj.md ] || [ -s alerte-maj.md ] || [ -s veille-maj.md ] || echo "Aucun changement." >> "$GITHUB_STEP_SUMMARY"
+          touch rapport-maj.md alerte-maj.md veille-maj.md sources-maj.md
+          cat rapport-maj.md alerte-maj.md veille-maj.md sources-maj.md >> "$GITHUB_STEP_SUMMARY"
+          [ -s rapport-maj.md ] || [ -s alerte-maj.md ] || [ -s veille-maj.md ] || [ -s sources-maj.md ] || echo "Aucun changement." >> "$GITHUB_STEP_SUMMARY"
           printf 'Mise à jour automatique des données ouvertes.\n\nLe contrôle des données (`validate:data`) et les tests ont réussi. Les positions des candidats ne sont jamais modifiées automatiquement : relire les changements avant de fusionner.\n' | cat - rapport-maj.md > corps-pr.md
       - uses: peter-evans/create-pull-request@v7
         with:
@@ -58,4 +62,12 @@ jobs:
           fi
           if [ -s veille-maj.md ]; then
             ouvrir "Nouveaux votes de l'Assemblée à examiner (semaine du $(date +%F))" veille-maj.md
+          fi
+          titre_sources="Veille des sources : liens morts et pages de campagne modifiées"
+          if [ -s sources-maj.md ]; then
+            { printf 'Liens morts et pages de campagne modifiées depuis la dernière relecture. Relire les positions concernées ; après relecture, `npm run veille:sources -- --accepter` enregistre les nouvelles empreintes.\n\n'; cat sources-maj.md; } > corps-sources.md
+            ouvrir "$titre_sources" corps-sources.md
+          else
+            numero=$(gh issue list --state open --json number,title | jq -r --arg t "$titre_sources" '.[] | select(.title == $t) | .number' | head -n 1)
+            if [ -n "$numero" ]; then gh issue close "$numero" --comment "Plus rien à signaler cette semaine."; fi
           fi

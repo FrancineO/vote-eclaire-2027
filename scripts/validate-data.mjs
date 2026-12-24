@@ -62,6 +62,25 @@ for (const l of votes.liens) {
   if (![1, -1].includes(l.sens) || !['direct', 'proche'].includes(l.lien)) err(`Lien de vote ${l.question}/${l.scrutin} : sens ou type invalide`);
 }
 for (const c of candidats) if (c.dataGouv !== undefined && !/^[a-z0-9-]+$/.test(c.dataGouv)) err(`${c.id}: clé dataGouv invalide`);
+for (const c of candidats) {
+  for (const s of c.sitesCampagne ?? []) if (!/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(s)) err(`${c.id}: sitesCampagne invalide « ${s} » (domaine sans protocole ni chemin attendu)`);
+}
+
+// Une position sourcée doit citer une page précise, pas une page d'accueil ni Wikipédia.
+for (const p of positions) {
+  if (p.valeur === null || p.justification.startsWith('Estimation provisoire')) continue;
+  for (const s of p.sources) {
+    const u = new URL(s.url);
+    if (u.pathname === '/' && !u.search) err(`${p.candidat}|${p.question}: source sans page précise ${s.url}`);
+    if (u.hostname.endsWith('wikipedia.org')) err(`${p.candidat}|${p.question}: Wikipédia n'est pas une source admise`);
+  }
+}
+
+const veille = lire('veille-sources');
+for (const [url, v] of Object.entries(veille)) {
+  try { new URL(url); } catch { err(`veille-sources: URL invalide ${url}`); }
+  if (!/^[0-9a-f]{32}$/.test(v.empreinte ?? '') || !/^\d{4}-\d{2}-\d{2}$/.test(v.vuLe ?? '')) err(`veille-sources: entrée invalide ${url}`);
+}
 
 if (erreurs.length) {
   console.error(erreurs.map((e) => `✗ ${e}`).join('\n'));

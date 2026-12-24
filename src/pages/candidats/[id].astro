@@ -4,12 +4,13 @@ import Avatar from '../../components/Avatar.astro';
 import Couverture from '../../components/Couverture.astro';
 import Base from '../../layouts/Base.astro';
 import Meter from '../../components/Meter.astro';
-import { candidats, themes, questions, positionDe, libelleValeur } from '../../lib/data';
+import { candidats, themes, questions, positionDe, libelleValeur, couverture } from '../../lib/data';
 
 export function getStaticPaths() {
   return candidats.map((c) => ({ params: { id: c.id }, props: { c } }));
 }
 const { c } = Astro.props;
+const cov = couverture(c.id);
 ---
 <Base titre={c.nom}>
   <p><a href={u('/candidats')}>← Tous les candidats</a></p>
@@ -36,7 +37,7 @@ const { c } = Astro.props;
     <ul>{c.propositions.map((p) => <li>{p}</li>)}</ul>
   </div>
   <h2>Positions sur les {questions.length} sujets</h2>
-  <p class="warn">Positions provisoires : estimations en cours de sourçage, non validées par la campagne.</p>
+  <p class="warn">{cov.sourcees} positions sur {cov.renseignees} sont rattachées à une source précise (dépliez un sujet pour la voir). Les autres sont des estimations provisoires, indiquées comme telles. Aucune n'est validée par la campagne.</p>
   {themes.map((t) => (
     <section>
       <h3>{t.libelle}</h3>

@@ -40,6 +40,11 @@ export function ajouterVeille(lignes) {
   if (lignes.length) ajouterAuFichier('veille-maj.md', lignes.map((l) => `- ${l}`).join('\n') + '\n');
 }
 
+/** Veille des sources (liens morts, pages de campagne modifiées) : le workflow ouvre une issue. */
+export function ajouterSources(lignes) {
+  if (lignes.length) ajouterAuFichier('sources-maj.md', lignes.map((l) => `- ${l}`).join('\n') + '\n');
+}
+
 export async function telecharger(url) {
   const reponse = await fetch(url, { headers: { 'user-agent': 'vote-eclaire-2027 (mise à jour des données)' } });
   if (!reponse.ok) throw new Error(`Téléchargement impossible (${reponse.status}) : ${url}`);

@@ -1,19 +1,18 @@
 ---
 import { u } from '../lib/url';
 import Base from '../layouts/Base.astro';
-import { candidats, questions, positions, site } from '../lib/data';
+import { candidats, questions, positions, site, couverture, statsPositions } from '../lib/data';
 import votesJson from '../data/votes.json';
 import type { VotesData } from '../lib/votes';
 import { CANDIDAT_DU_GROUPE } from '../lib/votes';
 
 const votes = votesJson as VotesData;
 const groupeDe = Object.fromEntries(Object.entries(CANDIDAT_DU_GROUPE).map(([g, c]) => [c, g]));
-const nbPositions = (id: string) => positions.filter((p) => p.candidat === id && p.valeur !== null).length;
 const lienQ = (id: string) => questions.find((q) => q.id === id);
 ---
 <Base titre="Sources des positions">
   <h1>D'où viennent les positions des candidats ?</h1>
-  <p class="warn">Transparence : à ce stade (version bêta), les {positions.length} positions sont des <strong>estimations éditoriales</strong> de l'auteur du site, établies à partir des sources ci-dessous. Elles ne sont <strong>pas encore rattachées une à une</strong> à un passage de programme ou à un vote précis, et n'ont <strong>pas été validées</strong> par les campagnes. Seules les {votes.liens.length} questions de la section 3 s'appuient en plus sur un scrutin comparable de l'Assemblée.</p>
+  <p class="warn">Transparence : à ce stade (version bêta), <strong>{statsPositions.sourcees} positions sur {positions.length}</strong> sont rattachées à une source précise (programme, déclaration datée, vote ou amendement), consultable dans chaque fiche. {statsPositions.provisoires} sont des <strong>estimations provisoires</strong>, signalées comme telles, et {statsPositions.inconnues} sont « inconnues » faute de source. Aucune n'a encore été validée par les campagnes. Seules les {votes.liens.length} questions de la section 3 s'appuient en plus sur un scrutin comparable de l'Assemblée.</p>
 
   <h2>1. Les types de sources utilisés</h2>
   <ol>
@@ -27,7 +26,7 @@ const lienQ = (id: string) => questions.find((q) => q.id === id);
   <h2>2. Source par candidat</h2>
   <div class="scroll">
     <table>
-      <thead><tr><th>Candidat</th><th>Mouvement</th><th>Programme / site</th><th>Candidature</th><th>Groupe à l'Assemblée</th><th>Positions renseignées</th></tr></thead>
+      <thead><tr><th>Candidat</th><th>Mouvement</th><th>Programme / site</th><th>Candidature</th><th>Groupe à l'Assemblée</th><th>Positions sourcées</th><th>Estimations provisoires</th></tr></thead>
       <tbody>
         {candidats.map((c) => (
           <tr>
@@ -36,7 +35,8 @@ const lienQ = (id: string) => questions.find((q) => q.id === id);
             <td>{c.liens.programme ? <a href={c.liens.programme}>Programme</a> : <a href={c.liens.site}>Site</a>}</td>
             <td>{c.liens.candidature ? <a href={c.liens.candidature}>Article LCP</a> : '—'}</td>
             <td>{groupeDe[c.id] ?? 'Aucun groupe dédié : pas de vote comparé'}</td>
-            <td>{nbPositions(c.id)} / {questions.length}</td>
+            <td>{couverture(c.id).sourcees} / {questions.length}</td>
+            <td>{couverture(c.id).renseignees - couverture(c.id).sourcees}</td>
           </tr>
         ))}
       </tbody>
@@ -68,7 +68,8 @@ const lienQ = (id: string) => questions.find((q) => q.id === id);
 
   <h2>4. Ce qui reste à faire</h2>
   <ul>
-    <li>Rattacher chaque position à une citation de programme ou à un scrutin précis (champ « sources » de chaque position).</li>
+    <li>Documenter les {statsPositions.provisoires} estimations provisoires restantes, ou les passer en « inconnue » quand aucune source n'existe.</li>
+    <li>Compléter les sources anciennes (programmes de 2017 ou 2022) dès la publication des programmes 2027.</li>
     <li>Étendre les scrutins comparables aux {questions.length - votes.liens.length} questions qui n'en ont pas.</li>
     <li>Soumettre les positions aux équipes de campagne pour validation.</li>
   </ul>

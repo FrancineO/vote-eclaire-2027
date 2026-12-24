@@ -21,6 +21,10 @@
       "photo": "https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_%28cropped%29.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:LFI_Logo_2024.svg"
     },
+    "sitesCampagne": [
+      "melenchon2027.fr",
+      "lafranceinsoumise.fr"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": "/logos/melenchon.png",
@@ -48,6 +52,11 @@
       "photo": "https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Logo_Place_publique.svg"
     },
+    "sitesCampagne": [
+      "place-publique.eu",
+      "placepublique.eu",
+      "glucks2027.fr"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": "/logos/glucksmann.png",
@@ -75,6 +84,10 @@
       "photo": "https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Logo_%E2%80%93_Parti_communiste_fran%C3%A7ais_%282018%29.svg"
     },
+    "sitesCampagne": [
+      "pcf.fr",
+      "fabienroussel2027.fr"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": "/logos/roussel.png",
@@ -102,6 +115,12 @@
       "photo": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_%28close_crop%29.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Renaissance-logotype-officiel.svg"
     },
+    "sitesCampagne": [
+      "attalpresident.fr",
+      "attal.app",
+      "parti-renaissance.fr",
+      "parti.re"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": "/logos/attal.png",
@@ -129,6 +148,10 @@
       "photo": "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_3x4_crop.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Logo_Parti_Politique_Horizons_-_2021.svg"
     },
+    "sitesCampagne": [
+      "edouardphilippe.fr",
+      "horizonsleparti.fr"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": "/logos/philippe.png",
@@ -156,6 +179,10 @@
       "photo": "https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_%28cropped%29.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Les_R%C3%A9publicains_-_logo_%28France%2C_2023%29.svg"
     },
+    "sitesCampagne": [
+      "avecretailleau.fr",
+      "republicains.fr"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": "/logos/retailleau.png",
@@ -178,11 +205,15 @@
       "Allonger la durée du travail."
     ],
     "liens": {
-      "site": "https://fr.wikipedia.org/wiki/David_Lisnard",
+      "site": "https://www.unenouvelleenergie.fr",
       "candidature": "https://lcp.fr/actualites/je-suis-candidat-david-lisnard-quitte-lr-et-relance-le-debat-sur-une-primaire-a-droite",
       "photo": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Nouvelle_Energie.png"
     },
+    "sitesCampagne": [
+      "unenouvelleenergie.fr",
+      "ambitionfrance.org"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": "/logos/lisnard.png",
@@ -196,7 +227,7 @@
     "parti": "Rassemblement national",
     "photo": "/photos/le-pen.jpg",
     "photoCredit": "Vox España — CC0 — Wikimedia Commons",
-    "bio": "Présidente du groupe RN à l'Assemblée. Condamnée en appel le 7 juillet 2026 (affaire des assistants parlementaires européens) à trois ans de prison dont un sous bracelet électronique et 45 mois d'inéligibilité dont 30 avec sursis ; elle reste éligible et a annoncé sa candidature le soir même.",
+    "bio": "Présidente du groupe RN à l'Assemblée. Condamnée en appel le 7 juillet 2026 (affaire des assistants parlementaires européens) à trois ans de prison dont un sous bracelet électronique et 45 mois d'inéligibilité dont 30 avec sursis ; elle reste éligible (un pourvoi en cassation, annoncé, suspend les peines) et a annoncé sa candidature le soir même.",
     "propositions": [
       "Maîtriser l'immigration, avec un référendum.",
       "Retraite à 62 ans pour les carrières longues et mesures de pouvoir d'achat.",
@@ -210,8 +241,12 @@
       "photo": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_%28cropped%29.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Logo_Rassemblement_National.svg"
     },
+    "sitesCampagne": [
+      "marinelepen.com",
+      "rassemblementnational.fr"
+    ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": "/logos/le-pen.png",
     "logoCredit": "Logo de Rassemblement national — Public domain (marque déposée) — Wikimedia Commons"
   },
@@ -237,6 +272,10 @@
       "photo": "https://commons.wikimedia.org/wiki/File:Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Reconquest_%28political_party%29.svg"
     },
+    "sitesCampagne": [
+      "ericzemmour.fr",
+      "reconquete.fr"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": "/logos/zemmour.png",
@@ -259,10 +298,13 @@
       "Renforcer la défense et la souveraineté industrielle."
     ],
     "liens": {
-      "site": "https://fr.wikipedia.org/wiki/Xavier_Bertrand",
+      "site": "https://www.nousfrance.fr",
       "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
       "photo": "https://commons.wikimedia.org/wiki/File:Xavier_Bertrand_-_2025_(cropped).jpg"
     },
+    "sitesCampagne": [
+      "nousfrance.fr"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": null,
@@ -285,11 +327,14 @@
       "Rassembler contre le « pourrissement » du débat public."
     ],
     "liens": {
-      "site": "https://fr.wikipedia.org/wiki/Dominique_de_Villepin",
+      "site": "https://lafrancehumaniste.fr",
       "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
       "photo": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_(2010).jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:La_France_Humaniste.jpg"
     },
+    "sitesCampagne": [
+      "lafrancehumaniste.fr"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": "/logos/villepin.png",
@@ -312,10 +357,14 @@
       "Réformer les institutions pour plus de démocratie."
     ],
     "liens": {
-      "site": "https://fr.wikipedia.org/wiki/Delphine_Batho",
+      "site": "https://www.delphinebatho.fr",
       "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
       "photo": "https://commons.wikimedia.org/wiki/File:Delphine_Batho_(cropped).png"
     },
+    "sitesCampagne": [
+      "delphinebatho.fr",
+      "generationecologie.fr"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": null,
@@ -343,6 +392,9 @@
       "photo": "https://commons.wikimedia.org/wiki/File:Nathalie_Arthaud_(LO)_19-05-2024.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Logo_Lutte_Ouvri%C3%A8re.svg"
     },
+    "sitesCampagne": [
+      "lutte-ouvriere.org"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": "/logos/arthaud.png",
@@ -356,7 +408,7 @@
     "parti": "Debout la France",
     "photo": "/photos/dupont-aignan.jpg",
     "photoCredit": "Debout la France — CC BY-SA 4.0 — Wikimedia Commons",
-    "bio": "Député de l'Essonne et président de Debout la France, candidat à la présidentielle en 2002, 2012, 2017 et 2022. Souverainiste, il plaide pour une sortie de l'Union européenne telle qu'elle existe.",
+    "bio": "Maire d'Yerres (Essonne) depuis 2026, ancien député, président de Debout la France, candidat à la présidentielle en 2002, 2012, 2017 et 2022. Souverainiste, il plaide pour une sortie de l'Union européenne telle qu'elle existe.",
     "propositions": [
       "Sortir de l'Union européenne actuelle et reconstruire une Europe de coopération.",
       "Restaurer l'autorité de l'État et la sécurité.",
@@ -370,8 +422,12 @@
       "photo": "https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan,_homme_politique_fran%C3%A7ais.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Debout_la_France_logo_(2017).svg"
     },
+    "sitesCampagne": [
+      "debout-la-france.fr",
+      "dupontaignan.fr"
+    ],
     "statut": "declare",
-    "misAJour": "2026-12-22",
+    "misAJour": "2026-12-24",
     "logo": "/logos/dupont-aignan.png",
     "logoCredit": "Logo de Debout la France — domaine public — Wikimedia Commons"
   },
@@ -396,6 +452,11 @@
       "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
       "photo": "https://commons.wikimedia.org/wiki/File:Florian_Philippot.jpg"
     },
+    "sitesCampagne": [
+      "les-patriotes.fr",
+      "lespatriotes.fr",
+      "lafrancede2027.fr"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": null,
@@ -423,6 +484,9 @@
       "photo": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_ASSELINEAU.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Logo_UPR.png"
     },
+    "sitesCampagne": [
+      "upr.fr"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": "/logos/asselineau.png",
@@ -445,10 +509,13 @@
       "Rénover le débat démocratique."
     ],
     "liens": {
-      "site": "https://fr.wikipedia.org/wiki/Natacha_Polony",
+      "site": "https://www.npolony.fr",
       "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
       "photo": "https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg"
     },
+    "sitesCampagne": [
+      "npolony.fr"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": null,
@@ -475,6 +542,10 @@
       "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
       "photo": "https://commons.wikimedia.org/wiki/File:Anasse_Kazib,_d%C3%A9cembre_2021.jpg"
     },
+    "sitesCampagne": [
+      "revolutionpermanente.fr",
+      "anasse2027.fr"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": null,
@@ -497,9 +568,12 @@
       "Planifier une transition écologique sous contrôle populaire."
     ],
     "liens": {
-      "site": "https://fr.wikipedia.org/wiki/Selma_Labib",
+      "site": "https://www.npa-revolutionnaires.org",
       "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
     },
+    "sitesCampagne": [
+      "npa-revolutionnaires.org"
+    ],
     "statut": "declare",
     "misAJour": "2026-12-22",
     "logo": null,
