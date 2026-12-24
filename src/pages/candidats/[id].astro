@@ -37,7 +37,7 @@ const cov = couverture(c.id);
     <ul>{c.propositions.map((p) => <li>{p}</li>)}</ul>
   </div>
   <h2>Positions sur les {questions.length} sujets</h2>
-  <p class="warn">{cov.sourcees} positions sur {cov.renseignees} sont rattachées à une source précise (dépliez un sujet pour la voir). Les autres sont des estimations provisoires, indiquées comme telles. Aucune n'est validée par la campagne.</p>
+  <p class="warn">{cov.renseignees} positions sur {cov.total} sont rattachées à une source précise (dépliez un sujet pour la voir). Les {cov.total - cov.renseignees} autres sont inconnues : elles ne rapportent aucun point. Aucune n'est validée par la campagne.</p>
   {themes.map((t) => (
     <section>
       <h3>{t.libelle}</h3>

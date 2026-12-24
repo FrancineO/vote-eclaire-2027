@@ -432,7 +432,7 @@ C'est **le facteur clé de crédibilité** du projet. Pour un projet individuel,
 |---|---|---|
 | Accusation de partialité | Critique | Transparence totale (open source, sources, historique Git), relecture pluraliste, validation par les QG, procédure de contestation |
 | Position d'un candidat erronée | Élevé | Sources obligatoires, CI de contrôle, correction sous 72 h |
-| Programmes publiés tardivement | Élevé | Utiliser les déclarations publiques en attendant ; mention « position provisoire » |
+| Programmes publiés tardivement | Élevé | Utiliser les déclarations publiques en attendant ; position « inconnue » plutôt qu'estimée |
 | Charge de travail trop importante pour une personne | Élevé | Prioriser P1 ; ouvrir aux contributions (GitHub) ; reporter P3 |
 | Pic de trafic | Moyen | Site statique sur CDN (aucun impact) |
 | Requalification en « sondage » | Moyen | Aucune statistique par candidat publiée (cf. F8) |

@@ -40,7 +40,7 @@ describe('usagesParUrl', () => {
     const src = [{ titre: 't', url: 'https://exemple.fr/a', date: '2026-01-01' }];
     const positions = [
       { candidat: 'a', question: 'q01', valeur: 1, justification: 'Programme p.3', sources: src },
-      { candidat: 'a', question: 'q02', valeur: 1, justification: 'Estimation provisoire …', sources: src },
+      { candidat: 'a', question: 'q02', valeur: null, justification: 'Position non établie', sources: [] },
       { candidat: 'a', question: 'q03', valeur: null, justification: 'Position non établie', sources: [] },
     ];
     const usages = usagesParUrl(positions);

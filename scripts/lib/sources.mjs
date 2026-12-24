@@ -39,7 +39,7 @@ export const contenuIlisible = (texte) => texte.length < 200 || /^(Just a moment
 
 export const empreinte = (contenu) => crypto.createHash('sha256').update(contenu).digest('hex').slice(0, 32);
 
-const estSourcee = (p) => p.valeur !== null && !p.justification.startsWith('Estimation provisoire');
+const estSourcee = (p) => p.valeur !== null;
 
 /** url → [{ candidat, question }] pour les positions réellement sourcées. */
 export function usagesParUrl(positions) {

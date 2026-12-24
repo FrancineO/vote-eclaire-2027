@@ -11,8 +11,7 @@ const messageDemo = site.messageDemo
   .replace('{integres}', String(statsCandidats.integres))
   .replace('{declarees}', String(statsCandidats.declarees))
   .replace('{date}', statsCandidats.date)
-  .replace('{sourcees}', String(Math.round((100 * statsPositions.sourcees) / statsPositions.total)))
-  .replace('{provisoires}', String(Math.round((100 * statsPositions.provisoires) / statsPositions.total)));
+  .replace('{sourcees}', String(Math.round((100 * statsPositions.sourcees) / statsPositions.total)));
 const title = titre ? `${titre} · ${site.nom}` : site.nom;
 const canonique = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '').replace(/\/index$/, '/'), site.url).href;
 const image = new URL(u('/og-image.png'), site.url).href;

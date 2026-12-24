@@ -66,9 +66,10 @@ for (const c of candidats) {
   for (const s of c.sitesCampagne ?? []) if (!/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(s)) err(`${c.id}: sitesCampagne invalide « ${s} » (domaine sans protocole ni chemin attendu)`);
 }
 
-// Une position sourcée doit citer une page précise, pas une page d'accueil ni Wikipédia.
+// Toute position renseignée doit être sourcée : une page précise, ni page d'accueil ni Wikipédia.
 for (const p of positions) {
-  if (p.valeur === null || p.justification.startsWith('Estimation provisoire')) continue;
+  if (p.valeur === null) continue;
+  if (p.justification.startsWith('Estimation provisoire')) err(`${p.candidat}|${p.question}: une estimation non sourcée doit être « inconnue » (valeur null)`);
   for (const s of p.sources) {
     const u = new URL(s.url);
     if (u.pathname === '/' && !u.search) err(`${p.candidat}|${p.question}: source sans page précise ${s.url}`);
