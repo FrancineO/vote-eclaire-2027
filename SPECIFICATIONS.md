@@ -94,7 +94,7 @@ Le site **ne donne pas de consigne de vote** : il fournit un point de départ po
 Pour chaque question *q* répondue (non passée) par l'utilisateur, et pour laquelle le candidat *c* a une position connue :
 
 ```
-accord(q, c)  = 1 − |réponse_utilisateur(q) − position_candidat(q, c)| / 4
+accord(q, c)  = 1 − (|réponse_utilisateur(q) − position_candidat(q, c)| / 4)²   (gros désaccords pénalisés)
 poids(q)      = 2 si "important", sinon 1
 
 score(c) = Σ [poids(q) × accord(q, c)] / Σ poids(q)      → affiché en %
@@ -107,6 +107,7 @@ score(c) = Σ [poids(q) × accord(q, c)] / Σ poids(q)      → affiché en %
 - Liste des candidats avec leur % de proximité (barres horizontales).
 - **Avertissement visible :** « Ce résultat n'est pas une consigne de vote. Il mesure la proximité entre vos réponses et les positions déclarées des candidats sur ces 30 sujets uniquement. »
 - Détail par thème (proximité par thème pour chaque candidat).
+- **Points de divergence du top 3** : tableau comparant, pour les trois premiers candidats, les sujets où l'écart avec l'utilisateur est d'au moins 2 crans, filtrable par candidat.
 - Détail par question : votre réponse vs. position de chaque candidat + **justification et lien vers la source**.
 - Liens vers les fiches candidats et le comparateur.
 

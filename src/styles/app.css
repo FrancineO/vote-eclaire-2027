@@ -352,8 +352,6 @@ progress::-moz-progress-bar { background: var(--jaune); border-radius: 999px; }
 .choix strong { font-size: 1.1rem; letter-spacing: -0.02em; }
 @media (min-width: 700px) { .choix-longueur { grid-template-columns: repeat(3, 1fr); } }
 
-.methode { display: flex; gap: 0.6rem; align-items: center; margin: 0.5rem 0 1rem; font-size: 0.9rem; color: var(--muted); }
-.methode input { width: 1.2rem; height: 1.2rem; accent-color: var(--noir); }
 input[type='checkbox'] { accent-color: var(--noir); }
 
 /* ---------- Résultats ---------- */
@@ -410,6 +408,23 @@ th[data-c] { background: var(--c); color: var(--ct, #fff); }
 th.q { min-width: 260px; position: sticky; left: 0; background: #fff; z-index: 1; }
 thead th.q { background: var(--soft); }
 td.v { text-align: center; white-space: nowrap; }
+table.diverg td.v { white-space: normal; min-width: 110px; }
+table.diverg td.v small, table.diverg th small { display: block; margin-top: 0.2rem; font-weight: 500; line-height: 1.25; }
+table.diverg td.ko { background: #fef2f2; }
+table.diverg td.inconnu { color: var(--muted); }
+table.diverg .pastille { width: 1.1rem; height: 1.1rem; margin-right: 0.25rem; font-size: 0.7rem; }
+@media (max-width: 640px) {
+  /* sur mobile, chaque sujet devient une fiche : la question, puis vous et les trois candidats en grille 2 × 2 */
+  table.diverg thead { display: none; }
+  table.diverg, table.diverg tbody { display: block; }
+  table.diverg tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-bottom: 1px solid var(--line); }
+  table.diverg tbody tr:last-child { border-bottom: 0; }
+  table.diverg tr > * { border-bottom: 0; }
+  table.diverg th.q { grid-column: 1 / -1; position: static; min-width: 0; max-width: none; font-size: 0.95rem; padding: 0.8rem 0.7rem 0.3rem; }
+  table.diverg td.v { min-width: 0; padding: 0.5rem 0.7rem; text-align: left; }
+  table.diverg td.v::before { content: attr(data-label); display: block; margin-bottom: 0.25rem; font-size: 0.75rem; font-weight: 800; color: var(--muted); }
+  table.diverg td.v .meter { justify-content: flex-start; }
+}
 .pills { display: flex; gap: 0.4rem; flex-wrap: wrap; margin: 0.8rem 0; }
 .pills button { min-height: 44px; border: 2px solid var(--c, var(--line-strong)); background: #fff; color: var(--ink); border-radius: 999px; padding: 0.3rem 1rem; font: 600 0.9rem var(--font); cursor: pointer; transition: background-color 0.15s, color 0.15s; }
 .pills button[aria-pressed='true'] { background: var(--c, var(--noir)); color: var(--ct, #fff); }

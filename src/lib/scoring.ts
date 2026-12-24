@@ -12,12 +12,13 @@ export interface ScoreCandidat {
   inconnues: number;
 }
 
-export type Methode = 'lineaire' | 'quadratique';
+/** Écart à partir duquel une réponse et une position sont considérées en désaccord marqué (ex. « plutôt pour » contre « plutôt contre »). */
+export const ECART_DESACCORD = 2;
 
-/** Accord entre deux valeurs de l'échelle −2..+2 : 1 = identique, 0 = opposé. La méthode quadratique pénalise davantage les gros écarts. */
-export function accord(utilisateur: Valeur, candidat: Valeur, methode: Methode = 'lineaire'): number {
+/** Accord entre deux valeurs de l'échelle −2..+2 : 1 = identique, 0 = opposé. L'écart est élevé au carré : un petit écart coûte peu, un gros désaccord coûte beaucoup plus. */
+export function accord(utilisateur: Valeur, candidat: Valeur): number {
   const ecart = Math.abs(utilisateur - candidat) / ECART_MAX;
-  return methode === 'quadratique' ? 1 - ecart * ecart : 1 - ecart;
+  return 1 - ecart * ecart;
 }
 
 function indexerPositions(positions: Position[]): Map<string, Valeur | null> {
@@ -35,7 +36,6 @@ export function calculerScores(
   questions: Pick<Question, 'id'>[],
   positions: Position[],
   reponses: Reponses,
-  methode: Methode = 'lineaire',
 ): ScoreCandidat[] {
   const index = indexerPositions(positions);
   return candidats.map((candidat) => {
@@ -53,7 +53,7 @@ export function calculerScores(
         inconnues++;
         continue;
       }
-      somme += poids * accord(r.valeur, pos, methode);
+      somme += poids * accord(r.valeur, pos);
       comparees++;
     }
     return { candidat, score: comparees > 0 ? somme / poidsTotal : null, comparees, inconnues };
@@ -120,13 +120,54 @@ export function scoresParTheme(
   questions: Pick<Question, 'id' | 'theme'>[],
   positions: Position[],
   reponses: Reponses,
-  methode: Methode = 'lineaire',
 ): Record<string, number | null> {
   const themes = [...new Set(questions.map((q) => q.theme))];
   return Object.fromEntries(
     themes.map((t) => [
       t,
-      calculerScores([candidat], questions.filter((q) => q.theme === t), positions, reponses, methode)[0].score,
+      calculerScores([candidat], questions.filter((q) => q.theme === t), positions, reponses)[0].score,
     ]),
   );
+}
+
+export interface LigneDivergence<Q> {
+  question: Q;
+  /** Réponse de l'utilisateur. */
+  vous: Valeur;
+  important: boolean;
+  /** Position et écart de chaque candidat comparé ; valeur et écart sont null si la position est inconnue. */
+  parCandidat: Record<string, { valeur: Valeur | null; ecart: number | null }>;
+}
+
+/**
+ * Questions sur lesquelles au moins un des candidats comparés est en désaccord marqué avec l'utilisateur
+ * (écart ≥ ECART_DESACCORD), triées par désaccord pondéré décroissant (somme des écarts × poids sur ces candidats).
+ */
+export function divergences<Q extends Pick<Question, 'id'>>(
+  candidats: string[],
+  questions: Q[],
+  positions: Position[],
+  reponses: Reponses,
+): LigneDivergence<Q>[] {
+  const index = indexerPositions(positions);
+  const lignes: { ligne: LigneDivergence<Q>; poids: number; rang: number }[] = [];
+  questions.forEach((question, rang) => {
+    const r = reponses[question.id];
+    if (!r || r.valeur === null) return;
+    const poids = r.important ? 2 : 1;
+    const parCandidat: LigneDivergence<Q>['parCandidat'] = {};
+    let total = 0;
+    let marque = false;
+    for (const c of candidats) {
+      const valeur = index.get(`${c}|${question.id}`) ?? null;
+      const ecart = valeur === null ? null : Math.abs(r.valeur - valeur);
+      parCandidat[c] = { valeur, ecart };
+      if (ecart !== null) {
+        total += ecart * poids;
+        if (ecart >= ECART_DESACCORD) marque = true;
+      }
+    }
+    if (marque) lignes.push({ ligne: { question, vous: r.valeur, important: r.important, parCandidat }, poids: total, rang });
+  });
+  return lignes.sort((a, b) => b.poids - a.poids || a.rang - b.rang).map((x) => x.ligne);
 }

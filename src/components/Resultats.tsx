@@ -3,7 +3,8 @@ import { useEffect, useState } from 'preact/hooks';
 import type { Candidat, Position, Question, Reponses, Theme, Valeur } from '../lib/types';
 import {
   calculerScores,
-  type Methode,
+  divergences as calculerDivergences,
+  ECART_DESACCORD,
   estFiable,
   nombreReponses,
   positionCarte,
@@ -70,25 +71,21 @@ function Carte({ candidats, questions, positions, reponses }: Pick<Props, 'candi
 export default function Resultats({ candidats, questions, positions, themes, seuil, urlSite, votes, silence }: Props) {
   const [reponses, setReponses] = useState<Reponses | null>(null);
   const [copie, setCopie] = useState(false);
-  const [methode, setMethode] = useState<Methode>('lineaire');
   const [ouvert, setOuvert] = useState('');
+  const [filtre, setFiltre] = useState('');
+  const [toutVoir, setToutVoir] = useState(false);
   const [apercu, setApercu] = useState<{ url: string; blob: Blob } | null>(null);
   const [occupe, setOccupe] = useState(false);
   useEffect(() => {
     setReponses(lire());
-    if (localStorage.getItem('vote-eclaire-2027:methode') === 'quadratique') setMethode('quadratique');
   }, []);
-  function changerMethode(m: Methode) {
-    setMethode(m);
-    localStorage.setItem('vote-eclaire-2027:methode', m);
-  }
 
   if (!reponses) return <p>Chargement…</p>;
   if (nombreReponses(reponses) === 0) {
     return <p>Aucune réponse enregistrée. <a class="btn" href={u('/questionnaire')}>Répondre au questionnaire</a></p>;
   }
 
-  const scores = trierScores(calculerScores(melanger(candidats.map((c) => c.id), lireGraine()), questions, positions, reponses, methode));
+  const scores = trierScores(calculerScores(melanger(candidats.map((c) => c.id), lireGraine()), questions, positions, reponses));
   const cand = (id: string) => candidats.find((c) => c.id === id)!;
   const pct = (s: number | null) => (s === null ? null : Math.round(s * 100));
   const repondues = questions.filter((q) => reponses[q.id]?.valeur != null);
@@ -112,6 +109,20 @@ export default function Resultats({ candidats, questions, positions, themes, seu
     .map((x) => ({ ...x, ecart: Math.abs(x.v - x.c) * x.poids }));
   const convergences = ecarts.filter((x) => x.ecart === 0 && x.v !== 0).sort((a, b) => b.poids - a.poids).slice(0, 3);
   const divergences = [...ecarts].filter((x) => x.ecart >= 2).sort((a, b) => b.ecart - a.ecart).slice(0, 3);
+
+  const idsPodium = podium.map((s) => s.candidat);
+  const toutesDivergences = calculerDivergences(idsPodium, repondues, positions, reponses);
+  const nbDesaccords = Object.fromEntries(
+    idsPodium.map((id) => [id, toutesDivergences.filter((l) => (l.parCandidat[id].ecart ?? 0) >= ECART_DESACCORD).length]),
+  );
+  const filtre3 = idsPodium.includes(filtre) ? filtre : '';
+  const lignesDivergence = (filtre3
+    ? toutesDivergences
+        .filter((l) => (l.parCandidat[filtre3].ecart ?? 0) >= ECART_DESACCORD)
+        .sort((a, b) => (b.parCandidat[filtre3].ecart ?? 0) * (b.important ? 2 : 1) - (a.parCandidat[filtre3].ecart ?? 0) * (a.important ? 2 : 1))
+    : toutesDivergences);
+  const NB_LIGNES = 8;
+  const lignesAffichees = toutVoir ? lignesDivergence : lignesDivergence.slice(0, NB_LIGNES);
 
   const texte = () =>
     `Mon top 3 sur Vote éclairé 2027 : ${podium.map((s, i) => `${i + 1}. ${cand(s.candidat).nom} (${pct(s.score)} %)`).join(', ')}. Fais le test : ${urlSite}`;
@@ -150,10 +161,6 @@ export default function Resultats({ candidats, questions, positions, themes, seu
       {!estFiable(reponses, seuil) && (
         <p class="warn">Résultat peu fiable : moins de {seuil} questions répondues.</p>
       )}
-      <label class="methode">
-        <input type="checkbox" checked={methode === 'quadratique'} onChange={(e) => changerMethode((e.target as HTMLInputElement).checked ? 'quadratique' : 'lineaire')} />
-        Option : pénaliser davantage les gros désaccords <a href={u('/methodologie')}>(en savoir plus)</a>
-      </label>
       <div class="podium">
         {podium.map((s, i) => (
           <div class="card" data-c={s.candidat}>
@@ -201,6 +208,65 @@ export default function Resultats({ candidats, questions, positions, themes, seu
             <ul>{divergences.map((x) => <li><span class="pastille ko">≠</span> {x.q.affirmation} <span class="muted">(vous : {LIBELLES_VALEUR[x.v]} · lui/elle : {LIBELLES_VALEUR[x.c]})</span></li>)}</ul>
           </div>
         </div>
+      </section>
+
+      <section class="card" id="divergences">
+        <h2>Où votre top 3 diverge de vous</h2>
+        <p class="muted">
+          Les sujets sur lesquels au moins un des trois candidats est en désaccord marqué avec vous (au moins deux crans d'écart sur l'échelle),
+          les plus importants en premier. Comparez-les pour voir ce que vous accepteriez de concéder, et avec qui.
+        </p>
+        <div class="pills" role="group" aria-label="Filtrer les désaccords par candidat">
+          <button type="button" aria-pressed={filtre3 === ''} onClick={() => { setFiltre(''); setToutVoir(false); }}>Les trois</button>
+          {podium.map((s) => (
+            <button type="button" data-c={s.candidat} aria-pressed={filtre3 === s.candidat} onClick={() => { setFiltre(s.candidat); setToutVoir(false); }}>
+              {cand(s.candidat).nomFamille} ({nbDesaccords[s.candidat]})
+            </button>
+          ))}
+        </div>
+        {lignesDivergence.length === 0 ? (
+          <p class="muted">Aucun désaccord marqué avec {filtre3 ? cand(filtre3).nom : 'ces trois candidats'} sur les sujets auxquels vous avez répondu.</p>
+        ) : (
+          <div class="tablewrap">
+            <table class="diverg">
+              <thead>
+                <tr>
+                  <th scope="col" class="q">Sujet</th>
+                  <th scope="col">Vous</th>
+                  {podium.map((s) => (
+                    <th scope="col" data-c={s.candidat}>
+                      {cand(s.candidat).nomFamille}
+                      <small>{nbDesaccords[s.candidat]} désaccord{nbDesaccords[s.candidat] > 1 ? 's' : ''}</small>
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {lignesAffichees.map((l) => (
+                  <tr>
+                    <th scope="row" class="q">{l.question.affirmation}{l.important && <small class="muted"> · important pour vous</small>}</th>
+                    <td class="v" data-label="Vous"><Meter valeur={l.vous} /><small>{LIBELLES_VALEUR[l.vous]}</small></td>
+                    {idsPodium.map((id) => {
+                      const { valeur, ecart } = l.parCandidat[id];
+                      const ko = ecart !== null && ecart >= ECART_DESACCORD;
+                      return (
+                        <td class={`v${ko ? ' ko' : ''}${valeur === null ? ' inconnu' : ''}`} data-label={cand(id).nomFamille}>
+                          <Meter valeur={valeur} />
+                          <small>{ko && <span class="pastille ko" title="Désaccord marqué">≠</span>}{libelleValeur(valeur)}</small>
+                        </td>
+                      );
+                    })}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+        {lignesDivergence.length > NB_LIGNES && (
+          <button class="btn sec" type="button" onClick={() => setToutVoir(!toutVoir)}>
+            {toutVoir ? 'Voir moins' : `Voir les ${lignesDivergence.length - NB_LIGNES} autres sujets`}
+          </button>
+        )}
       </section>
 
       {enSilence ? (
@@ -263,7 +329,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
                 <tr>
                   <th scope="row">{t.libelle}</th>
                   {scores.map((s) => {
-                    const v = pct(scoresParTheme(s.candidat, qs, positions, reponses, methode)[t.id] ?? null);
+                    const v = pct(scoresParTheme(s.candidat, qs, positions, reponses)[t.id] ?? null);
                     return <td class="v">{v === null ? '—' : `${v} %`}</td>;
                   })}
                 </tr>

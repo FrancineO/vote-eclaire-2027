@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { accord, calculerScores, positionCarte, scoresParTheme, trierScores } from './scoring';
+import { accord, calculerScores, divergences, positionCarte, scoresParTheme, trierScores } from './scoring';
 import type { Position, Reponses, Valeur } from './types';
 
 const pos = (candidat: string, question: string, valeur: Valeur | null): Position => ({
@@ -17,9 +17,12 @@ describe('accord', () => {
   it('vaut 1 si identique et 0 si opposé', () => {
     expect(accord(2, 2)).toBe(1);
     expect(accord(2, -2)).toBe(0);
-    expect(accord(0, 2)).toBe(0.5);
-    expect(accord(0, 2, 'quadratique')).toBe(0.75);
-    expect(accord(2, -2, 'quadratique')).toBe(0);
+    expect(accord(0, 2)).toBe(0.75);
+  });
+
+  it('pénalise proportionnellement beaucoup plus un gros désaccord qu\'un petit', () => {
+    const penalite = (e: number) => 1 - accord(0, e as Valeur);
+    expect(penalite(2) / penalite(1)).toBe(4);
   });
 });
 
@@ -97,5 +100,33 @@ describe('scoresParTheme', () => {
     const positions = [pos('a', 'q1', 2), pos('a', 'q2', -2)];
     const r: Reponses = { q1: { valeur: 2, important: false }, q2: { valeur: 2, important: false } };
     expect(scoresParTheme('a', questions, positions, r)).toEqual({ t1: 1, t2: 0, t3: null });
+  });
+});
+
+describe('divergences', () => {
+  const questions = [{ id: 'q1' }, { id: 'q2' }, { id: 'q3' }, { id: 'q4' }];
+  const positions = [
+    pos('a', 'q1', -2), pos('b', 'q1', 1),
+    pos('a', 'q2', 1), pos('b', 'q2', null),
+    pos('a', 'q3', -1), pos('b', 'q3', -2),
+    pos('a', 'q4', 0), pos('b', 'q4', 2),
+  ];
+  const r: Reponses = {
+    q1: { valeur: 2, important: false },
+    q2: { valeur: 2, important: false },
+    q3: { valeur: 1, important: true },
+    q4: { valeur: null, important: false },
+  };
+
+  it('ne garde que les désaccords marqués, triés par écart pondéré, et ignore les questions passées', () => {
+    const lignes = divergences(['a', 'b'], questions, positions, r);
+    expect(lignes.map((l) => l.question.id)).toEqual(['q3', 'q1']);
+    expect(lignes[0].parCandidat.a).toEqual({ valeur: -1, ecart: 2 });
+    expect(lignes[1].parCandidat.b).toEqual({ valeur: 1, ecart: 1 });
+  });
+
+  it('signale une position inconnue sans la compter comme désaccord', () => {
+    const lignes = divergences(['b'], questions, positions, { q2: { valeur: 2, important: false } });
+    expect(lignes).toEqual([]);
   });
 });
