@@ -109,10 +109,13 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
       {reprise && i > 0 && (
         <p class="warn">Vos réponses précédentes ont été retrouvées. Vous reprenez à la question {i + 1}.</p>
       )}
-      <progress value={i + 1} max={questions.length} aria-label="Progression" />
-      <p class="row sp">
-        <span class="chip">{theme}</span>
+      <div class="row sp nav-quest">
+        <button class="btn ghost prec" type="button" disabled={i === 0} onClick={() => setI(i - 1)}>← Précédent</button>
         <span class="muted">Question {i + 1} sur {questions.length}</span>
+      </div>
+      <progress value={i + 1} max={questions.length} aria-label="Progression" />
+      <p class="row">
+        <span class="chip">{theme}</span>
       </p>
       <h2 key={`t-${q.id}`} class="slide">{q.affirmation}</h2>
       <details class="info" key={`i-${q.id}`}>
@@ -149,9 +152,6 @@ export default function Questionnaire({ questions: toutes, themes }: { questions
       </label>
       <p class="muted">« Neutre » signifie ni pour ni contre. Pas d'avis sur le sujet ? Choisissez « Sans avis » : la question ne comptera pas dans votre résultat.</p>
       <p class="muted kbdhint">Raccourcis : touches 1 à 6 pour répondre, flèches ← → pour naviguer.</p>
-      <div class="actions">
-        <button class="btn ghost prec" type="button" disabled={i === 0} onClick={() => setI(i - 1)}>← Précédent</button>
-      </div>
       <p>
         <button
           class="btn ghost"
