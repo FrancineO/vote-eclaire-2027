@@ -1,6 +1,33 @@
-import type { AxeId, Position, Question, Reponses, Valeur } from './types';
+import type { AxeId, Position, Question, Reponse, Reponses, Valeur } from './types';
 
 export const ECART_MAX = 4;
+
+/** Importance donnée à un thème : multiplie le poids des questions du thème (0 = thème écarté). Absent = 1. */
+export type PoidsThemes = Record<string, number>;
+
+export const NIVEAUX_THEME = [
+  { poids: 0, libelle: 'Ignorer' },
+  { poids: 1, libelle: 'Normal' },
+  { poids: 2, libelle: 'Important' },
+  { poids: 3, libelle: 'Très important' },
+] as const;
+
+/** Ne garde que des poids de thème valides (entiers de 0 à 3) ; tout le reste retombe sur « Normal ». */
+export function nettoyerPoidsThemes(brut: unknown): PoidsThemes {
+  if (!brut || typeof brut !== 'object') return {};
+  const valides = NIVEAUX_THEME.map((n) => n.poids) as number[];
+  return Object.fromEntries(
+    Object.entries(brut as Record<string, unknown>).filter(([, p]) => typeof p === 'number' && valides.includes(p) && p !== 1),
+  ) as PoidsThemes;
+}
+
+type QuestionPonderee = Pick<Question, 'id'> & Partial<Pick<Question, 'theme'>>;
+
+/** Poids d'une réponse : importance du thème × 2 si le sujet est marqué important. */
+export function poidsReponse(question: Partial<Pick<Question, 'theme'>>, reponse: Reponse, poidsThemes: PoidsThemes = {}): number {
+  const theme = question.theme === undefined ? 1 : (poidsThemes[question.theme] ?? 1);
+  return theme * (reponse.important ? 2 : 1);
+}
 
 export interface ScoreCandidat {
   candidat: string;
@@ -27,15 +54,16 @@ function indexerPositions(positions: Position[]): Map<string, Valeur | null> {
 
 /**
  * Calcule la proximité de l'utilisateur avec chaque candidat.
- * score = Σ poids × accord / Σ poids, avec poids = 2 pour les sujets marqués importants.
- * Les questions sans avis sont ignorées. Une position inconnue du candidat ne vaut pas un accord : elle reste au
+ * score = Σ poids × accord / Σ poids, avec poids = importance du thème × (2 si le sujet est marqué important).
+ * Les questions sans avis et celles des thèmes ignorés sont écartées. Une position inconnue du candidat ne vaut pas un accord : elle reste au
  * dénominateur sans rien rapporter, pour qu'un candidat silencieux ne passe pas devant un candidat qui s'est exprimé.
  */
 export function calculerScores(
   candidats: string[],
-  questions: Pick<Question, 'id'>[],
+  questions: QuestionPonderee[],
   positions: Position[],
   reponses: Reponses,
+  poidsThemes: PoidsThemes = {},
 ): ScoreCandidat[] {
   const index = indexerPositions(positions);
   return candidats.map((candidat) => {
@@ -46,8 +74,9 @@ export function calculerScores(
     for (const q of questions) {
       const r = reponses[q.id];
       if (!r || r.valeur === null) continue;
+      const poids = poidsReponse(q, r, poidsThemes);
+      if (poids === 0) continue;
       const pos = index.get(`${candidat}|${q.id}`);
-      const poids = r.important ? 2 : 1;
       poidsTotal += poids;
       if (pos === null || pos === undefined) {
         inconnues++;
@@ -135,6 +164,8 @@ export interface LigneDivergence<Q> {
   /** Réponse de l'utilisateur. */
   vous: Valeur;
   important: boolean;
+  /** Poids de la réponse (importance du thème × importance du sujet). */
+  poids: number;
   /** Position et écart de chaque candidat comparé ; valeur et écart sont null si la position est inconnue. */
   parCandidat: Record<string, { valeur: Valeur | null; ecart: number | null }>;
 }
@@ -142,19 +173,22 @@ export interface LigneDivergence<Q> {
 /**
  * Questions sur lesquelles au moins un des candidats comparés est en désaccord marqué avec l'utilisateur
  * (écart ≥ ECART_DESACCORD), triées par désaccord pondéré décroissant (somme des écarts × poids sur ces candidats).
+ * Les thèmes ignorés (poids 0) ne sont pas retenus.
  */
-export function divergences<Q extends Pick<Question, 'id'>>(
+export function divergences<Q extends QuestionPonderee>(
   candidats: string[],
   questions: Q[],
   positions: Position[],
   reponses: Reponses,
+  poidsThemes: PoidsThemes = {},
 ): LigneDivergence<Q>[] {
   const index = indexerPositions(positions);
   const lignes: { ligne: LigneDivergence<Q>; poids: number; rang: number }[] = [];
   questions.forEach((question, rang) => {
     const r = reponses[question.id];
     if (!r || r.valeur === null) return;
-    const poids = r.important ? 2 : 1;
+    const poids = poidsReponse(question, r, poidsThemes);
+    if (poids === 0) return;
     const parCandidat: LigneDivergence<Q>['parCandidat'] = {};
     let total = 0;
     let marque = false;
@@ -167,7 +201,7 @@ export function divergences<Q extends Pick<Question, 'id'>>(
         if (ecart >= ECART_DESACCORD) marque = true;
       }
     }
-    if (marque) lignes.push({ ligne: { question, vous: r.valeur, important: r.important, parCandidat }, poids: total, rang });
+    if (marque) lignes.push({ ligne: { question, vous: r.valeur, important: r.important, poids, parCandidat }, poids: total, rang });
   });
   return lignes.sort((a, b) => b.poids - a.poids || a.rang - b.rang).map((x) => x.ligne);
 }

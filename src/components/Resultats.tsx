@@ -6,7 +6,11 @@ import {
   divergences as calculerDivergences,
   ECART_DESACCORD,
   estFiable,
+  nettoyerPoidsThemes,
+  NIVEAUX_THEME,
   nombreReponses,
+  poidsReponse,
+  type PoidsThemes,
   positionCarte,
   scoresParTheme,
   trierScores,
@@ -14,7 +18,7 @@ import {
   valeursReponses,
 } from '../lib/scoring';
 import { LIBELLES_VALEUR, libelleValeur } from '../lib/data';
-import { lire } from '../lib/storage';
+import { ecrirePoidsThemes, lire, lirePoidsThemes } from '../lib/storage';
 import { lireGraine, melanger } from '../lib/ordre';
 import PartageSite from './PartageSite';
 import { creerImagePartage } from '../lib/partage';
@@ -70,6 +74,7 @@ function Carte({ candidats, questions, positions, reponses }: Pick<Props, 'candi
 
 export default function Resultats({ candidats, questions, positions, themes, seuil, urlSite, votes, silence }: Props) {
   const [reponses, setReponses] = useState<Reponses | null>(null);
+  const [poids, setPoids] = useState<PoidsThemes>({});
   const [copie, setCopie] = useState(false);
   const [ouvert, setOuvert] = useState('');
   const [filtre, setFiltre] = useState('');
@@ -78,6 +83,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
   const [occupe, setOccupe] = useState(false);
   useEffect(() => {
     setReponses(lire());
+    setPoids(lirePoidsThemes());
   }, []);
 
   if (!reponses) return <p>Chargement…</p>;
@@ -85,10 +91,26 @@ export default function Resultats({ candidats, questions, positions, themes, seu
     return <p>Aucune réponse enregistrée. <a class="btn" href={u('/questionnaire')}>Répondre au questionnaire</a></p>;
   }
 
-  const scores = trierScores(calculerScores(melanger(candidats.map((c) => c.id), lireGraine()), questions, positions, reponses));
+  function changerPoids(theme: string, niveau: number) {
+    const suivant = nettoyerPoidsThemes({ ...poids, [theme]: niveau });
+    setPoids(suivant);
+    ecrirePoidsThemes(suivant);
+    setToutVoir(false);
+  }
+  function reinitialiserPoids() {
+    setPoids({});
+    ecrirePoidsThemes({});
+  }
+
+  const scores = trierScores(calculerScores(melanger(candidats.map((c) => c.id), lireGraine()), questions, positions, reponses, poids));
   const cand = (id: string) => candidats.find((c) => c.id === id)!;
   const pct = (s: number | null) => (s === null ? null : Math.round(s * 100));
   const repondues = questions.filter((q) => reponses[q.id]?.valeur != null);
+  const themesRepondus = themes
+    .map((t) => ({ t, n: repondues.filter((q) => q.theme === t.id).length }))
+    .filter((x) => x.n > 0);
+  const personnalise = Object.keys(poids).length > 0;
+  const toutIgnore = themesRepondus.every(({ t }) => poids[t.id] === 0);
   const podium = scores.slice(0, 3);
   const ecartTop3 = Math.round(((podium[0].score ?? 0) - (podium[2]?.score ?? 0)) * 100);
   const restantesStandard = questions.filter((q) => !q.extra && !reponses[q.id]).length;
@@ -104,14 +126,15 @@ export default function Resultats({ candidats, questions, positions, themes, seu
 
   const posPremier = valeursCandidat(podium[0].candidat, positions);
   const ecarts = repondues
-    .map((q) => ({ q, v: reponses[q.id].valeur as Valeur, c: posPremier[q.id], poids: reponses[q.id].important ? 2 : 1 }))
+    .map((q) => ({ q, v: reponses[q.id].valeur as Valeur, c: posPremier[q.id], poids: poidsReponse(q, reponses[q.id], poids) }))
+    .filter((x) => x.poids > 0)
     .filter((x): x is typeof x & { c: Valeur } => x.c !== null && x.c !== undefined)
     .map((x) => ({ ...x, ecart: Math.abs(x.v - x.c) * x.poids }));
   const convergences = ecarts.filter((x) => x.ecart === 0 && x.v !== 0).sort((a, b) => b.poids - a.poids).slice(0, 3);
   const divergences = [...ecarts].filter((x) => x.ecart >= 2).sort((a, b) => b.ecart - a.ecart).slice(0, 3);
 
   const idsPodium = podium.map((s) => s.candidat);
-  const toutesDivergences = calculerDivergences(idsPodium, repondues, positions, reponses);
+  const toutesDivergences = calculerDivergences(idsPodium, repondues, positions, reponses, poids);
   const nbDesaccords = Object.fromEntries(
     idsPodium.map((id) => [id, toutesDivergences.filter((l) => (l.parCandidat[id].ecart ?? 0) >= ECART_DESACCORD).length]),
   );
@@ -119,7 +142,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
   const lignesDivergence = (filtre3
     ? toutesDivergences
         .filter((l) => (l.parCandidat[filtre3].ecart ?? 0) >= ECART_DESACCORD)
-        .sort((a, b) => (b.parCandidat[filtre3].ecart ?? 0) * (b.important ? 2 : 1) - (a.parCandidat[filtre3].ecart ?? 0) * (a.important ? 2 : 1))
+        .sort((a, b) => (b.parCandidat[filtre3].ecart ?? 0) * b.poids - (a.parCandidat[filtre3].ecart ?? 0) * a.poids)
     : toutesDivergences);
   const NB_LIGNES = 8;
   const lignesAffichees = toutVoir ? lignesDivergence : lignesDivergence.slice(0, NB_LIGNES);
@@ -158,6 +181,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
 
   return (
     <div>
+      <p class="print-only">Mes résultats sur Vote éclairé 2027, le {new Date().toLocaleDateString('fr-FR')} · {urlSite}</p>
       {!estFiable(reponses, seuil) && (
         <p class="warn">Résultat peu fiable : moins de {seuil} questions répondues.</p>
       )}
@@ -176,6 +200,32 @@ export default function Resultats({ candidats, questions, positions, themes, seu
           </div>
         ))}
       </div>
+
+      {personnalise && <p class="muted pond-note">Classement pondéré selon l'importance que vous avez donnée aux thèmes.</p>}
+
+      <details class="card pond" open={personnalise}>
+        <summary><h2>Ce qui compte le plus pour vous</h2></summary>
+        <p class="muted">
+          Donnez plus ou moins de poids à chaque thème : le classement se recalcule tout de suite. Par défaut, tous les thèmes comptent de la même façon.
+          Un sujet marqué « important » dans le questionnaire compte double, en plus.
+        </p>
+        <ul class="poids">
+          {themesRepondus.map(({ t, n }) => (
+            <li>
+              <span class="nom" id={`poids-${t.id}`}>{t.libelle} <small class="muted">({n} réponse{n > 1 ? 's' : ''})</small></span>
+              <div class="pills seg" role="group" aria-labelledby={`poids-${t.id}`}>
+                {NIVEAUX_THEME.map((niveau) => (
+                  <button type="button" aria-pressed={(poids[t.id] ?? 1) === niveau.poids} onClick={() => changerPoids(t.id, niveau.poids)}>
+                    {niveau.libelle}
+                  </button>
+                ))}
+              </div>
+            </li>
+          ))}
+        </ul>
+        {toutIgnore && <p class="warn">Tous les thèmes sont ignorés : aucun score ne peut être calculé.</p>}
+        {personnalise && <button class="btn sec" type="button" onClick={reinitialiserPoids}>Remettre tous les thèmes à égalité</button>}
+      </details>
 
       {affiner.length > 0 && (
         <section class="card affiner">

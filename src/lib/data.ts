@@ -1,5 +1,6 @@
 import type { Axe, Candidat, Position, Question, Theme, Valeur } from './types';
 import { u } from './url';
+import { filtrerFinalistes } from './election';
 import themesJson from '../data/themes.json';
 import questionsJson from '../data/questions.json';
 import candidatsJson from '../data/candidats.json';
@@ -13,10 +14,11 @@ export const questions = [...(questionsJson as Question[])].sort((a, b) => a.ord
 export const axes = axesJson as Axe[];
 export const positions = positionsJson as Position[];
 
-/** Ordre alphabétique (par nom de famille) : ordre neutre par défaut, avant mélange côté client. */
-export const candidats = (candidatsJson as Candidat[]).map((c) => ({ ...c, photo: c.photo && u(c.photo), logo: c.logo && u(c.logo) })).sort((a, b) =>
-  a.nomFamille.localeCompare(b.nomFamille, 'fr'),
-);
+/** Ordre alphabétique (par nom de famille) : ordre neutre par défaut, avant mélange côté client. Au 2nd tour, seuls les finalistes (site.json) sont conservés. */
+export const candidats = filtrerFinalistes(
+  (candidatsJson as Candidat[]).map((c) => ({ ...c, photo: c.photo && u(c.photo), logo: c.logo && u(c.logo) })),
+  site.election,
+).sort((a, b) => a.nomFamille.localeCompare(b.nomFamille, 'fr'));
 
 /** Chiffres des candidatures, calculés pour que les textes du site restent cohérents avec les données. */
 export const statsCandidats = {

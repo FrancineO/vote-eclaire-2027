@@ -4,7 +4,7 @@ import '@fontsource-variable/plus-jakarta-sans/wght.css';
 import '../styles/app.css';
 import '../styles/couleurs.css';
 import Logo from '../components/Logo.astro';
-import { site, statsCandidats, statsPositions } from '../lib/data';
+import { candidats, site, statsCandidats, statsPositions } from '../lib/data';
 interface Props { titre?: string }
 const { titre } = Astro.props;
 const messageDemo = site.messageDemo
@@ -12,6 +12,7 @@ const messageDemo = site.messageDemo
   .replace('{declarees}', String(statsCandidats.declarees))
   .replace('{date}', statsCandidats.date)
   .replace('{sourcees}', String(Math.round((100 * statsPositions.sourcees) / statsPositions.total)));
+const secondTour = site.election.tour >= 2 && site.election.finalistes.length > 0;
 const title = titre ? `${titre} · ${site.nom}` : site.nom;
 const canonique = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '').replace(/\/index$/, '/'), site.url).href;
 const image = new URL(u('/og-image.png'), site.url).href;
@@ -88,6 +89,7 @@ const menu = [
     <nav class="tabs-m" aria-label="Navigation principale">
       {onglets.map(([href, label]) => <a href={u(href)} aria-current={actif(href) ? 'page' : undefined}>{label}</a>)}
     </nav>
+    {secondTour && <div class="banner">Second tour : seuls les deux candidats qualifiés ({candidats.map((c) => c.nom).join(' et ')}) sont comparés.</div>}
     {site.modeDemo && <div class="banner">{messageDemo}</div>}
     <main id="contenu"><slot /></main>
     <footer>

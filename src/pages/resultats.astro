@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Resultats from '../components/Resultats';
+import Reprise from '../components/Reprise';
 import votesJson from '../data/votes.json';
 import type { VotesData } from '../lib/votes';
 import { themes, candidats, questions, positions, site } from '../lib/data';
@@ -8,5 +9,6 @@ const votes = votesJson as VotesData;
 ---
 <Base titre="Résultats">
   <h1>Vos résultats</h1>
+  <Reprise client:load mode="resultats" questions={questions.map((q) => q.id)} themes={themes.map((t) => t.id)} />
   <Resultats client:load candidats={candidats} questions={questions} positions={positions} themes={themes} seuil={site.seuilFiabilite} urlSite={site.url} votes={votes} silence={site.periodesSilence} />
 </Base>

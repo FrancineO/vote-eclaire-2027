@@ -95,13 +95,15 @@ Pour chaque question *q* répondue (non passée) par l'utilisateur, et pour laqu
 
 ```
 accord(q, c)  = 1 − (|réponse_utilisateur(q) − position_candidat(q, c)| / 4)²   (gros désaccords pénalisés)
-poids(q)      = 2 si "important", sinon 1
+poids(q)      = importance du thème de q (0, 1, 2 ou 3 ; 1 par défaut) × (2 si "important", sinon 1)
 
 score(c) = Σ [poids(q) × accord(q, c)] / Σ poids(q)      → affiché en %
 ```
 
 - Si un candidat n'a **pas de position connue** sur une question à laquelle l'utilisateur a répondu, elle **ne rapporte aucun point** mais reste comptée au dénominateur (ne rien avoir dit n'est pas être d'accord) ; le nombre de positions inconnues est signalé dans les résultats. Une position n'est mise à « Neutre » que si le candidat a une position nuancée documentée.
 - Si l'utilisateur a répondu à moins de 10 questions, avertissement « Résultat peu fiable ».
+- **Importance des thèmes** (résultats) : « Ignorer » (0, le thème sort du calcul), « Normal » (1), « Important » (2), « Très important » (3). Se cumule avec « important » par question ; le classement, les désaccords du top 3 et « Pourquoi ce candidat arrive en tête » sont recalculés à chaque changement. Le réglage est conservé dans le navigateur avec les réponses ; un classement pondéré est signalé.
+- **Garder ses réponses sans compte** : téléchargement/chargement d'un fichier JSON, lien de reprise (réponses encodées dans le fragment d'URL, jamais envoyé à un serveur, retiré de l'adresse à l'arrivée et chargé seulement après confirmation, avec avertissement avant d'écraser des réponses existantes), impression/PDF des résultats (feuille de style d'impression).
 
 **Affichage des résultats :**
 - Liste des candidats avec leur % de proximité (barres horizontales).
@@ -231,7 +233,7 @@ C'est **le facteur clé de crédibilité** du projet. Pour un projet individuel,
 ### 4.3 Liste des candidats
 - **Avant la liste officielle :** pas de mise en ligne publique (ou version bêta avec candidats déclarés + mention explicite).
 - **Lancement officiel :** dès la publication par le Conseil constitutionnel de la liste des candidats ayant obtenu les 500 parrainages (généralement mi-mars).
-- **2nd tour :** basculer le site sur les 2 finalistes dès le soir du 1er tour (bandeau + filtre).
+- **2nd tour :** basculer le site sur les 2 finalistes dès le soir du 1er tour : il suffit de passer `election.tour` à 2 et de renseigner `election.finalistes` (identifiants des deux candidats) dans `site.json` ; un filtre à la source (`filtrerFinalistes`) et un bandeau s'appliquent à toutes les pages, sans toucher aux autres données.
 
 ### 4.4 Mises à jour automatiques (GitHub Actions, chaque lundi)
 - **Candidatures :** `scripts/maj-candidats.mjs` lit la liste data.gouv.fr (licence ouverte, clé `dataGouv` de chaque candidat) et recalcule « autres candidatures déclarées ». Un candidat intégré qui se retire ou disparaît de la liste n'est jamais supprimé automatiquement : une issue est ouverte.

@@ -11,6 +11,7 @@
   "election": {
     "nom": "Élection présidentielle 2027",
     "tour": 1,
+    "finalistes": [],
     "remarque": "1er tour le 18 avril 2027, 2nd tour le 2 mai 2027."
   },
   "fonctionnalites": {

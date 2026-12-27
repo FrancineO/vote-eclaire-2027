@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { accord, calculerScores, divergences, positionCarte, scoresParTheme, trierScores } from './scoring';
+import { accord, calculerScores, divergences, nettoyerPoidsThemes, positionCarte, scoresParTheme, trierScores } from './scoring';
 import type { Position, Reponses, Valeur } from './types';
 
 const pos = (candidat: string, question: string, valeur: Valeur | null): Position => ({
@@ -128,5 +128,42 @@ describe('divergences', () => {
   it('signale une position inconnue sans la compter comme désaccord', () => {
     const lignes = divergences(['b'], questions, positions, { q2: { valeur: 2, important: false } });
     expect(lignes).toEqual([]);
+  });
+});
+
+describe('pondération par thème', () => {
+  const questions = [{ id: 'q1', theme: 't1' }, { id: 'q2', theme: 't2' }];
+  const positions = [pos('a', 'q1', 2), pos('a', 'q2', -2)];
+  const r: Reponses = { q1: { valeur: 2, important: false }, q2: { valeur: 2, important: false } };
+
+  it('est sans effet par défaut', () => {
+    expect(calculerScores(['a'], questions, positions, r, {})[0].score).toBe(0.5);
+  });
+
+  it("donne plus de poids aux questions d'un thème important", () => {
+    expect(calculerScores(['a'], questions, positions, r, { t1: 3 })[0].score).toBeCloseTo(0.75);
+  });
+
+  it("se cumule avec l'importance du sujet", () => {
+    const important: Reponses = { ...r, q1: { valeur: 2, important: true } };
+    expect(calculerScores(['a'], questions, positions, important, { t1: 2 })[0].score).toBeCloseTo(0.8);
+  });
+
+  it('écarte entièrement un thème ignoré, sans compter ses questions', () => {
+    const [a] = calculerScores(['a'], questions, positions, r, { t2: 0 });
+    expect(a.score).toBe(1);
+    expect(a.comparees).toBe(1);
+    expect(calculerScores(['a'], questions, positions, r, { t1: 0, t2: 0 })[0].score).toBeNull();
+  });
+
+  it('retire aussi les thèmes ignorés des divergences', () => {
+    expect(divergences(['a'], questions, positions, r).map((l) => l.question.id)).toEqual(['q2']);
+    expect(divergences(['a'], questions, positions, r, { t2: 0 })).toEqual([]);
+  });
+
+  it('ne garde que des poids valides venant du stockage', () => {
+    expect(nettoyerPoidsThemes({ t1: 3, t2: 1, t3: 7, t4: '2', t5: 0, t6: -1, t7: 1.5 })).toEqual({ t1: 3, t5: 0 });
+    expect(nettoyerPoidsThemes(null)).toEqual({});
+    expect(nettoyerPoidsThemes('x')).toEqual({});
   });
 });
