@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vote-eclaire.fr/sitemap-index.xml

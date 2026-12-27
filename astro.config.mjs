@@ -9,9 +9,8 @@ import { origineAction } from './src/lib/notifications.ts';
 const origineNotifications = origineAction(site.notifications);
 
 export default defineConfig({
-  // Déploiement provisoire sur GitHub Pages ; remplacer par le domaine définitif (et retirer `base`).
-  site: 'https://francineo.github.io',
-  base: '/vote-eclaire-2027',
+  // Domaine personnalisé servi par GitHub Pages (déploiement via Actions : aucun fichier CNAME requis).
+  site: 'https://vote-eclaire.fr',
   output: 'static',
   trailingSlash: 'never',
   build: { format: 'file' },

@@ -5,7 +5,7 @@ const lire = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
 const erreurs = [];
 
 const site = JSON.parse(lire('src/data/site.json'));
-if (/vote-eclaire-2027\.fr/.test(site.url)) erreurs.push('src/data/site.json et astro.config.mjs : domaine encore provisoire.');
+if (/github\.io/.test(site.url)) erreurs.push('src/data/site.json et astro.config.mjs : domaine encore provisoire.');
 if (/example|exemple/.test(site.contact ?? '')) erreurs.push('site.json : adresse de contact factice.');
 if (lire('src/pages/mentions-legales.astro').includes('à compléter')) erreurs.push('mentions-legales.astro : éditeur / hébergeur à compléter.');
 const positions = JSON.parse(lire('src/data/positions.json'));
