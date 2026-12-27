@@ -5,7 +5,8 @@ import Avatar from '../../components/Avatar.astro';
 import Couverture from '../../components/Couverture.astro';
 import Base from '../../layouts/Base.astro';
 import Meter from '../../components/Meter.astro';
-import { candidats, themes, themeParId, questions, positionDe, libelleValeur, couverture } from '../../lib/data';
+import ComparaisonFiche from '../../components/ComparaisonFiche';
+import { candidats, themes, themeParId, questions, positions, positionDe, libelleValeur, couverture } from '../../lib/data';
 
 export function getStaticPaths() {
   return candidats.map((c) => ({ params: { id: c.id }, props: { c } }));
@@ -13,6 +14,8 @@ export function getStaticPaths() {
 const { c } = Astro.props;
 const cov = couverture(c.id);
 const page = Astro.url.pathname;
+const valeurs = Object.fromEntries(positions.filter((p) => p.candidat === c.id).map((p) => [p.question, p.valeur]));
+const questionsLegeres = questions.map(({ id, theme, affirmation }) => ({ id, theme, affirmation }));
 ---
 <Base titre={c.nom}>
   <p><a href={u('/candidats')}>← Tous les candidats</a></p>
@@ -35,6 +38,7 @@ const page = Astro.url.pathname;
     </p>
     {c.photoCredit && <p class="muted credit">Photo : {c.photoCredit}{c.liens.photo && <> (<a href={c.liens.photo}>source</a>)</>}{c.logoCredit && <> · {c.logoCredit}{c.liens.logo && <> (<a href={c.liens.logo}>source</a>)</>}</>}</p>}
   </section>
+  <ComparaisonFiche client:load candidat={{ id: c.id, nom: c.nom, nomFamille: c.nomFamille }} questions={questionsLegeres} valeurs={valeurs} themes={themes} />
   <div class="card">
     <h2>Axes de campagne</h2>
     <ul>{c.propositions.map((p) => <li><span class="chip-theme">{themeParId.get(p.theme)?.libelle}</span> {p.texte} <a class="muted" href={p.source.url}>{p.source.titre}</a> <span class="muted">({p.source.date})</span></li>)}</ul>

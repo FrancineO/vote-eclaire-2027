@@ -21,6 +21,9 @@ export function nettoyerPoidsThemes(brut: unknown): PoidsThemes {
   ) as PoidsThemes;
 }
 
+/** Ce que le calcul lit d'une position : permet de n'envoyer au navigateur ni justifications ni sources. */
+export type PositionLegere = Pick<Position, 'candidat' | 'question' | 'valeur'>;
+
 type QuestionPonderee = Pick<Question, 'id'> & Partial<Pick<Question, 'theme'>>;
 
 /** Poids d'une réponse : importance du thème × 2 si le sujet est marqué important. */
@@ -48,7 +51,7 @@ export function accord(utilisateur: Valeur, candidat: Valeur): number {
   return 1 - ecart * ecart;
 }
 
-function indexerPositions(positions: Position[]): Map<string, Valeur | null> {
+function indexerPositions(positions: PositionLegere[]): Map<string, Valeur | null> {
   return new Map(positions.map((p) => [`${p.candidat}|${p.question}`, p.valeur]));
 }
 
@@ -61,7 +64,7 @@ function indexerPositions(positions: Position[]): Map<string, Valeur | null> {
 export function calculerScores(
   candidats: string[],
   questions: QuestionPonderee[],
-  positions: Position[],
+  positions: PositionLegere[],
   reponses: Reponses,
   poidsThemes: PoidsThemes = {},
 ): ScoreCandidat[] {
@@ -135,7 +138,7 @@ export function positionCarte(
   return { x: moyenne(cumul.economique), y: moyenne(cumul.societal) };
 }
 
-export function valeursCandidat(candidat: string, positions: Position[]): Record<string, Valeur | null> {
+export function valeursCandidat(candidat: string, positions: PositionLegere[]): Record<string, Valeur | null> {
   return Object.fromEntries(positions.filter((p) => p.candidat === candidat).map((p) => [p.question, p.valeur]));
 }
 
@@ -147,7 +150,7 @@ export function valeursReponses(reponses: Reponses): Record<string, Valeur | nul
 export function scoresParTheme(
   candidat: string,
   questions: Pick<Question, 'id' | 'theme'>[],
-  positions: Position[],
+  positions: PositionLegere[],
   reponses: Reponses,
 ): Record<string, number | null> {
   const themes = [...new Set(questions.map((q) => q.theme))];
@@ -178,7 +181,7 @@ export interface LigneDivergence<Q> {
 export function divergences<Q extends QuestionPonderee>(
   candidats: string[],
   questions: Q[],
-  positions: Position[],
+  positions: PositionLegere[],
   reponses: Reponses,
   poidsThemes: PoidsThemes = {},
 ): LigneDivergence<Q>[] {

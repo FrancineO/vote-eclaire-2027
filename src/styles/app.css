@@ -667,3 +667,8 @@ details.reprise .lien > summary { font-weight: 700; }
   .poids .pills { display: grid; grid-template-columns: 1fr 1fr; margin-top: 0.4rem; }
   .poids .pills button { padding-inline: 0.4rem; }
 }
+
+/* ---------- Comparaison sur la fiche candidat ---------- */
+.comp-fiche { border-left: 5px solid var(--c, var(--line-strong)); }
+.comp-invite { margin: 0 0 1rem; font-size: 0.95rem; }
+.comp-fiche table.diverg th.q small { display: block; margin-bottom: 0.15rem; font-weight: 600; }
