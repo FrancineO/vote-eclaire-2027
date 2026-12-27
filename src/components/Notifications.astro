@@ -1,0 +1,26 @@
+---
+import { site } from '../lib/data';
+import { notificationsActives } from '../lib/notifications';
+import { u } from '../lib/url';
+
+interface Props { id: string }
+const { id } = Astro.props;
+const n = site.notifications;
+---
+{notificationsActives(n) && (
+  <form class="form-notif" method="post" action={n.action}>
+    <label for={`${id}-email`}>Votre adresse e-mail</label>
+    <div class="ligne">
+      <input id={`${id}-email`} type="email" name={n.champEmail} required autocomplete="email" inputmode="email" aria-describedby={`${id}-promesse`} />
+      <button class="btn" type="submit">Me prévenir</button>
+    </div>
+    <p class="promesse" id={`${id}-promesse`}>Votre adresse ne servira qu'à vous envoyer un e-mail lorsque les positions des candidats sont mises à jour, et à rien d'autre.</p>
+    <p class="muted detail">
+      Un e-mail de confirmation vous sera d'abord envoyé. Chaque message contient un lien de désinscription.
+      Votre adresse est traitée par {n.fournisseur} et n'est jamais associée à vos réponses au questionnaire.{' '}
+      <a href={u('/confidentialite#notifications')}>Détails</a>
+    </p>
+    {Object.entries(n.champsCaches).map(([nom, valeur]) => <input type="hidden" name={nom} value={valeur} />)}
+    <div hidden aria-hidden="true"><input type="text" name={n.piege} value="" tabindex="-1" autocomplete="off" /></div>
+  </form>
+)}

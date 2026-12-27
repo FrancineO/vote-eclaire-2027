@@ -11,6 +11,15 @@ const votes = lire('votes');
 const erreurs = [];
 const err = (m) => erreurs.push(m);
 
+// Notifications par e-mail : désactivées tant que `action` est vide ; sinon le formulaire doit viser une adresse https.
+const notifications = lire('site').notifications;
+if (notifications.action) {
+  let url = null;
+  try { url = new URL(notifications.action); } catch { /* signalé ci-dessous */ }
+  if (url?.protocol !== 'https:') err('site.json: notifications.action doit être une adresse https valide (ou vide pour désactiver les notifications)');
+  if (!notifications.champEmail) err('site.json: notifications.champEmail est requis');
+}
+
 const themeIds = new Set(themes.map((t) => t.id));
 const axeIds = new Set(axes.map((a) => a.id));
 const candIds = new Set(candidats.map((c) => c.id));

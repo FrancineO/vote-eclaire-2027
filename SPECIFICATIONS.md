@@ -65,6 +65,7 @@ Le site **ne donne pas de consigne de vote** : il fournit un point de départ po
 | F10 | Votes individuels des députés et comparaison programme / actes | P2 — livrée |
 | F11 | Guide « Voter en 2027 » (dates, inscription, procuration, parrainages) | P2 — livrée |
 | F12 | Pondération par thème, reprise des réponses (lien, fichier, impression), comparaison sur la fiche candidat, bascule second tour | P2 — livrée |
+| F13 | Notifications par e-mail lors des mises à jour des positions (service d'envoi externe, double inscription) | P3 — livrée, à brancher |
 
 ---
 
@@ -217,6 +218,20 @@ Pour chaque candidat officiel :
 - Comparaison des réponses du visiteur avec un candidat directement sur sa fiche (score pondéré, filtres, tableau des divergences).
 - Bascule second tour : seuls les finalistes sont comparés.
 
+### F13 – Notifications par e-mail (P3, livrée, à brancher)
+
+- **But :** permettre à un visiteur d'être prévenu par e-mail lorsque les positions des candidats sont mises à jour (le bandeau bêta rappelle que beaucoup de positions sont encore inconnues).
+- **Principe :** le site reste statique et ne stocke aucune adresse. Le formulaire (`src/components/Notifications.astro`, méthode POST classique, sans script) envoie l'adresse directement à un service d'infolettre externe, **Brevo** (société française) ; le service gère la double inscription, la désinscription et l'envoi.
+- **Engagement affiché à chaque formulaire :** l'adresse ne sert qu'à prévenir des mises à jour des positions, rien d'autre (ni publicité, ni démarchage, ni autre lettre d'information, ni transmission à un tiers) ; elle n'est jamais rapprochée des réponses au questionnaire. Le contenu des e-mails est neutre : il annonce les changements de données, sans consigne de vote.
+- **Emplacements :** lien dans le bandeau bêta, page `/notifications` (engagements détaillés), bloc sur la page des résultats, menu et pied de page. Pages d'arrivée optionnelles `/notifications/merci` et `/notifications/confirmee`. La page Confidentialité et la Méthodologie décrivent le traitement.
+- **Activation :** désactivée tant que `notifications.action` est vide dans `src/data/site.json` (aucun formulaire ni lien affiché). `scripts/validate-data.mjs` exige une adresse https ; la directive CSP `form-action` n'autorise que l'origine de ce service.
+- **Mise en service :**
+  1. Créer un compte Brevo et renseigner l'identité de l'expéditeur (nom, adresse postale, exigées pour tout envoi).
+  2. Marketing > Formulaires : créer un formulaire d'inscription ; activer la double confirmation (e-mail de confirmation) ; désactiver le captcha (le formulaire utilise un champ piège) ; indiquer comme pages de redirection `…/notifications/merci` (après envoi) et `…/notifications/confirmee` (après confirmation) ; ajouter le texte de consentement du site dans l'e-mail de confirmation.
+  3. Reprendre l'adresse `action` du code HTML du formulaire dans `notifications.action`.
+  4. Après chaque fusion d'une mise à jour notable des positions : envoyer une campagne aux abonnés (factuelle, neutre). Aucun envoi pendant les périodes de silence électoral (`periodesSilence`).
+- Si un autre fournisseur est choisi, adapter `champEmail`, `piege`, `champsCaches`, `fournisseur` et `confidentialite` dans `site.json`.
+
 ---
 
 ## 4. Contenu éditorial et méthodologie
@@ -276,6 +291,7 @@ C'est **le facteur clé de crédibilité** du projet. Pour un projet individuel,
 ### 6.1 RGPD / CNIL
 - Les opinions politiques sont des **données sensibles** (art. 9 RGPD) → principe retenu : **ne pas les collecter**.
 - Questionnaire et calcul 100 % côté client ; stockage local uniquement (`localStorage`), effaçable.
+- Notifications par e-mail (F13) : seule donnée personnelle traitée, facultative. L'adresse est transmise directement au prestataire d'envoi (le site ne la reçoit pas) ; base légale : consentement, confirmé par double inscription ; finalité unique (prévenir des mises à jour des positions) ; désinscription à tout moment, suppression sur demande ; jamais rapprochée des réponses au questionnaire. À inscrire au registre des traitements de l'éditeur.
 - Statistiques (F8/F9) : opt-in explicite, données agrégées non rattachables à une personne, pas d'IP stockée. Une **AIPD (analyse d'impact)** simplifiée est recommandée si F8/F9 sont activées.
 - Politique de confidentialité claire et courte.
 

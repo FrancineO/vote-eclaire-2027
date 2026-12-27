@@ -18,6 +18,17 @@
     "statistiques": true,
     "classe": true
   },
+  "notifications": {
+    "fournisseur": "Brevo",
+    "action": "",
+    "champEmail": "EMAIL",
+    "piege": "email_address_check",
+    "champsCaches": {
+      "locale": "fr",
+      "html_type": "simple"
+    },
+    "confidentialite": "https://www.brevo.com/fr/legal/privacypolicy/"
+  },
   "periodesSilence": [
     {
       "debut": "2027-04-10T00:00:00+02:00",

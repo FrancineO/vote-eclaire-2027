@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import { u } from '../lib/url';
+import { site } from '../lib/data';
+import { notificationsActives } from '../lib/notifications';
+const notifActives = notificationsActives(site.notifications);
 ---
 <Base titre="Confidentialité">
   <h1>Confidentialité</h1>
@@ -11,6 +14,14 @@ import { u } from '../lib/url';
     <li>Pour retrouver vos réponses ailleurs, vous pouvez les télécharger dans un fichier ou copier un « lien de reprise ». Rien n'est envoyé au site : le fichier est créé sur votre appareil, et le lien place vos réponses dans la partie de l'adresse qui n'est jamais transmise à un serveur. Attention : quiconque reçoit ce lien peut lire vos réponses, et certaines messageries analysent les liens qu'on leur envoie ; ne le partagez qu'avec des personnes de confiance. À l'arrivée d'un lien de reprise, vos réponses sont retirées de l'adresse affichée et ne sont chargées qu'après votre confirmation.</li>
     <li>Aucun cookie, aucun traceur publicitaire, aucun script ou police tiers.</li>
     <li>Le <a href={u('/contact')}>formulaire de contact</a> ne transmet rien depuis le site : il prépare un e-mail dans votre messagerie, que vous relisez avant de l'envoyer. Si vous l'envoyez, votre adresse et votre message arrivent dans la boîte de l'auteur et ne servent qu'à vous répondre.</li>
+    {notifActives && (
+      <li id="notifications">
+        <strong>Notifications par e-mail (facultatives).</strong> Si vous demandez à être prévenu(e) des mises à jour des positions, le formulaire transmet votre adresse directement à {site.notifications.fournisseur}, notre prestataire d'envoi : le site ne la reçoit ni ne la stocke.
+        Elle ne sert <strong>qu'à vous envoyer un e-mail lorsque les positions des candidats sont mises à jour</strong>, et à rien d'autre : ni publicité, ni démarchage, ni autre lettre d'information, ni transmission à un tiers.
+        Votre inscription repose sur votre consentement, confirmé par un e-mail contenant un lien à cliquer. Votre adresse est conservée tant que vous restez inscrit(e) ; vous pouvez vous désinscrire à tout moment grâce au lien présent dans chaque message, ou demander l'accès à votre adresse ou sa suppression en écrivant à <a href={`mailto:${site.contact}`}>{site.contact}</a>.
+        Elle n'est jamais rapprochée de vos réponses au questionnaire. Les pages et e-mails de {site.notifications.fournisseur} relèvent de sa <a href={site.notifications.confidentialite} rel="noopener">politique de confidentialité</a>.
+      </li>
+    )}
   </ul>
   <p>Le lien « Soutenir » mène vers Liberapay ou Buy Me a Coffee, des services tiers qui ont leur propre politique de confidentialité. Nous ne recevons aucune information sur les donateurs en dehors de ce que ces plateformes nous transmettent, et vos réponses au questionnaire ne sont jamais transmises.</p>
 </Base>

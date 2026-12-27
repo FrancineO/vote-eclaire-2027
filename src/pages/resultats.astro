@@ -2,8 +2,10 @@
 import Base from '../layouts/Base.astro';
 import Resultats from '../components/Resultats';
 import Reprise from '../components/Reprise';
+import Notifications from '../components/Notifications.astro';
 import votesJson from '../data/votes.json';
 import type { VotesData } from '../lib/votes';
+import { notificationsActives } from '../lib/notifications';
 import { themes, candidats, questions, positions, site } from '../lib/data';
 const votes = votesJson as VotesData;
 ---
@@ -11,4 +13,11 @@ const votes = votesJson as VotesData;
   <h1>Vos résultats</h1>
   <Reprise client:load mode="resultats" questions={questions.map((q) => q.id)} themes={themes.map((t) => t.id)} />
   <Resultats client:load candidats={candidats} questions={questions} positions={positions} themes={themes} seuil={site.seuilFiabilite} urlSite={site.url} votes={votes} silence={site.periodesSilence} />
+  {notificationsActives(site.notifications) && (
+    <section class="card no-print" aria-labelledby="notif-resultats">
+      <h2 id="notif-resultats">Être prévenu(e) des mises à jour</h2>
+      <p>Des positions sont encore inconnues et les programmes évoluent : recevez un e-mail lorsque les positions des candidats sont mises à jour. Votre résultat, lui, reste sur votre appareil.</p>
+      <Notifications id="resultats" />
+    </section>
+  )}
 </Base>

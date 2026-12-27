@@ -628,6 +628,15 @@ main details.axe-candidat[data-c] { padding: 0.8rem 1.2rem; border-left: 5px sol
 .apercu { margin: 0; padding: 0.8rem 1rem; border-radius: 12px; background: var(--soft); font: 500 0.85rem/1.5 var(--font); white-space: pre-wrap; overflow-wrap: anywhere; }
 .signaler { font-size: 0.85rem; }
 
+/* ---------- Notifications par e-mail ---------- */
+.banner a { color: inherit; font-weight: 700; text-decoration: underline; }
+.form-notif { display: grid; gap: 0.5rem; margin: 0.8rem 0 0; }
+.form-notif label { font-weight: 700; font-size: 0.95rem; }
+.form-notif .ligne { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.form-notif input[type='email'] { flex: 1 1 15rem; min-width: 0; padding: 0.7rem 0.9rem; border: 1.5px solid var(--line-strong); border-radius: 12px; background: #fff; color: var(--ink); font: 500 1rem/1.4 var(--font); }
+.form-notif .promesse { margin: 0.2rem 0 0; font-weight: 600; }
+.form-notif .detail { margin: 0; font-size: 0.85rem; }
+
 /* ---------- Pondération par thème ---------- */
 details.card.pond summary { display: flex; align-items: center; min-height: 44px; list-style: none; }
 details.card.pond summary::-webkit-details-marker { display: none; }

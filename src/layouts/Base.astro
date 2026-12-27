@@ -5,7 +5,9 @@ import '../styles/app.css';
 import '../styles/couleurs.css';
 import Logo from '../components/Logo.astro';
 import { candidats, site, statsCandidats, statsPositions } from '../lib/data';
+import { notificationsActives } from '../lib/notifications';
 interface Props { titre?: string; description?: string; ariane?: [string, string][] }
+const notifActives = notificationsActives(site.notifications);
 const { titre, description = site.slogan, ariane } = Astro.props;
 const messageDemo = site.messageDemo
   .replace('{integres}', String(statsCandidats.integres))
@@ -54,6 +56,7 @@ const menu = [
       ['/donnees', 'Données ouvertes'],
       ['/a-propos', 'À propos'],
       ['/contact', 'Contact'],
+      ...(notifActives ? [['/notifications', 'Être prévenu(e) des mises à jour']] : []),
       ['/soutenir', 'Soutenir le projet'],
     ],
   },
@@ -108,11 +111,16 @@ const menu = [
       {onglets.map(([href, label]) => <a href={u(href)} aria-current={actif(href) ? 'page' : undefined}>{label}</a>)}
     </nav>
     {secondTour && <aside class="banner" aria-label="Second tour">Second tour : seuls les deux candidats qualifiés ({candidats.map((c) => c.nom).join(' et ')}) sont comparés.</aside>}
-    {site.modeDemo && <aside class="banner" aria-label="Version bêta">{messageDemo}</aside>}
+    {site.modeDemo && (
+      <aside class="banner" aria-label="Version bêta">
+        {messageDemo}
+        {notifActives && <> <a href={u('/notifications')}>Être prévenu(e) des mises à jour</a></>}
+      </aside>
+    )}
     <main id="contenu"><slot /></main>
     <footer>
       <p>Cet outil ne donne pas de consigne de vote. Vos réponses restent dans votre navigateur. Les couleurs sont un repère visuel et n'expriment aucune préférence.</p>
-      <p><a href={u('/methodologie')}>Méthodologie</a> · <a href={u('/sources')}>Sources</a> · <a href={u('/soutenir')}>Soutenir</a> · <a href={u('/a-propos')}>À propos</a> · <a href={u('/contact')}>Contact</a> · <a href={u('/confidentialite')}>Confidentialité</a> · <a href={u('/accessibilite')}>Accessibilité</a> · <a href={u('/mentions-legales')}>Mentions légales</a></p>
+      <p><a href={u('/methodologie')}>Méthodologie</a> · <a href={u('/sources')}>Sources</a> · <a href={u('/soutenir')}>Soutenir</a> · <a href={u('/a-propos')}>À propos</a> · <a href={u('/contact')}>Contact</a>{notifActives && <> · <a href={u('/notifications')}>Notifications</a></>} · <a href={u('/confidentialite')}>Confidentialité</a> · <a href={u('/accessibilite')}>Accessibilité</a> · <a href={u('/mentions-legales')}>Mentions légales</a></p>
     </footer>
     <script>
       const entete = document.querySelector<HTMLElement>('header.site');

@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import Notifications from '../components/Notifications.astro';
+import { u } from '../lib/url';
+import { site } from '../lib/data';
+import { notificationsActives } from '../lib/notifications';
+const actif = notificationsActives(site.notifications);
+---
+<Base titre="Être prévenu(e) des mises à jour" description="Recevez un e-mail lorsque les positions des candidats sont mises à jour. Votre adresse ne sert qu'à cela.">
+  <h1>Être prévenu(e) des mises à jour</h1>
+  <p>
+    Beaucoup de positions sont encore inconnues, et de nouveaux programmes, déclarations et votes arrivent régulièrement.
+    Laissez votre adresse e-mail pour être prévenu(e) lorsque les positions des candidats sont mises à jour.
+  </p>
+
+  {actif ? (
+    <section class="card" aria-labelledby="inscription">
+      <h2 id="inscription">M'inscrire</h2>
+      <Notifications id="page" />
+    </section>
+  ) : (
+    <p class="warn">Les inscriptions ne sont pas encore ouvertes.</p>
+  )}
+
+  <section class="card" aria-labelledby="engagements">
+    <h2 id="engagements">Ce que nous faisons de votre adresse</h2>
+    <ul>
+      <li><strong>Un seul usage :</strong> vous prévenir lorsque les positions sont mises à jour. Ni publicité, ni démarchage, ni autre lettre d'information, ni transmission à des tiers.</li>
+      <li><strong>Un e-mail neutre :</strong> il annonce ce qui a changé dans les données (candidats, positions, votes, sources), sans consigne de vote ni commentaire sur les candidats.</li>
+      <li><strong>Votre accord est confirmé :</strong> vous recevez d'abord un e-mail de confirmation et n'êtes inscrit(e) qu'après avoir cliqué sur son lien.</li>
+      <li><strong>Désinscription libre :</strong> chaque message contient un lien pour vous désinscrire. Vous pouvez aussi demander la suppression de votre adresse en écrivant à <a href={`mailto:${site.contact}`}>{site.contact}</a>.</li>
+      <li><strong>Aucun lien avec vos réponses :</strong> le questionnaire reste dans votre navigateur ; votre adresse n'est jamais rapprochée de vos réponses ni de vos résultats.</li>
+      <li><strong>Prestataire :</strong> l'envoi est assuré par {site.notifications.fournisseur}, à qui le formulaire transmet directement votre adresse (le site ne la reçoit pas). Voir sa <a href={site.notifications.confidentialite} rel="noopener">politique de confidentialité</a> et la nôtre, <a href={u('/confidentialite#notifications')}>page Confidentialité</a>.</li>
+    </ul>
+  </section>
+
+  <p class="muted">
+    Vous préférez ne pas donner d'adresse ? Les mises à jour sont publiques : suivez l'<a href={`${site.depot}/commits/main/src/data`} rel="noopener">historique des données sur GitHub</a>{' '}
+    et la page <a href={u('/sources')}>Sources</a>.
+  </p>
+</Base>

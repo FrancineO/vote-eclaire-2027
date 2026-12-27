@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import { u } from '../../lib/url';
+---
+<Base titre="Inscription confirmée" ariane={[['Notifications', '/notifications'], ['Inscription confirmée', '/notifications/confirmee']]}>
+  <h1>Inscription confirmée</h1>
+  <p>
+    Merci ! Vous recevrez un e-mail lorsque les positions des candidats seront mises à jour.
+    Votre adresse ne servira qu'à cela, et vous pouvez vous désinscrire à tout moment grâce au lien présent dans chaque message.
+  </p>
+  <p class="row"><a class="btn" href={u('/')}>Retour à l'accueil</a></p>
+</Base>

@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import { u } from '../../lib/url';
+---
+<Base titre="Plus qu'une étape" ariane={[['Notifications', '/notifications'], ["Plus qu'une étape", '/notifications/merci']]}>
+  <h1>Plus qu'une étape</h1>
+  <p>
+    Pour finaliser votre inscription, ouvrez l'e-mail de confirmation que vous venez de recevoir et cliquez sur son lien.
+    Tant que vous ne l'avez pas fait, votre adresse n'est pas inscrite.
+  </p>
+  <p class="muted">Rien reçu ? Vérifiez vos courriers indésirables : l'e-mail peut mettre quelques minutes à arriver.</p>
+  <p class="row"><a class="btn" href={u('/')}>Retour à l'accueil</a></p>
+</Base>
