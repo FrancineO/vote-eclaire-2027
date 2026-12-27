@@ -277,7 +277,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
         {lignesDivergence.length === 0 ? (
           <p class="muted">Aucun désaccord marqué avec {filtre3 ? cand(filtre3).nom : 'ces trois candidats'} sur les sujets auxquels vous avez répondu.</p>
         ) : (
-          <div class="tablewrap">
+          <div class="tablewrap" tabIndex={0} role="region" aria-label="Désaccords par candidat (tableau défilant)">
             <table class="diverg">
               <thead>
                 <tr>
@@ -363,7 +363,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
       </section>
 
       <h2>Proximité par thème</h2>
-      <div class="tablewrap">
+      <div class="tablewrap" tabIndex={0} role="region" aria-label="Proximité par thème (tableau défilant)">
         <table>
           <thead>
             <tr>

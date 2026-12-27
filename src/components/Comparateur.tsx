@@ -61,7 +61,7 @@ export default function Comparateur({ candidats, themes, questions, positions }:
       {themesAffiches.map((t) => (
         <section>
           <h2>{t.libelle}</h2>
-          <div class="tablewrap">
+          <div class="tablewrap" tabIndex={0} role="region" aria-label={`${t.libelle} : positions par candidat (tableau défilant)`}>
             <table>
               <thead>
                 <tr>

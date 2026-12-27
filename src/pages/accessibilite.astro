@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import { lienContact } from '../lib/contact';
+---
+<Base titre="Accessibilité" description="État d'accessibilité de Vote éclairé 2027 : ce qui a été testé, ce qui ne l'a pas été, les limites connues et comment signaler un problème.">
+  <h1>Accessibilité</h1>
+  <p class="warn">
+    Vote éclairé 2027 vise un site utilisable par toutes et tous, au clavier comme à la souris, sur mobile comme sur ordinateur. Cette page est une <strong>auto-évaluation</strong> : le site n'a pas fait l'objet d'un audit RGAA par un tiers et n'est pas certifié. L'accessibilité est <strong>partielle</strong> à ce stade, faute d'avoir tout vérifié.
+  </p>
+
+  <h2>Ce qui a été vérifié</h2>
+  <ul>
+    <li>Un test automatique (axe-core 4.14, règles WCAG 2.0 à 2.2 niveau AA et bonnes pratiques) sur les 20 pages principales, en affichage ordinateur et mobile, ainsi que sur les écrans dynamiques : questionnaire, résultats avec tous les détails dépliés, menu ouvert, fiche candidat avec comparaison. <strong>Aucune violation détectée</strong> au moment de ce test.</li>
+    <li>Navigation au clavier : lien d'évitement « Aller au contenu », ordre de tabulation logique, indicateur de focus visible (contour épais bleu et jaune).</li>
+    <li>Zones à défilement horizontal (tableaux) accessibles au clavier et nommées.</li>
+    <li>Langue de la page déclarée, titres hiérarchisés, tableaux avec en-têtes. Les photos des candidats sont décoratives (le nom est toujours écrit à côté) et masquées aux lecteurs d'écran.</li>
+    <li>Les couleurs associées aux candidats ne sont jamais le seul moyen de les distinguer : le nom est toujours écrit. Le graphique de l'hémicycle est accompagné d'une légende et d'un tableau avec les mêmes chiffres.</li>
+    <li>Les animations respectent la préférence système « réduire les animations ».</li>
+  </ul>
+
+  <h2>Ce qui n'a pas été vérifié</h2>
+  <ul>
+    <li><strong>Lecteurs d'écran</strong> (NVDA, JAWS, VoiceOver, TalkBack) : aucun test avec ces outils n'a été fait. Les tests automatiques ne détectent qu'une partie des problèmes ; certains passages interactifs (questionnaire, filtres des résultats) peuvent être moins confortables à l'oreille que prévu.</li>
+    <li>Agrandissement du texte à 200 % et du zoom à 400 % : vérifié de façon partielle seulement.</li>
+    <li>Appareils réels (téléphones, tablettes) : les tests mobiles ont été faits par émulation, pas sur de vrais appareils.</li>
+    <li>Pas de test avec des personnes en situation de handicap.</li>
+  </ul>
+
+  <h2>Limites connues</h2>
+  <ul>
+    <li>Les liens vers les sources (programmes, articles, documents officiels) mènent à des sites tiers dont nous ne maîtrisons pas l'accessibilité, notamment des documents PDF.</li>
+    <li>Le contenu est en français uniquement.</li>
+  </ul>
+
+  <h2>Signaler un problème</h2>
+  <p>
+    Une difficulté d'accès, une page illisible, un contenu inaccessible ? <a href={lienContact({ type: 'bug', sujet: 'Accessibilité', page: Astro.url.pathname })}>Écrivez-nous</a> en précisant la page, votre appareil et, si possible, l'outil d'assistance utilisé. Nous cherchons à corriger rapidement et vous proposerons une alternative si nécessaire.
+  </p>
+  <p class="muted">Dernière vérification : décembre 2026.</p>
+</Base>

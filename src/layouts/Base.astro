@@ -107,12 +107,12 @@ const menu = [
     <nav class="tabs-m" aria-label="Navigation principale">
       {onglets.map(([href, label]) => <a href={u(href)} aria-current={actif(href) ? 'page' : undefined}>{label}</a>)}
     </nav>
-    {secondTour && <div class="banner">Second tour : seuls les deux candidats qualifiés ({candidats.map((c) => c.nom).join(' et ')}) sont comparés.</div>}
-    {site.modeDemo && <div class="banner">{messageDemo}</div>}
+    {secondTour && <aside class="banner" aria-label="Second tour">Second tour : seuls les deux candidats qualifiés ({candidats.map((c) => c.nom).join(' et ')}) sont comparés.</aside>}
+    {site.modeDemo && <aside class="banner" aria-label="Version bêta">{messageDemo}</aside>}
     <main id="contenu"><slot /></main>
     <footer>
       <p>Cet outil ne donne pas de consigne de vote. Vos réponses restent dans votre navigateur. Les couleurs sont un repère visuel et n'expriment aucune préférence.</p>
-      <p><a href={u('/methodologie')}>Méthodologie</a> · <a href={u('/sources')}>Sources</a> · <a href={u('/soutenir')}>Soutenir</a> · <a href={u('/a-propos')}>À propos</a> · <a href={u('/contact')}>Contact</a> · <a href={u('/confidentialite')}>Confidentialité</a> · <a href={u('/mentions-legales')}>Mentions légales</a></p>
+      <p><a href={u('/methodologie')}>Méthodologie</a> · <a href={u('/sources')}>Sources</a> · <a href={u('/soutenir')}>Soutenir</a> · <a href={u('/a-propos')}>À propos</a> · <a href={u('/contact')}>Contact</a> · <a href={u('/confidentialite')}>Confidentialité</a> · <a href={u('/accessibilite')}>Accessibilité</a> · <a href={u('/mentions-legales')}>Mentions légales</a></p>
     </footer>
     <script>
       const entete = document.querySelector<HTMLElement>('header.site');

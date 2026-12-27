@@ -45,7 +45,7 @@ const adresse = new URL(u('/classe'), site.url).href;
     <p>
       Ces {debat.length} affirmations sont celles qui partagent le plus les candidats, d'après les positions actuellement connues. La liste est calculée mécaniquement (au moins six positions connues, camps les plus équilibrés, deux sujets au plus par thème) et se met à jour avec les données ; elle ne désigne aucun camp comme « bon ».
     </p>
-    <div class="scroll">
+    <div class="scroll" tabindex="0" role="region" aria-label="Questions de débat (tableau défilant)">
       <table>
         <thead><tr><th>Affirmation</th><th>Thème</th><th>D'accord</th><th>Pas d'accord</th><th>Nuancé</th><th>Inconnu</th></tr></thead>
         <tbody>

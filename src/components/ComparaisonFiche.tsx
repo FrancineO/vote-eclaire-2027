@@ -78,7 +78,7 @@ export default function ComparaisonFiche({ candidat, questions, valeurs, themes 
       {affichees.length === 0 ? (
         <p class="muted">Aucun sujet dans cette catégorie.</p>
       ) : (
-        <div class="tablewrap">
+        <div class="tablewrap" tabIndex={0} role="region" aria-label="Divergences avec ce candidat (tableau défilant)">
           <table class="diverg">
             <thead>
               <tr>
