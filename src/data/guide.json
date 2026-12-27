@@ -1,0 +1,448 @@
+{
+ "verifieLe": "2026-12-27",
+ "surveillance": [
+  { "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1939", "contient": ["11 avril 2027", "25 avril 2027"] }
+ ],
+ "faits": [
+  {
+   "rubrique": "dates",
+   "fait": "Premier tour : dimanche 11 avril 2027 ; second tour : dimanche 25 avril 2027 (dates annoncées le 23 décembre 2026 ; le décret de convocation 2027 n'est pas publié à ce jour, d'où la mention « non officiel »).",
+   "statut": "non_officiel",
+   "source": {
+    "titre": "Service-public.gouv.fr – Quelles sont les dates des prochaines élections ?",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1939",
+    "date": "2026-12-23"
+   },
+   "remarque": "Même formulation sur elections.interieur.gouv.fr/scrutins/lelection-presidentielle (« Le 1er tour aura lieu le 11 avril 2027 et le second tour, le 25 avril 2027. »). À confirmer par le décret de convocation (voir fait suivant)."
+  },
+  {
+   "rubrique": "dates",
+   "fait": "Les dates ont été avancées : le Conseil des ministres du 1er juillet 2026 avait retenu les 18 avril et 2 mai 2027 ; la Présidence de la République a annoncé par communiqué du 23 décembre 2026 les 11 et 25 avril 2027, après consultation des partis.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Vie-publique.fr – Calendrier électoral : les dates de l'élection présidentielle 2027 sont avancées",
+    "url": "https://www.vie-publique.fr/en-bref/303896-election-presidentielle-2027-les-dates-sont-avancees",
+    "date": "2026-12-23"
+   },
+   "remarque": "Beaucoup de pages officielles (Arcom, Commission des sondages, page « Français de l'étranger » de service-public, bandeau d'accueil du site elections.interieur.gouv.fr) affichent encore l'ancien calendrier 18 avril / 2 mai."
+  },
+  {
+   "rubrique": "dates",
+   "fait": "Décret de convocation des électeurs pour 2027 : aucune publication retrouvée (Légifrance inaccessible, service-public ne renvoie qu'au décret de 2022). La règle impose de convoquer les électeurs au moins 10 semaines avant le 1er tour, soit au plus tard le 31 janvier 2027 (calcul : 11 avril 2027 moins 70 jours).",
+   "statut": "inconnu",
+   "source": {
+    "titre": "Service-public.gouv.fr – Quelles sont les dates des prochaines élections ?",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1939",
+    "date": "2026-12-23"
+   },
+   "remarque": "La date du 31 janvier 2027 est calculée, pas publiée. Le décret du 9 décembre 2026 « relatif à l'élection du président de la République et au vote par procuration » (cité par vie-publique) est un autre texte : il ne convoque pas les électeurs."
+  },
+  {
+   "rubrique": "dates",
+   "fait": "Outre-mer : en Guadeloupe, Guyane, Martinique, Polynésie française, Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon, le vote a lieu le samedi précédent (10 et 24 avril 2027) pour tenir compte du décalage horaire.",
+   "statut": "non_officiel",
+   "source": {
+    "titre": "Service-public.gouv.fr – Quelles sont les dates des prochaines élections ?",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1939",
+    "date": "2026-12-23"
+   },
+   "remarque": "Même statut que les dates de tour : dépend du décret de convocation non publié."
+  },
+  {
+   "rubrique": "dates",
+   "fait": "Fin du mandat du président sortant : 13 mai 2027 (l'élection doit se tenir 20 à 35 jours avant, article 7 de la Constitution).",
+   "statut": "officiel",
+   "source": {
+    "titre": "Vie-publique.fr – Calendrier électoral : les dates de l'élection présidentielle 2027 sont avancées",
+    "url": "https://www.vie-publique.fr/en-bref/303896-election-presidentielle-2027-les-dates-sont-avancees",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "rubrique": "dates",
+   "fait": "Le recueil des parrainages s'ouvre à la publication du décret de convocation (au plus tard 10 semaines avant le 1er tour). La date exacte d'ouverture 2027 est donc inconnue tant que le décret n'est pas publié.",
+   "statut": "inconnu",
+   "source": {
+    "titre": "Vie-publique.fr – Parrainage des candidats à la présidentielle, les 500 signatures",
+    "url": "https://www.vie-publique.fr/eclairage/23872-parrainage-des-candidats-la-presidentielle-les-500-signatures",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "rubrique": "dates",
+   "fait": "Date limite de recueil des parrainages : vendredi 5 mars 2027 (6e vendredi avant le 1er tour). Date calculée sur le 1er tour du 11 avril 2027, donc non confirmée par décret.",
+   "statut": "non_officiel",
+   "source": {
+    "titre": "Vie-publique.fr – Parrainage des candidats à la présidentielle, les 500 signatures",
+    "url": "https://www.vie-publique.fr/eclairage/23872-parrainage-des-candidats-la-presidentielle-les-500-signatures",
+    "date": "2026-12-23"
+   },
+   "remarque": "La règle (6e vendredi avant le 1er tour) est officielle ; seule la date dépend du décret."
+  },
+  {
+   "rubrique": "dates",
+   "fait": "Publication de la liste officielle des candidats par le Conseil constitutionnel au Journal officiel : au plus tard le 4e vendredi précédant le 1er tour, soit le 19 mars 2027 selon le dossier de vie-publique.",
+   "statut": "non_officiel",
+   "source": {
+    "titre": "Vie-publique.fr – Parrainage des candidats à la présidentielle, les 500 signatures",
+    "url": "https://www.vie-publique.fr/eclairage/23872-parrainage-des-candidats-la-presidentielle-les-500-signatures",
+    "date": "2026-12-23"
+   },
+   "remarque": "19 mars 2027 apparaît dans le dossier https://www.vie-publique.fr/election-presidentielle-2027-regles-du-scrutin-role-du-president (« Publication de la liste officielle des candidats 19 mars 2027 »). La fiche vie-publique 19428 (janvier 2026) dit « troisième vendredi » : écart signalé plus bas, dans les points à vérifier."
+  },
+  {
+   "rubrique": "dates",
+   "fait": "Campagne officielle : elle s'ouvre le 2e lundi précédant le 1er tour, soit le lundi 29 mars 2027 (date calculée, non publiée), et s'interrompt la veille du scrutin à zéro heure ; elle reprend à la publication au JO des deux finalistes et s'achève la veille du 2nd tour à zéro heure (environ 30 jours au total).",
+   "statut": "non_officiel",
+   "source": {
+    "titre": "Vie-publique.fr – Comment se déroule la campagne électorale pour l'élection présidentielle ?",
+    "url": "https://www.vie-publique.fr/fiches/19429-comment-se-deroule-la-campagne-electorale-pour-lelection-presidentielle",
+    "date": "2026-04-30"
+   },
+   "remarque": "Le lundi 29 mars 2027 est un calcul (2e lundi avant le dimanche 11 avril). Même mécanique qu'en 2022 sur le site du Conseil constitutionnel (1er tour le 10 avril 2022, ouverture le lundi 28 mars 2022)."
+  },
+  {
+   "rubrique": "dates",
+   "fait": "Période pré-électorale pour la communication publique : elle a commencé le 1er octobre 2026.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Vie-publique.fr – Élection présidentielle 2027 : règles du scrutin, rôle du président",
+    "url": "https://www.vie-publique.fr/election-presidentielle-2027-regles-du-scrutin-role-du-president",
+    "date": "2026-12-23"
+   },
+   "remarque": "Seul le début de période est cité par la source ; le détail des interdictions n'a pas été relu sur la page dédiée."
+  },
+  {
+   "rubrique": "inscription",
+   "fait": "Pour être électeur : être français, avoir 18 ans au plus tard la veille du scrutin (ou du 2nd tour), jouir de ses droits civils et politiques. Les ressortissants de l'UE non français ne votent en France que pour les municipales et les européennes, donc pas pour la présidentielle.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Service-public.gouv.fr – Listes électorales : en cas de première inscription",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367",
+    "date": "2026-03-03"
+   },
+   "remarque": "Conditions complétées par https://elections.interieur.gouv.fr/mes-demarches/je-minscris-sur-listes-electorales (« être majeur (18 ans) au plus tard la veille du scrutin ou, en cas de second tour, la veille du second tour »). La page F1367 cite les européens pour « élections municipales et élections européennes ». L'absence de vote des européens à la présidentielle est une déduction de cette liste."
+  },
+  {
+   "rubrique": "inscription",
+   "fait": "Inscription automatique à 18 ans pour les jeunes qui ont fait le recensement citoyen à partir de 16 ans ; sinon l'inscription est une démarche à faire soi-même (le site du ministère de l'Intérieur indique que l'inscription n'est pas automatique en général). À vérifier via « Ma situation électorale ».",
+   "statut": "officiel",
+   "source": {
+    "titre": "Service-public.gouv.fr – Listes électorales : en cas de première inscription",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367",
+    "date": "2026-03-03"
+   },
+   "remarque": "Le ministère de l'Intérieur écrit : « l’inscription sur les listes électorales n’est pas automatique mais nécessite une démarche de votre part » (elections.interieur.gouv.fr, mes-demarches/je-minscris-sur-listes-electorales, sans date)."
+  },
+  {
+   "rubrique": "inscription",
+   "fait": "Démarche en ligne : téléservice « Mon-inscription-électorale » (https://inscription.elections.interieur.gouv.fr/), relayé par la page service-public R16396 ; il faut avoir 18 ans pour faire la demande en ligne.",
+   "statut": "officiel",
+   "source": {
+    "titre": "elections.interieur.gouv.fr – Je m'inscris sur les listes électorales",
+    "url": "https://elections.interieur.gouv.fr/mes-demarches/je-minscris-sur-listes-electorales",
+    "date": null, "consulteLe": "2026-12-27"
+   },
+   "remarque": "URL service-public : https://www.service-public.gouv.fr/particuliers/vosdroits/R16396. Alternatives : en mairie (cerfa 12669) ou par courrier reçu à temps (F34240)."
+  },
+  {
+   "rubrique": "inscription",
+   "fait": "Règle générale du délai : on peut s'inscrire en ligne jusqu'au 6e vendredi précédant le scrutin.",
+   "statut": "officiel",
+   "source": {
+    "titre": "elections.interieur.gouv.fr – Je m'inscris sur les listes électorales",
+    "url": "https://elections.interieur.gouv.fr/mes-demarches/je-minscris-sur-listes-electorales",
+    "date": null, "consulteLe": "2026-12-27"
+   }
+  },
+  {
+   "rubrique": "inscription",
+   "fait": "Date limite d'inscription pour voter à la présidentielle 2027 : vendredi 5 mars 2027 (6e vendredi avant le 1er tour du 11 avril, ce qui recoupe la règle ci-dessus). Date calculée sur un calendrier non encore décrété.",
+   "statut": "non_officiel",
+   "source": {
+    "titre": "Service-public.gouv.fr – Jusqu'à quelle date peut-on s'inscrire sur les listes électorales pour pouvoir voter à l'élection présidentielle de 2027 ?",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240",
+    "date": "2026-12-23"
+   },
+   "remarque": "Le bandeau d'accueil de elections.interieur.gouv.fr (consulté le 2026-12-27) affiche encore « jusqu'au vendredi 12 mars 2027 », qui correspond à l'ancien 1er tour du 18 avril : à ne pas retenir."
+  },
+  {
+   "rubrique": "inscription",
+   "fait": "Délai prolongé jusqu'au 1er avril 2027 pour certaines situations : jeune de 18 ans, déménagement récent, acquisition de la nationalité française, droit de vote récemment recouvré.",
+   "statut": "non_officiel",
+   "source": {
+    "titre": "Service-public.gouv.fr – Jusqu'à quelle date peut-on s'inscrire sur les listes électorales pour pouvoir voter à l'élection présidentielle de 2027 ?",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240",
+    "date": "2026-12-23"
+   },
+   "remarque": "1er avril = 10e jour avant le 1er tour, cohérent avec la règle générale (service-public F35050 : « 10e jour qui précède le 1er tour »). Cas du 18e anniversaire : voir la page F34240 pour les cas selon la date de naissance (du 6 mars au 10 avril, puis du 11 au 24 avril)."
+  },
+  {
+   "rubrique": "inscription",
+   "fait": "Pièces à fournir pour s'inscrire : justificatif d'identité (par exemple carte nationale d'identité) et justificatif de domicile de moins de 3 mois ; en mairie, formulaire cerfa n°12669 en plus. Par courrier, la mairie doit recevoir le dossier au plus tard à la date limite.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Service-public.gouv.fr – Jusqu'à quelle date peut-on s'inscrire sur les listes électorales pour pouvoir voter à l'élection présidentielle de 2027 ?",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240",
+    "date": "2026-12-23"
+   },
+   "remarque": "Le ministère de l'Intérieur indique aussi « un justificatif de votre identité (par exemple votre carte nationale d’identité) » et « un justificatif de votre lien avec la commune de vote ». Nouvelle-Calédonie : régime spécifique (inscription durant l'année qui précède l'élection)."
+  },
+  {
+   "rubrique": "inscription",
+   "fait": "Vérifier sa situation électorale : téléservice « Ma-situation-électorale » (https://situation.elections.interieur.gouv.fr/) qui donne l'inscription, l'adresse du bureau de vote, le numéro national d'électeur et les procurations reçues ou données. Il faut renseigner la commune, le nom, tous les prénoms dans l'ordre de l'état civil, le sexe et la date de naissance.",
+   "statut": "officiel",
+   "source": {
+    "titre": "elections.interieur.gouv.fr – Je vérifie ma situation électorale",
+    "url": "https://elections.interieur.gouv.fr/mes-demarches/je-verifie-ma-situation-electorale",
+    "date": null, "consulteLe": "2026-12-27"
+   },
+   "remarque": "Service-public propose le même service : https://www.service-public.gouv.fr/particuliers/vosdroits/R51788 (« Vérifier votre inscription électorale et votre bureau de vote »)."
+  },
+  {
+   "rubrique": "procuration",
+   "fait": "Règle de délai (service-public) : la procuration doit être faite au plus tard le vendredi précédant chaque tour, à minuit. Si le calendrier du 11 et 25 avril est confirmé, cela donne vendredi 9 avril et vendredi 23 avril 2027 (dates calculées).",
+   "statut": "officiel",
+   "source": {
+    "titre": "Service-public.gouv.fr – Vote par procuration",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1604",
+    "date": "2026-12-10"
+   },
+   "remarque": "Les dates 9 et 23 avril 2027 sont calculées (non officielles). Le ministère de l'Intérieur écrit « jusqu’à un jour avant le scrutin » : écart signalé plus bas, dans les points à vérifier. Conseil pratique : ne pas attendre la limite, l'étape en commissariat ou gendarmerie peut prendre du temps."
+  },
+  {
+   "rubrique": "procuration",
+   "fait": "Démarche : demande en ligne sur le téléservice Maprocuration (https://www.maprocuration.gouv.fr/, connexion FranceConnect) puis validation en personne dans un commissariat, une gendarmerie ou un consulat, avec un titre d'identité et la référence d'enregistrement ; validation à faire dans les 2 mois qui suivent la demande.",
+   "statut": "officiel",
+   "source": {
+    "titre": "elections.interieur.gouv.fr – Je donne procuration",
+    "url": "https://elections.interieur.gouv.fr/mes-demarches/je-donne-procuration",
+    "date": null, "consulteLe": "2026-12-27"
+   },
+   "remarque": "Service-public F1604 : on doit connaître la date de naissance et le numéro d'électeur du mandataire (ou son état civil complet et sa commune de vote) ; aucun justificatif d'absence n'est demandé (« Vous n'avez pas de justificatif d'absence à fournir. »)."
+  },
+  {
+   "rubrique": "procuration",
+   "fait": "Démarche 100 % en ligne possible, sans se déplacer, pour les électeurs disposant d'une identité numérique confirmée sur l'application France Identité et résidant dans une mairie éligible.",
+   "statut": "officiel",
+   "source": {
+    "titre": "elections.interieur.gouv.fr – Je donne procuration",
+    "url": "https://elections.interieur.gouv.fr/mes-demarches/je-donne-procuration",
+    "date": null, "consulteLe": "2026-12-27"
+   },
+   "remarque": "La liste des mairies éligibles n'a pas été consultée."
+  },
+  {
+   "rubrique": "procuration",
+   "fait": "Le mandataire (celui qui vote à votre place) doit être un électeur ; il vote dans le bureau de vote du mandant, avec sa propre pièce d'identité et sans autre document. Il ne peut avoir qu'une seule procuration établie en France.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Service-public.gouv.fr – Que doit faire un électeur chargé d'une procuration de vote ?",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35316",
+    "date": "2025-10-07"
+   },
+   "remarque": "Limite d'une procuration faite en France : service-public F1604 (« l'électeur chargé de voter à votre place ne peut avoir qu'une seule procuration faite en France », vérifié le 2026-12-10). Le mandataire peut être inscrit dans une autre commune que le mandant (exemple de la page F35316). Page F35316 plus ancienne (oct. 2025)."
+  },
+  {
+   "rubrique": "vote",
+   "fait": "Pièces d'identité acceptées pour un électeur français : carte nationale d'identité ou passeport (valides ou périmés depuis moins de 5 ans), permis de conduire en cours de validité, carte vitale avec photo, carte du combattant, carte d'invalidité ou carte mobilité inclusion avec photo, cartes de parlementaire, d'élu local, de fonctionnaire ou militaire avec photo, récépissé de contrôle judiciaire, permis de chasser (ONCFS) avec photo. Seul l'original est accepté.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Service-public.gouv.fr – Élections : papiers d'identité à présenter pour voter",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1361",
+    "date": "2026-09-21"
+   },
+   "remarque": "Le permis de chasser de l'Office français de la biodiversité n'est pas valable selon la page."
+  },
+  {
+   "rubrique": "vote",
+   "fait": "Une photocopie ou une photo sur smartphone n'est pas acceptée ; la carte électorale n'est ni une pièce d'identité ni obligatoire pour voter.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Service-public.gouv.fr – Élections : papiers d'identité à présenter pour voter",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1361",
+    "date": "2026-09-21"
+   },
+   "remarque": "Autre extrait de la même page : « La carte électorale n'est pas une pièce d'identité. Elle n'est pas obligatoire pour voter. »"
+  },
+  {
+   "rubrique": "vote",
+   "fait": "Dans une commune de moins de 1 000 habitants, la pièce d'identité n'est pas obligatoire (le président du bureau peut demander une preuve d'identité en cas de doute) ; dans les communes de 1 000 habitants et plus, elle est exigée.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Service-public.gouv.fr – Élections politiques : déroulement du scrutin",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828",
+    "date": "2025-10-13"
+   },
+   "remarque": "Cette phrase figure sous l'intitulé « Commune de moins de 1 000 habitants ». La page F1361 (septembre 2026) confirme la règle. Page F16828 vérifiée en octobre 2025 : à confirmer avant publication."
+  },
+  {
+   "rubrique": "vote",
+   "fait": "Horaires de la présidentielle : bureaux ouverts de 8 h à 19 h ; un arrêté du préfet peut avancer l'ouverture ou retarder la fermeture, sans dépasser 20 h. Les horaires de son bureau sont à demander à sa mairie.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Service-public.gouv.fr – Élections politiques : déroulement du scrutin",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828",
+    "date": "2025-10-13"
+   },
+   "remarque": "Corroboré par le site du Conseil constitutionnel (édition 2022) https://presidentielle2022.conseil-constitutionnel.fr/le-vote/le-jour-du-vote-les-regles-a-respecter/horaires-douverture-bureaux-de-vote.html : « Les bureaux de vote sont ouverts dans toute la France de 8 heures à 19 heures. »"
+  },
+  {
+   "rubrique": "vote",
+   "fait": "Français de l'étranger : on peut voter depuis l'étranger (liste électorale consulaire) ou en France (liste d'une commune). À l'étranger, le vote se fait au bureau de vote ouvert au consulat ou à l'ambassade avec un justificatif d'identité, ou par procuration. L'inscription consulaire est possible toute l'année, mais pour un scrutin donné il faut respecter la date limite (6e vendredi avant le 1er tour).",
+   "statut": "officiel",
+   "source": {
+    "titre": "Service-public.gouv.fr – Vote d'un Français installé à l'étranger",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16904",
+    "date": "2026-11-06"
+   },
+   "remarque": "Dans cette même page, la section présidentielle donne encore les anciennes dates (18 avril / 2 mai 2027). Date limite consulaire : service-public F35050 (vérifié le 2026-06-01) : « vous devez vous inscrire au plus tard le 6e vendredi qui précède le 1er tour » ; délai reporté au 10e jour avant le 1er tour pour les situations particulières."
+  },
+  {
+   "rubrique": "vote",
+   "fait": "Vote par internet depuis l'étranger : la page de service-public sur le vote des Français de l'étranger ne le mentionne pas pour la présidentielle (uniquement bureau de vote consulaire ou procuration). Le vote par internet y est décrit pour les conseillers des Français de l'étranger et les législatives.",
+   "statut": "inconnu",
+   "source": {
+    "titre": "Service-public.gouv.fr – Peut-on voter par internet pour les élections politiques ?",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11257",
+    "date": "2026-05-20"
+   },
+   "remarque": "Absence de mention = non confirmé ; la page diplomatie.gouv.fr dédiée à la présidentielle 2027 n'a pas été trouvée. En France, aucun vote par internet (« Vous ne pouvez pas voter par internet »)."
+  },
+  {
+   "rubrique": "parrainages",
+   "fait": "Un candidat doit recueillir au moins 500 parrainages d'élus habilités ; ce sont des élus qui parrainent, pas les citoyens.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Vie-publique.fr – Élection présidentielle 2027 : règles du scrutin, rôle du président",
+    "url": "https://www.vie-publique.fr/election-presidentielle-2027-regles-du-scrutin-role-du-president",
+    "date": "2026-12-23"
+   },
+   "remarque": "La liste détaillée des élus habilités n'est pas reprise ici ; voir l'éclairage vie-publique 23872."
+  },
+  {
+   "rubrique": "parrainages",
+   "fait": "Représentativité nationale : les parrainages doivent venir d'au moins 30 départements ou collectivités d'outre-mer différents, avec au plus un dixième (50) pour un même département ou une même collectivité. Chaque élu ne peut parrainer qu'un seul candidat, de façon irrévocable.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Vie-publique.fr – Parrainage des candidats à la présidentielle, les 500 signatures",
+    "url": "https://www.vie-publique.fr/eclairage/23872-parrainage-des-candidats-la-presidentielle-les-500-signatures",
+    "date": "2026-12-23"
+   },
+   "remarque": "Autre extrait : « Chaque élu ne peut parrainer qu’un seul candidat et son choix est irrévocable »."
+  },
+  {
+   "rubrique": "parrainages",
+   "fait": "Durée : la collecte dure environ 4 semaines (ouverture 10 semaines avant le 1er tour, clôture 6 semaines avant). Le formulaire est adressé par les préfectures aux élus dès le décret de convocation.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Vie-publique.fr – Parrainage des candidats à la présidentielle, les 500 signatures",
+    "url": "https://www.vie-publique.fr/eclairage/23872-parrainage-des-candidats-la-presidentielle-les-500-signatures",
+    "date": "2026-12-23"
+   },
+   "remarque": "Les dates précises 2027 dépendent du décret de convocation non publié (voir rubrique dates)."
+  },
+  {
+   "rubrique": "parrainages",
+   "fait": "Envoi des parrainages : l'envoi électronique via le téléservice du Conseil constitutionnel (authentification FranceConnect+) devient effectif pour la présidentielle 2027 ; l'envoi postal reste possible.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Vie-publique.fr – Parrainage des candidats à la présidentielle, les 500 signatures",
+    "url": "https://www.vie-publique.fr/eclairage/23872-parrainage-des-candidats-la-presidentielle-les-500-signatures",
+    "date": "2026-12-23"
+   },
+   "remarque": "Le texte source est un décret du 9 décembre 2026 non consulté sur Légifrance (inaccessible) ; la page du Conseil constitutionnel 2027 n'a pas été trouvée."
+  },
+  {
+   "rubrique": "parrainages",
+   "fait": "Publicité : les noms et qualités des élus parrains sont publiés en continu (au moins 2 fois par semaine) sur le site du Conseil constitutionnel ; la liste définitive est publiée au moins 8 jours avant le 1er tour, sur le site du Conseil et au Journal officiel.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Vie-publique.fr – Parrainage des candidats à la présidentielle, les 500 signatures",
+    "url": "https://www.vie-publique.fr/eclairage/23872-parrainage-des-candidats-la-presidentielle-les-500-signatures",
+    "date": "2026-12-23"
+   },
+   "remarque": "Autre extrait : « La liste actualisée en temps réel des parrainages est publiée sur le site internet du Conseil constitutionnel. »"
+  },
+  {
+   "rubrique": "campagne",
+   "fait": "Veille et jour du scrutin : la campagne électorale prend fin la veille du scrutin ; sont interdits la veille et le jour du vote la propagande officielle, les réunions électorales, la distribution de tracts et circulaires, l'envoi de messages de propagande par voie électronique, les appels téléphoniques en série et la modification du site internet d'un candidat. Pour un 1er tour le dimanche 11 avril 2027, cela commence le samedi 10 avril à zéro heure (calcul).",
+   "statut": "officiel",
+   "source": {
+    "titre": "Conseil constitutionnel – Présidentielle 2022 : Quelles sont les règles concernant la veille et le jour du vote ?",
+    "url": "https://presidentielle2022.conseil-constitutionnel.fr/l-election/la-campagne/quelles-sont-les-regles-concernant-la-veille-et-le-jour-du-vote.html",
+    "date": null, "consulteLe": "2026-12-27"
+   },
+   "remarque": "Règle permanente du code électoral (articles L. 47 A, L. 47, L. 49) ; la page est celle du site 2022, aucune page 2027 trouvée. Dates 2027 calculées (non officielles) : silence à partir de samedi 10 avril 0h (métropole) et samedi 24 avril 0h pour le 2nd tour ; dans les territoires qui votent le samedi, clôture le vendredi 0h (cf. calendrier 2022 du même site)."
+  },
+  {
+   "rubrique": "campagne",
+   "fait": "Sondages : aucun sondage électoral ne peut être publié la veille et le jour d'un scrutin (loi du 19 février 2002).",
+   "statut": "officiel",
+   "source": {
+    "titre": "Vie-publique.fr – Comment se déroule la campagne électorale pour l'élection présidentielle ?",
+    "url": "https://www.vie-publique.fr/fiches/19429-comment-se-deroule-la-campagne-electorale-pour-lelection-presidentielle",
+    "date": "2026-04-30"
+   },
+   "remarque": "Le Conseil constitutionnel (page 2022 ci-dessus) précise que l'interdiction court jusqu'à la clôture du dernier bureau de vote en métropole."
+  },
+  {
+   "rubrique": "campagne",
+   "fait": "Temps de parole : l'Arcom contrôle l'égalité de traitement des candidats dans l'audiovisuel. Entre la publication de la liste des candidats et la veille de la campagne officielle, le principe est l'équité (selon la représentativité et l'implication dans la campagne) ; pendant la campagne officielle, l'égalité stricte du temps de parole.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Vie-publique.fr – Comment se déroule la campagne électorale pour l'élection présidentielle ?",
+    "url": "https://www.vie-publique.fr/fiches/19429-comment-se-deroule-la-campagne-electorale-pour-lelection-presidentielle",
+    "date": "2026-04-30"
+   },
+   "remarque": "Les périodes datées de l'Arcom pour 2027 (vie-publique 305421, 19 novembre 2026) ont été calculées sur l'ancien calendrier 18 avril / 2 mai ; elles sont à recalculer. Le principe (équité puis égalité) reste valable."
+  },
+  {
+   "rubrique": "blanc",
+   "fait": "Vote blanc : enveloppe vide ou contenant un bulletin sans nom de candidat. Vote nul : bulletin déchiré, annoté ou sans enveloppe.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Vie-publique.fr – Sept questions sur le vote blanc",
+    "url": "https://www.vie-publique.fr/questions-reponses/23932-7-questions-sur-le-vote-blanc",
+    "date": "2026-04-16"
+   },
+   "remarque": "Autre extrait : « Les bulletins déchirés, annotés ou sans enveloppe sont considérés comme des votes nuls. »"
+  },
+  {
+   "rubrique": "blanc",
+   "fait": "Depuis la loi du 21 février 2014, les votes blancs sont comptés à part des nuls et mentionnés dans les résultats, mais ne sont pas inclus dans les suffrages exprimés : ils ne changent donc pas le résultat.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Vie-publique.fr – Sept questions sur le vote blanc",
+    "url": "https://www.vie-publique.fr/questions-reponses/23932-7-questions-sur-le-vote-blanc",
+    "date": "2026-04-16"
+   },
+   "remarque": "Autre extrait : « sans qu'ils puissent influer sur le résultat d'une élection »."
+  },
+  {
+   "rubrique": "blanc",
+   "fait": "Un vote blanc ou nul compte dans le nombre de votants (participation), pas dans les suffrages exprimés. Pour être élu au 1er tour, il faut plus de 50 % des suffrages exprimés, votes blancs et nuls exclus.",
+   "statut": "officiel",
+   "source": {
+    "titre": "Service-public.gouv.fr – Élections politiques : déroulement du scrutin",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828",
+    "date": "2025-10-13"
+   },
+   "remarque": "Majorité absolue : vie-publique, dossier présidentielle 2027 (« plus de 50% des voix, hors votes blancs et nuls », 23 décembre 2026)."
+  }
+ ],
+ "aVerifier": [
+  "Décret de convocation des électeurs 2027 : non retrouvé (Légifrance et Journal officiel inaccessibles depuis cet environnement). Attendu au plus tard le 31 janvier 2027 (10 semaines avant le 11 avril, calcul). Tant qu'il n'est pas publié, toutes les dates 2027 restent non officielles.",
+  "Page d'accueil elections.interieur.gouv.fr (consultée le 27/12/2026) : bandeau « jusqu'au vendredi 12 mars 2027 pour vous inscrire » et bloc « 1er tour 18 avril / second tour 2 mai 2027 » obsolètes ; les pages internes du même site et service-public donnent 11/25 avril et 5 mars.",
+  "Délai de procuration : service-public F1604 (10 déc. 2026) dit « au plus tard le vendredi précédant chaque tour à minuit » ; le ministère de l'Intérieur dit « jusqu'à un jour avant le scrutin ». Le texte applicable (décret du 9 décembre 2026 relatif à l'élection et au vote par procuration) n'a pas pu être lu. Conseiller de faire la procuration le plus tôt possible.",
+  "Liste officielle des candidats : vie-publique (23 déc. 2026) dit le 4e vendredi avant le 1er tour (19 mars 2027) ; la fiche vie-publique 19428 (23 janv. 2026) dit « le troisième vendredi » (26 mars 2027). Le dossier récent est retenu ; la loi organique du 29 mars 2021 n'a pas pu être relue.",
+  "Arcom / Commission des sondages (pages vie-publique de novembre 2026) : périodes de temps de parole et dates calculées sur l'ancien calendrier 18 avril / 2 mai ; à recalculer pour le 11 / 25 avril.",
+  "Date d'ouverture de la campagne officielle (lundi 29 mars 2027) et dates de début du silence électoral (samedi 10 et 24 avril 0h) : calculées à partir des règles (2e lundi avant le 1er tour ; veille du scrutin à zéro heure), non publiées pour 2027.",
+  "Date de reprise de la campagne officielle entre les deux tours : liée à la publication au JO des deux finalistes, date non établie.",
+  "Silence électoral : source ouverte = page du Conseil constitutionnel de l'édition 2022 (règle du code électoral L. 47 A, L. 47, L. 49). Légifrance inaccessible ; aucune page 2027 trouvée. Aucune page conseil-constitutionnel.fr dédiée à la présidentielle 2027 (parrainages, calendrier) n'a été trouvée.",
+  "Vote des Français de l'étranger pour la présidentielle : jour du vote dans les consulats (dimanche ou samedi selon les zones), existence d'un vote par internet, nombre de procurations par mandataire à l'étranger : non confirmés pour 2027. La page service-public F16904 (6 nov. 2026) affiche encore les dates 18 avril / 2 mai.",
+  "Pièce d'identité dans les communes de moins de 1 000 habitants : règle donnée par service-public F1361 (21 sept. 2026) et F16828 (13 oct. 2025, page plus ancienne) ; à reconfirmer avant publication.",
+  "Horaires 8 h - 19 h (20 h maximum sur arrêté préfectoral) : service-public F16828 date d'octobre 2025 ; corroboré par le Conseil constitutionnel (édition 2022). Les horaires réels de chaque bureau relèvent de la mairie et de l'arrêté préfectoral.",
+  "Envoi électronique des parrainages via FranceConnect+ : information issue de vie-publique (décret du 9 décembre 2026), non vérifiée sur Légifrance ni sur le site du Conseil constitutionnel."
+ ]
+}

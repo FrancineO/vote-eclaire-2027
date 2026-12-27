@@ -683,3 +683,19 @@ details.reprise .lien > summary { font-weight: 700; }
 .actes-liste dd { margin: 0; }
 .actes-liste .meta { margin: 0.35rem 0 0; font-size: 0.85rem; }
 .actes-liste .rapp-sens-oppose { border-left: 4px solid var(--ink, #111); }
+
+/* ---------- Guide « Voter en 2027 » ---------- */
+.sommaire { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 2rem; }
+.sommaire li { margin: 0.2rem 0; break-inside: avoid; }
+.guide-rubrique { margin-top: 1.5rem; scroll-margin-top: 4.5rem; }
+.guide-faits { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
+.guide-faits li { border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 0.6rem 0.8rem; background: #fff; }
+.guide-faits p { margin: 0; }
+.guide-faits .meta { margin-top: 0.3rem; font-size: 0.85rem; }
+.guide-faits details { margin-top: 0.3rem; font-size: 0.9rem; }
+.guide-faits summary { cursor: pointer; font-weight: 600; }
+.statut { display: inline-block; margin-right: 0.35rem; padding: 0.05rem 0.55rem; border-radius: 999px; font-size: 0.75rem; font-weight: 700; border: 1px solid currentColor; vertical-align: 0.05em; }
+.statut-officiel { color: #14532d; background: #e7f6ec; }
+.statut-non_officiel { color: #7a4b00; background: #fff3d6; }
+.statut-inconnu { color: #4a4a44; background: #efeee8; }
+@media (max-width: 560px) { .sommaire { columns: 1; } }

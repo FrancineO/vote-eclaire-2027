@@ -1,0 +1,80 @@
+---
+import { u } from '../lib/url';
+import { lienContact } from '../lib/contact';
+import Base from '../layouts/Base.astro';
+import guide from '../data/guide.json';
+
+interface Fait {
+  rubrique: string;
+  fait: string;
+  statut: 'officiel' | 'non_officiel' | 'inconnu';
+  source: { titre: string; url: string; date: string | null; consulteLe?: string };
+  remarque?: string;
+}
+
+const RUBRIQUES: [string, string][] = [
+  ['dates', 'Dates et calendrier'],
+  ['inscription', 'S\'inscrire sur les listes électorales'],
+  ['procuration', 'Voter par procuration'],
+  ['vote', 'Le jour du vote'],
+  ['parrainages', 'Parrainages : qui peut se présenter ?'],
+  ['campagne', 'Campagne et silence électoral'],
+  ['blanc', 'Vote blanc et vote nul'],
+];
+const STATUTS = {
+  officiel: 'Officiel',
+  non_officiel: 'Date calculée ou à confirmer',
+  inconnu: 'Non confirmé',
+} as const;
+
+const faits = guide.faits as Fait[];
+const DATE = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' });
+const verifie = DATE.format(new Date(guide.verifieLe));
+---
+<Base titre="Voter en 2027 : dates, inscription, procuration" description="Les informations pratiques pour voter à la présidentielle 2027 : dates des deux tours, inscription sur les listes, procuration, pièces d'identité, vote blanc. Sources officielles.">
+  <h1>Voter en 2027 : le guide pratique</h1>
+  <p>Ce guide ne parle pas des candidats : il rassemble ce qu'il faut savoir pour pouvoir voter. Chaque information renvoie à sa source officielle (service-public.gouv.fr, ministère de l'Intérieur, vie-publique.fr). Dernière vérification : <strong>{verifie}</strong>.</p>
+
+  <div class="warn">
+    <strong>Les dates peuvent encore bouger.</strong> La présidentielle a été fixée aux 11 et 25 avril 2027 par une annonce de la Présidence de la République le 23 décembre 2026, mais le décret de convocation n'est pas encore publié : les dates calculées à partir de ce calendrier sont signalées. Certaines pages officielles affichent encore l'ancien calendrier (18 avril et 2 mai). En cas de doute, la mairie et <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1939" rel="noopener">service-public.gouv.fr</a> font foi.
+  </div>
+
+  <nav class="card" aria-label="Sommaire du guide">
+    <ul class="sommaire">
+      {RUBRIQUES.map(([id, titre]) => <li><a href={`#${id}`}>{titre}</a></li>)}
+      <li><a href="#a-verifier">Ce que nous n'avons pas pu confirmer</a></li>
+    </ul>
+  </nav>
+
+  {RUBRIQUES.map(([id, titre]) => (
+    <section id={id} class="guide-rubrique">
+      <h2>{titre}</h2>
+      <ul class="guide-faits">
+        {faits.filter((f) => f.rubrique === id).map((f) => (
+          <li>
+            <p><span class={`statut statut-${f.statut}`}>{STATUTS[f.statut]}</span> {f.fait}</p>
+            <p class="muted meta">Source : <a href={f.source.url} rel="noopener">{f.source.titre}</a> ({f.source.date ? DATE.format(new Date(f.source.date)) : `page non datée, consultée le ${DATE.format(new Date(f.source.consulteLe ?? guide.verifieLe))}`})</p>
+            {f.remarque && (
+              <details>
+                <summary>Précisions</summary>
+                <p>{f.remarque}</p>
+              </details>
+            )}
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <section id="a-verifier" class="guide-rubrique">
+    <h2>Ce que nous n'avons pas pu confirmer</h2>
+    <p>Pour rester honnêtes, voici les points sur lesquels les sources se contredisent, sont anciennes ou n'ont pas pu être consultées. À vérifier auprès de votre mairie ou du site officiel avant de vous y fier.</p>
+    <ul>
+      {guide.aVerifier.map((t: string) => <li>{t}</li>)}
+    </ul>
+  </section>
+
+  <p class="muted">
+    Une information inexacte ou périmée ? <a href={lienContact({ type: 'correction', sujet: 'Guide « Voter en 2027 »', page: Astro.url.pathname })}>Signalez-la</a>. Ce guide est mis à jour à la main et contrôlé chaque semaine : voir la <a href={u('/methodologie')}>méthodologie</a>.
+  </p>
+</Base>

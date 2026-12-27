@@ -69,6 +69,18 @@ const lignes = [
   ...morts.map((r) => `**Lien mort** (${r.detail}) : ${r.url} — utilisé par ${resumerUsages(usages.get(r.url), noms)}`),
   ...modifiees.map((r) => `**Page de campagne modifiée** depuis le ${etat[r.url].vuLe} : ${r.url} — position(s) ou axe(s) à relire : ${resumerUsages(usages.get(r.url), noms)}`),
 ];
+
+// Guide « Voter en 2027 » : une page officielle de référence doit encore contenir les dates affichées sur le site.
+for (const { url, contient } of lireDonnees('guide').surveillance ?? []) {
+  try {
+    const reponse = await fetch(url, { redirect: 'follow', headers: entetes, signal: AbortSignal.timeout(25_000) });
+    const texte = reponse.ok ? normaliserTexte(await reponse.text()) : '';
+    const absents = contient.filter((t) => !texte.includes(t));
+    if (reponse.ok && absents.length) lignes.push(`**Guide « Voter en 2027 » à relire** : ${url} ne contient plus « ${absents.join(' », « ')} ».`);
+  } catch {
+    // page injoignable : pas d'alerte, la veille est hebdomadaire
+  }
+}
 if (!drapeau('--accepter')) ajouterSources(lignes);
 if (ajoutees) ajouterRapport('Veille des sources', [`${ajoutees} empreinte(s) de pages de campagne ajoutée(s) (référence pour détecter les modifications).`]);
 

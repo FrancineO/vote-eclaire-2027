@@ -5,8 +5,8 @@ import '../styles/app.css';
 import '../styles/couleurs.css';
 import Logo from '../components/Logo.astro';
 import { candidats, site, statsCandidats, statsPositions } from '../lib/data';
-interface Props { titre?: string }
-const { titre } = Astro.props;
+interface Props { titre?: string; description?: string }
+const { titre, description = site.slogan } = Astro.props;
 const messageDemo = site.messageDemo
   .replace('{integres}', String(statsCandidats.integres))
   .replace('{declarees}', String(statsCandidats.declarees))
@@ -32,6 +32,7 @@ const menu = [
   {
     titre: 'En savoir plus',
     liens: [
+      ['/guide', 'Voter en 2027'],
       ['/methodologie', 'Méthodologie'],
       ['/sources', 'Sources'],
       ['/donnees', 'Données ouvertes'],
@@ -53,12 +54,12 @@ const menu = [
     <link rel="apple-touch-icon" href={u('/apple-touch-icon.png')} />
     <link rel="canonical" href={canonique} />
     <link rel="manifest" href={u('/manifest.webmanifest')} />
-    <meta name="description" content={site.slogan} />
+    <meta name="description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="fr_FR" />
     <meta property="og:site_name" content={site.nom} />
     <meta property="og:title" content={title} />
-    <meta property="og:description" content={site.slogan} />
+    <meta property="og:description" content={description} />
     <meta property="og:url" content={canonique} />
     <meta property="og:image" content={image} />
     <meta property="og:image:width" content="1200" />

@@ -12,7 +12,7 @@
     "nom": "Élection présidentielle 2027",
     "tour": 1,
     "finalistes": [],
-    "remarque": "1er tour le 18 avril 2027, 2nd tour le 2 mai 2027."
+    "remarque": "1er tour le 11 avril 2027, 2nd tour le 25 avril 2027 (dates annoncées le 23 décembre 2026 ; décret de convocation à venir)."
   },
   "fonctionnalites": {
     "statistiques": true,
@@ -20,13 +20,13 @@
   },
   "periodesSilence": [
     {
-      "debut": "2027-04-17T00:00:00+02:00",
-      "fin": "2027-04-18T20:00:00+02:00",
+      "debut": "2027-04-10T00:00:00+02:00",
+      "fin": "2027-04-11T20:00:00+02:00",
       "libelle": "Veille et jour du 1er tour"
     },
     {
-      "debut": "2027-05-01T00:00:00+02:00",
-      "fin": "2027-05-02T20:00:00+02:00",
+      "debut": "2027-04-24T00:00:00+02:00",
+      "fin": "2027-04-25T20:00:00+02:00",
       "libelle": "Veille et jour du 2nd tour"
     }
   ],
