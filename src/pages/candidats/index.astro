@@ -5,7 +5,7 @@ import Couverture from '../../components/Couverture.astro';
 import Base from '../../layouts/Base.astro';
 import { candidats, site, statsCandidats } from '../../lib/data';
 ---
-<Base titre="Candidats">
+<Base titre="Candidats" description="Les candidats déclarés à la présidentielle 2027 : fiche, axes de campagne et positions sourcées, présentés dans un format identique.">
   <h1>Candidats à l'élection présidentielle 2027</h1>
   <p class="muted">Candidats intégrés au {statsCandidats.date}, parmi {statsCandidats.declarees} candidatures déclarées. Autres candidatures déclarées, non encore intégrées : {site.autresCandidats.join(', ')}.</p>
   <div class="grid">

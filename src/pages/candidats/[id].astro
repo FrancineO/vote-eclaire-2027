@@ -18,7 +18,11 @@ const page = Astro.url.pathname;
 const valeurs = Object.fromEntries(positions.filter((p) => p.candidat === c.id).map((p) => [p.question, p.valeur]));
 const questionsLegeres = questions.map(({ id, theme, affirmation }) => ({ id, theme, affirmation }));
 ---
-<Base titre={c.nom}>
+<Base
+  titre={c.nom}
+  description={`${c.nom} (${c.parti}) : axes de campagne et positions sourcées sur ${questions.length} questions, avec les votes à l'Assemblée nationale lorsque c'est applicable.`}
+  ariane={[['Candidats', '/candidats'], [c.nom, `/candidats/${c.id}`]]}
+>
   <p><a href={u('/candidats')}>← Tous les candidats</a></p>
   <section class="fiche-head" data-c={c.id}>
     <div class="row">

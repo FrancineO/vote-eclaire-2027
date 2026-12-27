@@ -3,12 +3,15 @@ import Base from '../layouts/Base.astro';
 import Axes from '../components/Axes';
 import { candidats, themes } from '../lib/data';
 import { lienContact } from '../lib/contact';
+import { u } from '../lib/url';
 
+const themesAvecAxes = themes.filter((t) => candidats.some((c) => c.propositions.some((p) => p.theme === t.id)));
 const donnees = candidats.map(({ id, nom, nomFamille, parti, propositions }) => ({ id, nom, nomFamille, parti, propositions }));
 ---
-<Base titre="Axes de campagne">
+<Base titre="Axes de campagne" description="Les axes de campagne des candidats à la présidentielle 2027, par thème ou par candidat, avec la source de chacun.">
   <h1>Axes de campagne</h1>
   <p class="muted">Choisissez un thème pour voir, en quelques lignes, ce que chaque candidat met en avant sur ce sujet, ou parcourez les axes de chaque candidat. Le lien de la page est partageable.</p>
   <Axes client:load candidats={donnees} themes={themes} />
+  <p class="muted">Pages par thème (sans JavaScript, faciles à partager) : {themesAvecAxes.map((t, i) => (<>{i > 0 && ' · '}<a href={u(`/axes/${t.id}`)}>{t.libelle}</a></>))}.</p>
   <p class="muted">Un axe inexact ou manquant ? <a href={lienContact({ type: 'correction', sujet: 'Axes de campagne', page: Astro.url.pathname })}>Signalez-le</a>, en indiquant la source.</p>
 </Base>

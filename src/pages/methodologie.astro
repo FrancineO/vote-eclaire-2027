@@ -5,7 +5,7 @@ import Base from '../layouts/Base.astro';
 import { axes, questions, site, statsPositions } from '../lib/data';
 const axeDe = (id: string) => questions.filter((q) => q.axe?.id === id);
 ---
-<Base titre="Méthodologie">
+<Base titre="Méthodologie" description="Comment sont établies les positions, calculés les scores et traitées les positions inconnues. Sources, règles de neutralité, limites.">
   <h1>Méthodologie</h1>
   <h2>Sélection des questions</h2>
   <p>Les {questions.filter((q) => !q.extra).length} affirmations de la version standard portent sur des sujets du débat public, clivants entre les mouvements, formulées sans connotation. Chaque question comporte un encadré « En savoir plus » : une reformulation en clair, un argument en faveur, un argument contre et le contexte actuel.</p>

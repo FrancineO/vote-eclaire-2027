@@ -4,7 +4,7 @@ import Questionnaire from '../components/Questionnaire';
 import Reprise from '../components/Reprise';
 import { questions, themes } from '../lib/data';
 ---
-<Base titre="Questionnaire">
+<Base titre="Questionnaire" description="Répondez à quelques questions et comparez vos idées aux positions sourcées des candidats à la présidentielle 2027. Sans compte, sans collecte de données.">
   <h1>Questionnaire</h1>
   <Reprise client:load mode="questionnaire" questions={questions.map((q) => q.id)} themes={themes.map((t) => t.id)} />
   <Questionnaire client:load questions={questions} themes={themes} />

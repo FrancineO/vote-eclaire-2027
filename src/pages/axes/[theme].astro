@@ -1,0 +1,60 @@
+---
+import Base from '../../layouts/Base.astro';
+import { u } from '../../lib/url';
+import { lienContact } from '../../lib/contact';
+import { candidats, themes } from '../../lib/data';
+
+export function getStaticPaths() {
+  return themes
+    .filter((t) => candidats.some((c) => c.propositions.some((p) => p.theme === t.id)))
+    .map((theme) => ({ params: { theme: theme.id }, props: { theme } }));
+}
+const { theme } = Astro.props;
+const presents = candidats.filter((c) => c.propositions.some((p) => p.theme === theme.id));
+const absents = candidats.filter((c) => !c.propositions.some((p) => p.theme === theme.id));
+const hote = (url: string) => {
+  try {
+    return new URL(url).hostname.replace(/^www\./, '');
+  } catch {
+    return url;
+  }
+};
+const date = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('fr-FR', { timeZone: 'UTC' });
+---
+<Base
+  titre={`${theme.libelle} : axes de campagne des candidats`}
+  description={`Ce que ${presents.length} candidats à la présidentielle 2027 mettent en avant sur le thème « ${theme.libelle} », avec la source de chaque axe.`}
+  ariane={[['Axes de campagne', '/axes'], [theme.libelle, `/axes/${theme.id}`]]}
+>
+  <p><a href={u('/axes')}>← Tous les axes de campagne</a></p>
+  <h1>{theme.libelle} : axes de campagne</h1>
+  <p class="muted">
+    {presents.length} candidat{presents.length > 1 ? 's' : ''} sur {candidats.length} {presents.length > 1 ? 'ont' : 'a'} mis en avant au moins un axe sur ce thème, avec la source de chacun.
+    <a href={u(`/comparer?theme=${theme.id}`)}>Comparer leurs positions détaillées</a>
+  </p>
+  <div class="grid axes">
+    {presents.map((c) => (
+      <article class="card axe-carte" data-c={c.id}>
+        <h2><a href={u(`/candidats/${c.id}`)}>{c.nom}</a></h2>
+        <p class="parti"><span class="tag">{c.parti}</span></p>
+        <ul>
+          {c.propositions.filter((p) => p.theme === theme.id).map((p) => (
+            <li>
+              {p.texte}{' '}
+              <a class="src" href={p.source.url} title={p.source.titre}>{hote(p.source.url)}</a>{' '}
+              <span class="muted">({date(p.source.date)})</span>
+            </li>
+          ))}
+        </ul>
+      </article>
+    ))}
+  </div>
+  {absents.length > 0 && (
+    <p class="muted sans-axe">
+      <strong>Sans axe recensé sur ce thème :</strong>{' '}
+      {absents.map((c, i) => (<>{i > 0 && ', '}<a href={u(`/candidats/${c.id}`)}>{c.nomFamille}</a></>))}.
+      Cela ne veut pas dire qu'ils n'ont pas de position : consultez leur fiche ou le comparateur.
+    </p>
+  )}
+  <p class="muted">Un axe inexact ou manquant ? <a href={lienContact({ type: 'correction', sujet: `Axes : ${theme.libelle}`, page: Astro.url.pathname })}>Signalez-le</a>, en indiquant la source.</p>
+</Base>

@@ -5,8 +5,8 @@ import '../styles/app.css';
 import '../styles/couleurs.css';
 import Logo from '../components/Logo.astro';
 import { candidats, site, statsCandidats, statsPositions } from '../lib/data';
-interface Props { titre?: string; description?: string }
-const { titre, description = site.slogan } = Astro.props;
+interface Props { titre?: string; description?: string; ariane?: [string, string][] }
+const { titre, description = site.slogan, ariane } = Astro.props;
 const messageDemo = site.messageDemo
   .replace('{integres}', String(statsCandidats.integres))
   .replace('{declarees}', String(statsCandidats.declarees))
@@ -16,6 +16,21 @@ const secondTour = site.election.tour >= 2 && site.election.finalistes.length > 
 const title = titre ? `${titre} · ${site.nom}` : site.nom;
 const canonique = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '').replace(/\/index$/, '/'), site.url).href;
 const image = new URL(u('/og-image.png'), site.url).href;
+const absolu = (href: string) => new URL(u(href), site.url).href;
+const fil: [string, string][] = ariane ?? (titre ? [[titre, canonique]] : []);
+const donneesStructurees = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebSite', '@id': absolu('/#site'), name: site.nom, url: absolu('/'), inLanguage: 'fr-FR', description: site.slogan },
+    { '@type': 'WebPage', '@id': `${canonique}#page`, name: title, url: canonique, description, inLanguage: 'fr-FR', isPartOf: { '@id': absolu('/#site') } },
+    ...(fil.length
+      ? [{
+          '@type': 'BreadcrumbList',
+          itemListElement: [['Accueil', absolu('/')] as [string, string], ...fil].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item: item.startsWith('http') ? item : absolu(item) })),
+        }]
+      : []),
+  ],
+};
 const chemin = Astro.url.pathname.replace(/(\/index)?(\.html)?\/?$/, '');
 const actif = (href: string) => {
   const cible = u(href).replace(/\/$/, '');
@@ -66,6 +81,7 @@ const menu = [
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json" set:html={JSON.stringify(donneesStructurees)} />
   </head>
   <body>
     <a class="skip" href="#contenu">Aller au contenu</a>
