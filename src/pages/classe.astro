@@ -1,0 +1,92 @@
+---
+import { u } from '../lib/url';
+import { lienContact } from '../lib/contact';
+import Base from '../layouts/Base.astro';
+import { questions, positions, themeParId, candidats, site, statsPositions } from '../lib/data';
+import { questionsClivantes } from '../lib/classe';
+
+const debat = questionsClivantes(questions, positions);
+const nbCourte = questions.filter((q) => q.essentielle).length;
+const adresse = new URL(u('/classe'), site.url).href;
+---
+<Base titre="Utiliser Vote éclairé en classe" description="Fiche pédagogique à imprimer : déroulé d'une séance d'une heure, questions de débat et activité de vérification des sources. Sans compte ni collecte de données.">
+  <h1>Utiliser Vote éclairé en classe</h1>
+  <p class="no-print">
+    Une séance d'environ une heure pour travailler le débat démocratique et l'esprit critique à partir du site. <strong>Rien à installer, aucun compte, aucune donnée d'élève collectée</strong> : les réponses restent dans le navigateur de chacun. Cette page s'imprime telle quelle.
+  </p>
+  <p class="no-print"><button type="button" class="btn" id="imprimer">Imprimer cette fiche</button></p>
+
+  <p class="print-only">Fiche pédagogique · Vote éclairé 2027 · {adresse}</p>
+
+  <div class="card">
+    <h2>Objectifs</h2>
+    <ul>
+      <li>Distinguer un <strong>programme</strong>, une <strong>déclaration</strong> et un <strong>vote</strong>, et savoir où trouver chacun.</li>
+      <li>Repérer ce qu'un questionnaire de ce type ne dit pas : une position « inconnue » n'est pas une opposition, une proximité n'est pas une consigne de vote.</li>
+      <li>Argumenter sur un sujet de société sans se référer à une étiquette, en s'appuyant sur une source.</li>
+    </ul>
+    <p class="muted">Peut s'inscrire dans un cours d'enseignement moral et civique, d'histoire-géographie, de philosophie ou d'éducation aux médias (lycée).</p>
+  </div>
+
+  <div class="card">
+    <h2>Déroulé (55 minutes)</h2>
+    <ol class="deroule">
+      <li><strong>Présentation (5 min).</strong> Ce que fait l'outil : comparer ses réponses aux positions <em>sourcées</em> de {candidats.length} candidats déclarés. Ce qu'il ne fait pas : prédire un vote, recommander un candidat, utiliser les étiquettes politiques. Montrer la page <a href={u('/methodologie')}>Méthodologie</a>.</li>
+      <li><strong>Questionnaire individuel (15 min).</strong> Chaque élève répond sur son appareil à la version <em>courte</em> ({nbCourte} questions) : <a href={u('/questionnaire')}>/questionnaire</a>. Les réponses « Sans avis » sont acceptées : on ne force personne à se prononcer.</li>
+      <li><strong>Lecture des résultats (10 min).</strong> Par deux : lire le « top 3 » et le tableau des désaccords, puis repérer le nombre de positions inconnues. Question à poser : « que dit exactement ce pourcentage, et que ne dit-il pas ? »</li>
+      <li><strong>Débat en groupes (15 min).</strong> Chaque groupe prend une question de la liste ci-dessous, prépare l'argument <em>pour</em> et l'argument <em>contre</em>, puis les présente, quelle que soit son opinion personnelle.</li>
+      <li><strong>Bilan (10 min).</strong> Mettre en commun : qu'a-t-on découvert ? Qu'est-ce qui a surpris ? Qu'est-ce qui manque pour décider ?</li>
+    </ol>
+    <p class="muted">Il n'est pas nécessaire de communiquer ses résultats : chacun peut garder les siens pour lui. Les élèves peuvent aussi enregistrer ou imprimer leurs résultats depuis la page de résultats.</p>
+  </div>
+
+  <div class="card">
+    <h2>Questions pour le débat</h2>
+    <p>
+      Ces {debat.length} affirmations sont celles qui partagent le plus les candidats, d'après les positions actuellement connues. La liste est calculée mécaniquement (au moins six positions connues, camps les plus équilibrés, deux sujets au plus par thème) et se met à jour avec les données ; elle ne désigne aucun camp comme « bon ».
+    </p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Affirmation</th><th>Thème</th><th>D'accord</th><th>Pas d'accord</th><th>Nuancé</th><th>Inconnu</th></tr></thead>
+        <tbody>
+          {debat.map((d) => (
+            <tr>
+              <td>{d.affirmation}</td>
+              <td>{themeParId.get(d.theme)?.libelle}</td>
+              <td class="v">{d.pour}</td>
+              <td class="v">{d.contre}</td>
+              <td class="v">{d.nuance}</td>
+              <td class="v">{d.inconnu}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="muted">Les chiffres sont des nombres de candidats (sur {candidats.length}) dont la position est « plutôt » ou « tout à fait » d'accord, « plutôt » ou « pas du tout » d'accord, nuancée ou inconnue. Les noms n'apparaissent pas ici pour ne pas orienter le débat ; ils figurent sur la page <a href={u('/comparer')}>Comparer</a>.</p>
+  </div>
+
+  <div class="card">
+    <h2>Activité : vérifier une source (10 min, en prolongement)</h2>
+    <ol>
+      <li>Sur la fiche d'un candidat (<a href={u('/candidats')}>/candidats</a>), dépliez un sujet et ouvrez la source citée.</li>
+      <li>La justification correspond-elle à ce que dit la source ? La source est-elle un programme, une déclaration datée, un vote ?</li>
+      <li>La source est-elle récente ? Que se passerait-il si le candidat avait changé d'avis ?</li>
+      <li>Une erreur ? Les élèves peuvent la signaler : bouton « Signaler une erreur » sur chaque position (<a href={lienContact({ type: 'correction', sujet: 'Fiche pédagogique', page: '/classe' })}>formulaire de contact</a>).</li>
+    </ol>
+    <p>Sur les {positions.length} positions du site, {statsPositions.sourcees} sont rattachées à une source précise ; les autres sont « inconnues » et ne rapportent aucun point.</p>
+  </div>
+
+  <div class="card">
+    <h2>Conseils de posture</h2>
+    <ul>
+      <li>Le site ne donne aucune consigne de vote : l'adulte non plus. Le but est de comprendre, pas de convaincre.</li>
+      <li>Rappeler que les couleurs sont un repère visuel et n'expriment aucune préférence.</li>
+      <li>Si un élève conteste une position, c'est une occasion de remonter à la source plutôt que de trancher à l'oral.</li>
+      <li>Données personnelles : voir la <a href={u('/confidentialite')}>page Confidentialité</a>. Le site n'utilise ni cookie de suivi ni compte.</li>
+    </ul>
+  </div>
+
+  <script>
+    document.getElementById('imprimer')?.addEventListener('click', () => window.print());
+  </script>
+</Base>
