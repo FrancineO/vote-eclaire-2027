@@ -17,4 +17,17 @@ import { candidats, site, statsCandidats } from '../../lib/data';
       </a>
     ))}
   </div>
+  {site.candidatsRetires?.length > 0 && (
+    <section class="retires">
+      <h2>Ne sont plus dans la course</h2>
+      <p class="muted">
+        Candidatures retirées d'après la <a href="https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique">liste data.gouv.fr</a> (mise à jour au {statsCandidats.date}). Ces personnes n'ont pas de fiche sur ce site ; le statut est recopié tel quel, sans commentaire.
+      </p>
+      <ul>
+        {site.candidatsRetires.map((r) => (
+          <li><strong>{r.nom}</strong> ({r.parti}) : {r.etat}{!r.etat.includes(r.date.slice(0, 4)) && <span class="muted"> ({new Date(`${r.date}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Paris' })})</span>}</li>
+        ))}
+      </ul>
+    </section>
+  )}
 </Base>

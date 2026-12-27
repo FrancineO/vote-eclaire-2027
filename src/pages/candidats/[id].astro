@@ -17,6 +17,9 @@ const cov = couverture(c.id);
 const page = Astro.url.pathname;
 const valeurs = Object.fromEntries(positions.filter((p) => p.candidat === c.id).map((p) => [p.question, p.valeur]));
 const questionsLegeres = questions.map(({ id, theme, affirmation }) => ({ id, theme, affirmation }));
+const axesParTheme = themes
+  .map((theme) => ({ theme, axes: c.propositions.filter((p) => p.theme === theme.id) }))
+  .filter((g) => g.axes.length > 0);
 ---
 <Base
   titre={c.nom}
@@ -46,7 +49,12 @@ const questionsLegeres = questions.map(({ id, theme, affirmation }) => ({ id, th
   <ComparaisonFiche client:load candidat={{ id: c.id, nom: c.nom, nomFamille: c.nomFamille }} questions={questionsLegeres} valeurs={valeurs} themes={themes} />
   <div class="card">
     <h2>Axes de campagne</h2>
-    <ul>{c.propositions.map((p) => <li><span class="chip-theme">{themeParId.get(p.theme)?.libelle}</span> {p.texte} <a class="muted" href={p.source.url}>{p.source.titre}</a> <span class="muted">({p.source.date})</span></li>)}</ul>
+    {axesParTheme.map(({ theme, axes }) => (
+      <section class="axes-theme">
+        <h3>{theme.libelle}</h3>
+        <ul>{axes.map((p) => <li>{p.texte} <a class="muted" href={p.source.url}>{p.source.titre}</a> <span class="muted">({p.source.date})</span></li>)}</ul>
+      </section>
+    ))}
     <p class="muted">Mesures que le candidat met lui-même en avant, reformulées brièvement ; chacune renvoie à la source où elle est énoncée. <a href={u('/axes')}>Voir les axes de tous les candidats, par thème</a>. Un axe inexact ou manquant ? <a href={lienContact({ type: 'correction', sujet: `Axes de campagne de ${c.nom}`, page })}>Signalez-le</a>.</p>
   </div>
   <Actes id={c.id} nom={c.nom} />
