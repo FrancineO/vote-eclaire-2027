@@ -8,6 +8,9 @@ export interface GroupeVote {
   absent: number;
 }
 
+export type VoteIndividuel = 'pour' | 'contre' | 'abstention' | 'absent';
+export type EtapeVote = 'première lecture' | 'commission mixte paritaire' | 'lecture définitive';
+
 export interface Scrutin {
   numero: number;
   date: string;
@@ -16,7 +19,11 @@ export interface Scrutin {
   pour: number;
   contre: number;
   abstention: number;
+  nature?: string | null;
+  etape?: EtapeVote | null;
+  dossier?: string | null;
   groupes: GroupeVote[];
+  individuels?: Record<string, { vote: VoteIndividuel; delegation?: boolean; miseAuPoint?: VoteIndividuel }>;
   url: string;
 }
 
@@ -29,8 +36,30 @@ export interface LienVote {
 }
 
 export interface VotesData {
+  deputes?: Record<string, string>;
   scrutins: Record<string, Scrutin>;
   liens: LienVote[];
+}
+
+/** Ce que le résultat du scrutin signifie (ou non) pour le sort du texte, d'après son étape officielle. */
+export function porteeDuVote(s: Pick<Scrutin, 'nature' | 'etape'>): string {
+  if (s.nature === 'proposition de résolution') return 'Une résolution exprime la position de l\'Assemblée ; elle n\'a pas valeur de loi.';
+  if (s.etape === 'première lecture') return 'Vote de l\'Assemblée en première lecture : le texte doit encore être examiné par le Sénat, ce n\'est pas une adoption définitive.';
+  if (s.etape === 'commission mixte paritaire') return 'Vote sur le texte de compromis entre l\'Assemblée et le Sénat (commission mixte paritaire) : il doit être adopté par les deux assemblées.';
+  if (s.etape === 'lecture définitive') return 'Vote en lecture définitive : l\'Assemblée a le dernier mot ; la promulgation et un éventuel contrôle du Conseil constitutionnel peuvent suivre.';
+  return 'Vote de l\'Assemblée sur l\'ensemble du texte ; ce vote ne dit pas à lui seul si le texte est entré en vigueur.';
+}
+
+export type Rapprochement = 'meme-sens' | 'sens-oppose' | 'non-comparable';
+
+/**
+ * Compare la position issue du programme (−2..+2) au vote exprimé, selon le sens du lien entre la question et le scrutin.
+ * Une position inconnue ou nuancée, une abstention ou une absence ne sont pas comparables.
+ */
+export function rapprocher(valeur: number | null | undefined, vote: VoteIndividuel, sens: 1 | -1): Rapprochement {
+  if (valeur == null || valeur === 0 || (vote !== 'pour' && vote !== 'contre')) return 'non-comparable';
+  const voteDansLeSens = (vote === 'pour' ? 1 : -1) * sens;
+  return Math.sign(valeur) === voteDansLeSens ? 'meme-sens' : 'sens-oppose';
 }
 
 /** Mouvement porté par chaque groupe parlementaire (quand un candidat en est issu). */

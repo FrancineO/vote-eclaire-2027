@@ -1,0 +1,81 @@
+---
+import { positionDe, libelleValeur, questions } from '../lib/data';
+import { porteeDuVote, rapprocher } from '../lib/votes';
+import type { Rapprochement, VoteIndividuel, VotesData } from '../lib/votes';
+import votesJson from '../data/votes.json';
+import { u } from '../lib/url';
+
+interface Props { id: string; nom: string }
+const { id, nom } = Astro.props;
+const votes = votesJson as VotesData;
+const ref = votes.deputes?.[id];
+const DATE = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'medium' });
+const questionDe = (qid: string) => questions.find((q) => q.id === qid)?.affirmation ?? qid;
+
+const LIBELLE_VOTE: Record<VoteIndividuel, string> = {
+  pour: 'A voté pour',
+  contre: 'A voté contre',
+  abstention: 'S\'est abstenu(e)',
+  absent: 'Absent(e) ou non votant(e)',
+};
+const LIBELLE_RAPPROCHEMENT: Record<Rapprochement, string> = {
+  'meme-sens': '= Même sens',
+  'sens-oppose': '≠ Sens opposé',
+  'non-comparable': '— Non comparable',
+};
+
+const lignes = ref
+  ? votes.liens.map((l) => {
+      const s = votes.scrutins[String(l.scrutin)];
+      const individuel = s?.individuels?.[id];
+      const position = positionDe(id, l.question);
+      const vote = individuel?.vote ?? 'absent';
+      return { l, s, individuel, vote, valeur: position?.valeur ?? null, rapprochement: rapprocher(position?.valeur, vote, l.sens) };
+    })
+  : [];
+const legendes = [...new Set(lignes.map((x) => x.s).filter(Boolean).map((x) => `${[x.nature, x.etape].filter(Boolean).join(', ') || 'Texte entier'} : ${porteeDuVote(x)}`))];
+const nb = (r: Rapprochement) => lignes.filter((x) => x.rapprochement === r).length;
+---
+{ref ? (
+  <div class="card actes">
+    <h2>Programme et votes à l'Assemblée</h2>
+    <>
+      <p>
+        {nom} a siégé à l'Assemblée nationale durant la 17ᵉ législature (<a href={`https://www.assemblee-nationale.fr/dyn/deputes/${ref}`} rel="noopener">fiche officielle</a>).
+        Pour chacun des {lignes.length} scrutins que le site utilise, voici le vote enregistré, à côté de la position tirée du programme sur la question liée.
+        Les {lignes.length} lignes sont toutes affichées, sans tri ni sélection.
+      </p>
+      <p><strong>{nb('meme-sens')}</strong> dans le même sens, <strong>{nb('sens-oppose')}</strong> en sens opposé, <strong>{nb('non-comparable')}</strong> non comparables (position inconnue ou nuancée, abstention, absence).</p>
+      <ul class="actes-liste">
+        {lignes.map(({ l, s, individuel, vote, valeur, rapprochement }) => (
+          <li class={`rapp-${rapprochement}`}>
+            <p class="q">{questionDe(l.question)}</p>
+            <dl>
+              <div><dt>Programme</dt><dd>{libelleValeur(valeur)}</dd></div>
+              <div>
+                <dt>Vote</dt>
+                <dd>{LIBELLE_VOTE[vote]}{individuel?.delegation && ' (par délégation)'}{individuel?.miseAuPoint && ` (mise au point : ${individuel.miseAuPoint})`}</dd>
+              </div>
+              <div><dt>Rapprochement</dt><dd>{LIBELLE_RAPPROCHEMENT[rapprochement]}</dd></div>
+            </dl>
+            <p class="muted meta">
+              <a href={s.url} rel="noopener">Scrutin n° {s.numero}</a> du {DATE.format(new Date(s.date))} · {[s.nature, s.etape].filter(Boolean).join(', ')}{l.lien === 'proche' ? ' · texte proche de l\'affirmation' : ''}
+            </p>
+          </li>
+        ))}
+      </ul>
+      <p class="muted"><strong>Portée des votes.</strong></p>
+      <ul class="muted">
+        {legendes.map((t) => <li>{t}</li>)}
+      </ul>
+      <p class="muted">
+        Un vote porte sur un texte entier, qui contient souvent des dispositions très différentes : il ne se confond pas toujours avec la position défendue sur un sujet précis.
+        Une absence peut avoir de nombreuses raisons. Source : Assemblée nationale, scrutins publics, licence ouverte Etalab ; la liste des scrutins est celle de la page <a href={u('/sources')}>Sources</a>.
+      </p>
+    </>
+  </div>
+) : (
+  <p class="muted">
+    {nom} n'a pas siégé à l'Assemblée nationale durant la 17ᵉ législature : il n'y a pas de vote individuel à comparer à son programme, ce qui ne dit rien de sa cohérence.
+  </p>
+)}

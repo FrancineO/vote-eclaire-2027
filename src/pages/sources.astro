@@ -46,7 +46,7 @@ const lienQ = (id: string) => questions.find((q) => q.id === id);
   <p class="muted">Dernière mise à jour des fiches : voir chaque page candidat. Les axes de campagne de chaque fiche sont des reformulations courtes de mesures que le candidat met lui-même en avant ; chacun renvoie à la source où il est énoncé. La page <a href={u('/axes')}>Axes de campagne</a> les regroupe par thème, avec le même classement que le questionnaire.</p>
 
   <h2>3. Les votes de l'Assemblée utilisés</h2>
-  <p>Chaque scrutin est rattaché à une question. Le lien est « direct » quand le texte voté porte précisément sur l'affirmation, « proche » quand il s'en approche seulement. Le détail par groupe est visible dans le détail de vos résultats.</p>
+  <p>Chaque scrutin est rattaché à une question. Le lien est « direct » quand le texte voté porte précisément sur l'affirmation, « proche » quand il s'en approche seulement. Le détail par groupe est visible dans le détail de vos résultats. La nature du texte et l'étape du vote (première lecture, commission mixte paritaire, lecture définitive) sont lues dans le libellé officiel du scrutin : un vote en première lecture n'est pas une adoption définitive. Pour les candidats qui ont siégé dans la 17ᵉ législature ({Object.keys(votes.deputes ?? {}).map((id) => candidats.find((c) => c.id === id)?.nom ?? id).join(', ')}), leur vote individuel figure sur leur fiche, à côté de la position de leur programme.</p>
   <div class="scroll">
     <table>
       <thead><tr><th>Question</th><th>Scrutin</th><th>Date</th><th>Lien</th></tr></thead>

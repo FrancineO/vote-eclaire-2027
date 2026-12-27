@@ -1,4 +1,9 @@
 {
+ "deputes": {
+  "le-pen": "PA720614",
+  "attal": "PA722190",
+  "batho": "PA335999"
+ },
  "scrutins": {
   "217": {
    "numero": 217,
@@ -118,7 +123,21 @@
      "absent": 4
     }
    ],
-   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/217"
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/217",
+   "nature": "proposition de loi",
+   "etape": "première lecture",
+   "dossier": null,
+   "individuels": {
+    "le-pen": {
+     "vote": "pour"
+    },
+    "attal": {
+     "vote": "contre"
+    },
+    "batho": {
+     "vote": "contre"
+    }
+   }
   },
   "881": {
    "numero": 881,
@@ -238,7 +257,21 @@
      "absent": 11
     }
    ],
-   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/881"
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/881",
+   "nature": "proposition de loi",
+   "etape": "première lecture",
+   "dossier": null,
+   "individuels": {
+    "le-pen": {
+     "vote": "absent"
+    },
+    "attal": {
+     "vote": "contre"
+    },
+    "batho": {
+     "vote": "pour"
+    }
+   }
   },
   "1308": {
    "numero": 1308,
@@ -358,7 +391,22 @@
      "absent": 1
     }
    ],
-   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1308"
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1308",
+   "nature": "proposition de loi",
+   "etape": "commission mixte paritaire",
+   "dossier": null,
+   "individuels": {
+    "le-pen": {
+     "vote": "pour"
+    },
+    "attal": {
+     "vote": "pour",
+     "delegation": true
+    },
+    "batho": {
+     "vote": "absent"
+    }
+   }
   },
   "1624": {
    "numero": 1624,
@@ -478,7 +526,23 @@
      "absent": 4
     }
    ],
-   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1624"
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1624",
+   "nature": "proposition de loi",
+   "etape": "commission mixte paritaire",
+   "dossier": null,
+   "individuels": {
+    "le-pen": {
+     "vote": "pour",
+     "delegation": true
+    },
+    "attal": {
+     "vote": "pour"
+    },
+    "batho": {
+     "vote": "contre",
+     "delegation": true
+    }
+   }
   },
   "4244": {
    "numero": 4244,
@@ -598,7 +662,21 @@
      "absent": 6
     }
    ],
-   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4244"
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4244",
+   "nature": "proposition de résolution",
+   "etape": null,
+   "dossier": null,
+   "individuels": {
+    "le-pen": {
+     "vote": "absent"
+    },
+    "attal": {
+     "vote": "absent"
+    },
+    "batho": {
+     "vote": "pour"
+    }
+   }
   },
   "4754": {
    "numero": 4754,
@@ -718,7 +796,21 @@
      "absent": 9
     }
    ],
-   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4754"
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4754",
+   "nature": "proposition de loi",
+   "etape": "première lecture",
+   "dossier": null,
+   "individuels": {
+    "le-pen": {
+     "vote": "absent"
+    },
+    "attal": {
+     "vote": "absent"
+    },
+    "batho": {
+     "vote": "absent"
+    }
+   }
   },
   "7905": {
    "numero": 7905,
@@ -838,7 +930,23 @@
      "absent": 3
     }
    ],
-   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7905"
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7905",
+   "nature": "projet de loi",
+   "etape": "commission mixte paritaire",
+   "dossier": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54083",
+   "individuels": {
+    "le-pen": {
+     "vote": "pour",
+     "delegation": true
+    },
+    "attal": {
+     "vote": "pour",
+     "delegation": true
+    },
+    "batho": {
+     "vote": "pour"
+    }
+   }
   },
   "8280": {
    "numero": 8280,
@@ -958,7 +1066,22 @@
      "absent": 0
     }
    ],
-   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280"
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280",
+   "nature": "proposition de loi",
+   "etape": "lecture définitive",
+   "dossier": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N51670",
+   "individuels": {
+    "le-pen": {
+     "vote": "contre"
+    },
+    "attal": {
+     "vote": "pour",
+     "delegation": true
+    },
+    "batho": {
+     "vote": "pour"
+    }
+   }
   },
   "8427": {
    "numero": 8427,
@@ -1078,7 +1201,21 @@
      "absent": 0
     }
    ],
-   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8427"
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8427",
+   "nature": "projet de loi",
+   "etape": "commission mixte paritaire",
+   "dossier": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54085",
+   "individuels": {
+    "le-pen": {
+     "vote": "pour"
+    },
+    "attal": {
+     "vote": "pour"
+    },
+    "batho": {
+     "vote": "contre"
+    }
+   }
   },
   "8431": {
    "numero": 8431,
@@ -1198,7 +1335,22 @@
      "absent": 2
     }
    ],
-   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8431"
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8431",
+   "nature": "proposition de loi",
+   "etape": "commission mixte paritaire",
+   "dossier": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53187",
+   "individuels": {
+    "le-pen": {
+     "vote": "absent"
+    },
+    "attal": {
+     "vote": "pour"
+    },
+    "batho": {
+     "vote": "pour",
+     "delegation": true
+    }
+   }
   }
  },
  "liens": [

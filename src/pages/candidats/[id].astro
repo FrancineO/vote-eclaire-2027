@@ -6,6 +6,7 @@ import Couverture from '../../components/Couverture.astro';
 import Base from '../../layouts/Base.astro';
 import Meter from '../../components/Meter.astro';
 import ComparaisonFiche from '../../components/ComparaisonFiche';
+import Actes from '../../components/Actes.astro';
 import { candidats, themes, themeParId, questions, positions, positionDe, libelleValeur, couverture } from '../../lib/data';
 
 export function getStaticPaths() {
@@ -44,6 +45,7 @@ const questionsLegeres = questions.map(({ id, theme, affirmation }) => ({ id, th
     <ul>{c.propositions.map((p) => <li><span class="chip-theme">{themeParId.get(p.theme)?.libelle}</span> {p.texte} <a class="muted" href={p.source.url}>{p.source.titre}</a> <span class="muted">({p.source.date})</span></li>)}</ul>
     <p class="muted">Mesures que le candidat met lui-même en avant, reformulées brièvement ; chacune renvoie à la source où elle est énoncée. <a href={u('/axes')}>Voir les axes de tous les candidats, par thème</a>. Un axe inexact ou manquant ? <a href={lienContact({ type: 'correction', sujet: `Axes de campagne de ${c.nom}`, page })}>Signalez-le</a>.</p>
   </div>
+  <Actes id={c.id} nom={c.nom} />
   <h2>Positions sur les {questions.length} sujets</h2>
   <p class="warn">{cov.renseignees} positions sur {cov.total} sont rattachées à une source précise (dépliez un sujet pour la voir). Les {cov.total - cov.renseignees} autres sont inconnues : elles ne rapportent aucun point. Aucune n'est validée par la campagne.</p>
   {themes.map((t) => (

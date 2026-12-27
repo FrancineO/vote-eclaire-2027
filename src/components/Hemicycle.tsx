@@ -1,5 +1,5 @@
 import type { LienVote, Scrutin } from '../lib/votes';
-import { CANDIDAT_DU_GROUPE, ORDRE_GROUPES, sieges } from '../lib/votes';
+import { CANDIDAT_DU_GROUPE, ORDRE_GROUPES, porteeDuVote, sieges } from '../lib/votes';
 
 interface Props {
   scrutin: Scrutin;
@@ -22,6 +22,10 @@ export default function Hemicycle({ scrutin, lien, noms }: Props) {
         <strong>({scrutin.sort})</strong>.{' '}
         {lien.lien === 'proche' && <em>Texte proche de l'affirmation, pas identique. </em>}
         {lien.note}
+      </p>
+      <p class="muted portee">
+        {porteeDuVote(scrutin)}
+        {scrutin.dossier && <> <a href={scrutin.dossier} rel="noopener">Dossier législatif</a>.</>}
       </p>
       <svg viewBox="0 0 600 310" role="img" aria-label={`Hémicycle : ${pts.length} députés selon leur vote`}>
         {pts.map((p) => (

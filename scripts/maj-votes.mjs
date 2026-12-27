@@ -28,6 +28,7 @@ const ORGANES = {
 };
 
 const votes = lireDonnees('votes');
+const deputes = votes.deputes ?? {};
 const noms = new Map();
 for (const g of Object.values(votes.scrutins).flatMap((s) => s.groupes)) {
   if (g.nom.length > (noms.get(g.sigle)?.length ?? 0)) noms.set(g.sigle, g.nom);
@@ -55,6 +56,58 @@ const lireScrutin = (dossier, numero) => {
   return JSON.parse(fs.readFileSync(fichier, 'utf8')).scrutin;
 };
 
+const NATURES = [
+  [/proposition de résolution/i, 'proposition de résolution'],
+  [/proposition de loi/i, 'proposition de loi'],
+  [/projet de loi/i, 'projet de loi'],
+];
+
+/** Nature du texte et étape du vote, lues dans le libellé officiel du scrutin (rien n'est déduit au-delà). */
+function decrire(objet) {
+  const libelle = objet.libelle ?? '';
+  const nature = NATURES.find(([re]) => re.test(libelle))?.[1] ?? null;
+  const parenthese = libelle.match(/\(([^()]*)\)\s*\.?\s*$/)?.[1].toLowerCase() ?? '';
+  const etape = /première lecture/.test(parenthese)
+    ? 'première lecture'
+    : /commission mixte paritaire/.test(parenthese)
+      ? 'commission mixte paritaire'
+      : /lecture définitive/.test(parenthese)
+        ? 'lecture définitive'
+        : null;
+  const dossier = objet.dossierLegislatif?.dossierRef ? `https://www.assemblee-nationale.fr/dyn/17/dossiers/${objet.dossierLegislatif.dossierRef}` : null;
+  return { nature, etape, dossier };
+}
+
+const liste = (x) => (x?.votant ? [x.votant].flat() : []);
+
+/** Vote individuel (tel qu'enregistré par l'Assemblée) des candidats qui ont siégé dans la législature. */
+function individuels(s) {
+  const positions = { pours: 'pour', contres: 'contre', abstentions: 'abstention', nonVotants: 'non-votant' };
+  const noms = { pour: 'pour', contre: 'contre', abstention: 'abstention' };
+  const trouver = (refs) => {
+    const groupes = [s.ventilationVotes.organe.groupes.groupe].flat();
+    for (const g of groupes) {
+      for (const [cle, vote] of Object.entries(positions)) {
+        const v = liste(g.vote.decompteNominatif?.[cle]).find((x) => x.acteurRef === refs);
+        if (v) return { vote, delegation: v.parDelegation === 'true' };
+      }
+    }
+    return null;
+  };
+  const sortie = {};
+  for (const [candidat, ref] of Object.entries(deputes)) {
+    const brut = trouver(ref);
+    const entree = brut ? { vote: brut.vote === 'non-votant' ? 'absent' : brut.vote } : { vote: 'absent' };
+    if (brut?.delegation) entree.delegation = true;
+    const correction = Object.entries({ pour: 'pours', contre: 'contres', abstention: 'abstentions' }).find(([, cle]) =>
+      liste(s.miseAuPoint?.[cle]).some((x) => x.acteurRef === ref),
+    );
+    if (correction) entree.miseAuPoint = noms[correction[0]];
+    sortie[candidat] = entree;
+  }
+  return sortie;
+}
+
 /** Convertit un scrutin de l'open data au format de `votes.json` (sans titre ni url). */
 function convertir(s) {
   const total = s.syntheseVote.decompte;
@@ -73,7 +126,9 @@ function convertir(s) {
     pour: Number(total.pour),
     contre: Number(total.contre),
     abstention: Number(total.abstentions),
+    ...decrire(s.objet),
     groupes,
+    individuels: individuels(s),
   };
 }
 
@@ -93,15 +148,15 @@ if (option('--ajouter')) {
   if (!note) throw new Error('--note est obligatoire (le lien entre le vote et la question).');
   const brut = lireScrutin(dossier, numero);
   const titre = option('--titre') ?? brut.objet.libelle;
-  const { date, sort, pour, contre, abstention, groupes } = convertir(brut);
-  votes.scrutins[numero] = { numero, date, titre, sort, pour, contre, abstention, groupes, url: urlScrutin(numero) };
+  const { date, sort, pour, contre, abstention, nature, etape, dossier: dossierTexte, groupes, individuels: vus } = convertir(brut);
+  votes.scrutins[numero] = { numero, date, titre, sort, pour, contre, abstention, nature, etape, dossier: dossierTexte, groupes, individuels: vus, url: urlScrutin(numero) };
   votes.liens = [...votes.liens.filter((l) => !(l.question === question && l.scrutin === numero)), { question, scrutin: numero, sens, lien, note }];
   if (!drapeau('--dry')) ecrireDonnees('votes', votes);
   console.log(`Scrutin ${numero} lié à ${question} (${lien}, sens ${sens}) : ${titre}`);
   process.exit(0);
 }
 
-// Actualisation des scrutins déjà liés : seuls les chiffres changent, les titres et les liens restent éditoriaux.
+// Actualisation des scrutins déjà liés : seuls les chiffres, la nature du texte et les votes individuels changent ; les titres et les liens restent éditoriaux.
 const modifies = [];
 for (const [cle, ancien] of Object.entries(votes.scrutins)) {
   const frais = convertir(lireScrutin(dossier, cle));
