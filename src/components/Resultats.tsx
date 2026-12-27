@@ -144,6 +144,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
         .filter((l) => (l.parCandidat[filtre3].ecart ?? 0) >= ECART_DESACCORD)
         .sort((a, b) => (b.parCandidat[filtre3].ecart ?? 0) * b.poids - (a.parCandidat[filtre3].ecart ?? 0) * a.poids)
     : toutesDivergences);
+  const idsAffiches = filtre3 ? [filtre3] : idsPodium;
   const NB_LIGNES = 8;
   const lignesAffichees = toutVoir ? lignesDivergence : lignesDivergence.slice(0, NB_LIGNES);
 
@@ -265,6 +266,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
         <p class="muted">
           Les sujets sur lesquels au moins un des trois candidats est en désaccord marqué avec vous (au moins deux crans d'écart sur l'échelle),
           les plus importants en premier. Comparez-les pour voir ce que vous accepteriez de concéder, et avec qui.
+          Choisissez un candidat pour ne voir que ses désaccords avec vous.
         </p>
         <div class="pills" role="group" aria-label="Filtrer les désaccords par candidat">
           <button type="button" aria-pressed={filtre3 === ''} onClick={() => { setFiltre(''); setToutVoir(false); }}>Les trois</button>
@@ -283,10 +285,10 @@ export default function Resultats({ candidats, questions, positions, themes, seu
                 <tr>
                   <th scope="col" class="q">Sujet</th>
                   <th scope="col">Vous</th>
-                  {podium.map((s) => (
-                    <th scope="col" data-c={s.candidat}>
-                      {cand(s.candidat).nomFamille}
-                      <small>{nbDesaccords[s.candidat]} désaccord{nbDesaccords[s.candidat] > 1 ? 's' : ''}</small>
+                  {idsAffiches.map((id) => (
+                    <th scope="col" data-c={id}>
+                      {cand(id).nomFamille}
+                      <small>{nbDesaccords[id]} désaccord{nbDesaccords[id] > 1 ? 's' : ''}</small>
                     </th>
                   ))}
                 </tr>
@@ -296,7 +298,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
                   <tr>
                     <th scope="row" class="q">{l.question.affirmation}{l.important && <small class="muted"> · important pour vous</small>}</th>
                     <td class="v" data-label="Vous"><Meter valeur={l.vous} /><small>{LIBELLES_VALEUR[l.vous]}</small></td>
-                    {idsPodium.map((id) => {
+                    {idsAffiches.map((id) => {
                       const { valeur, ecart } = l.parCandidat[id];
                       const ko = ecart !== null && ecart >= ECART_DESACCORD;
                       return (
