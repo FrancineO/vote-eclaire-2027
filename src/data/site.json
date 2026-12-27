@@ -34,21 +34,78 @@
   "seuilAnonymatClasse": 5,
   "dureeSessionClasseJours": 7,
   "autresCandidats": [
-    "Gilles Platret",
-    "Francis Lalanne",
-    "Juan Branco",
-    "Olivier Becht",
     "Clara Egger",
-    "Antoine Mikolajczak",
+    "Erwan Rohou",
+    "Francis Lalanne",
+    "Gilles Platret",
+    "Jean Lassalle",
+    "Mira Markovic",
     "Teddy Riner"
   ],
-  "candidatsAu": "2026-12-22",
+  "candidatsAu": "2026-12-27",
   "evolutions": [
     "Les Écologistes n'ont plus de candidat propre : leurs militants ont voté à 67 % (13 déc. 2026) pour rejoindre la coalition de Jean-Luc Mélenchon ; Marine Tondelier s'est désistée.",
     "Le PS et ses alliés sont représentés par Raphaël Glucksmann, vainqueur de la primaire sociale-démocrate des 9-10 octobre 2026.",
     "À droite, LR présente Bruno Retailleau tandis que David Lisnard (Nouvelle Énergie) a quitté le parti fin mars 2026 pour se présenter.",
     "Au centre, Gabriel Attal (Renaissance) et Édouard Philippe (Horizons) sont tous deux candidats.",
     "Marine Le Pen, condamnée en appel le 7 juillet 2026 mais toujours éligible, est la candidate du RN.",
-    "Dix candidatures supplémentaires ont été intégrées : Xavier Bertrand, Dominique de Villepin, Delphine Batho, Nathalie Arthaud, Nicolas Dupont-Aignan, Florian Philippot, François Asselineau, Natacha Polony, Anasse Kazib et Selma Labib. François Ruffin a retiré sa candidature fin novembre."
+    "Dix candidatures supplémentaires ont été intégrées : Xavier Bertrand, Dominique de Villepin, Delphine Batho, Nathalie Arthaud, Nicolas Dupont-Aignan, Florian Philippot, François Asselineau, Natacha Polony, Anasse Kazib et Selma Labib. François Ruffin a retiré sa candidature fin novembre.",
+    "Trois candidatures déclarées sur la liste officielle (data.gouv.fr) rejoignent le site : Olivier Becht, Juan Branco et Antoine Mikolajczak. Les thèmes écologie, logement, sécurité, société et Europe comptent désormais bien plus de positions sourcées, et chaque fiche détaille ses axes de campagne par thème."
+  ],
+  "candidatsRetires": [
+    {
+      "nom": "Bernard Cazeneuve",
+      "parti": "La Convention",
+      "etat": "Ne se présente plus : soutient Raphaël Glucksmann depuis le 18 décembre 2026",
+      "date": "2026-12-18"
+    },
+    {
+      "nom": "Marine Tondelier",
+      "parti": "Les Écologistes",
+      "etat": "Candidature retirée le 13 décembre 2026, au profit de Jean-Luc Mélenchon",
+      "date": "2026-12-13"
+    },
+    {
+      "nom": "Karim Bouamrane",
+      "parti": "Parti socialiste",
+      "etat": "Candidature retirée le 3 décembre 2026 au profit de Raphaël Glucksmann",
+      "date": "2026-12-03"
+    },
+    {
+      "nom": "François Ruffin",
+      "parti": "Debout !",
+      "etat": "Candidature retirée le 21 novembre 2026",
+      "date": "2026-11-21"
+    },
+    {
+      "nom": "Jérôme Guedj",
+      "parti": "Parti socialiste",
+      "etat": "Battu à la primaire socialiste du 11 octobre 2026",
+      "date": "2026-10-11"
+    },
+    {
+      "nom": "Olivier Faure",
+      "parti": "Parti socialiste",
+      "etat": "Battu à la primaire socialiste du 11 octobre 2026",
+      "date": "2026-10-11"
+    },
+    {
+      "nom": "Philippe Brun",
+      "parti": "Parti socialiste",
+      "etat": "Le PS a désigné Raphaël Glucksmann le 11 octobre 2026",
+      "date": "2026-10-11"
+    },
+    {
+      "nom": "Ségolène Royal",
+      "parti": "Parti socialiste",
+      "etat": "Battue à la primaire socialiste du 11 octobre 2026",
+      "date": "2026-10-11"
+    },
+    {
+      "nom": "Lydie Massard",
+      "parti": "Union démocratique bretonne",
+      "etat": "Retirée de la primaire de la gauche le 9 septembre 2026 (Ouest-France)",
+      "date": "2026-09-09"
+    }
   ]
 }

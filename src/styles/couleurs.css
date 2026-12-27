@@ -24,3 +24,6 @@
 [data-c='polony'] { --c: #a78bfa; }  /* Nous sommes la France */
 [data-c='kazib'] { --c: #fb7185; --ct: #111; }  /* Révolution permanente */
 [data-c='labib'] { --c: #e879f9; --ct: #111; }  /* NPA-Révolutionnaires */
+[data-c='becht'] { --c: #14b8a6; --ct: #111; }  /* Becht 2027 : turquoise clair */
+[data-c='branco'] { --c: #365314; }  /* Ruches : vert olive */
+[data-c='mikolajczak'] { --c: #ca8a04; --ct: #111; }  /* Moutarde */

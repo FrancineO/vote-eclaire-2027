@@ -1,1324 +1,2885 @@
 [
-  {
-    "id": "melenchon",
-    "dataGouv": "jean-luc-melenchon",
-    "nom": "Jean-Luc Mélenchon",
-    "nomFamille": "Mélenchon",
-    "parti": "La France insoumise (avec Les Écologistes)",
-    "photo": "/photos/melenchon.jpg",
-    "photoCredit": "jlm2017.fr — CC BY 4.0 — Wikimedia Commons",
-    "bio": "Fondateur de La France insoumise, candidat pour la quatrième fois (21,95 % au 1er tour en 2022). Les militants Écologistes ont approuvé le 13 décembre 2026, à 67 %, un accord de coalition avec LFI : leur candidate Marine Tondelier s'est désistée.",
-    "propositions": [
-      {
-        "texte": "Porter le SMIC à 1 700 euros net.",
-        "theme": "travail",
-        "source": {
-          "titre": "Smic à 1.700 euros, retraite à 60 ans, nucléaire... Ce que prévoient les 1.069 mesures du programme de Jean-Luc Mélenchon pour 2027 (RTL/AFP)",
-          "url": "https://www.rtl.fr/actu/politique/smic-a-1-700-euros-retraite-a-60-ans-nucleaire-ce-que-prevoient-les-1-069-mesures-du-programme-de-jean-luc-melenchon-pour-2027-7900693627",
-          "date": "2026-11-07"
-        }
-      },
-      {
-        "texte": "Abroger la réforme des retraites (retour à 62 ans), puis restaurer la retraite à 60 ans à taux plein pour 40 années de cotisation.",
-        "theme": "travail",
-        "source": {
-          "titre": "Smic à 1.700 euros, retraite à 60 ans, nucléaire... Ce que prévoient les 1.069 mesures du programme de Jean-Luc Mélenchon pour 2027 (RTL/AFP)",
-          "url": "https://www.rtl.fr/actu/politique/smic-a-1-700-euros-retraite-a-60-ans-nucleaire-ce-que-prevoient-les-1-069-mesures-du-programme-de-jean-luc-melenchon-pour-2027-7900693627",
-          "date": "2026-11-07"
-        }
-      },
-      {
-        "texte": "Instaurer un « ISF climatique », évalué à 10 milliards d’euros.",
-        "theme": "ecologie",
-        "source": {
-          "titre": "Présidentielle 2027 : Jean-Luc Mélenchon table sur 106 milliards de recettes supplémentaires et 82 milliards de dépenses nouvelles pour 2027",
-          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
-          "date": "2026-10-14"
-        }
-      },
-      {
-        "texte": "Remplacer les régions actuelles par treize régions organisées autour des bassins versants.",
-        "theme": "institutions",
-        "source": {
-          "titre": "Écorégions : Jean-Luc Mélenchon propose de redessiner la carte des régions",
-          "url": "https://www.publicsenat.fr/actualites/politique/ecoregions-jean-luc-melenchon-propose-de-redessiner-la-carte-des-regions-pour-faire-de-la-france-la-premiere-republique-ecologique-du-monde",
-          "date": "2026-07-02"
-        }
-      },
-      {
-        "texte": "Convoquer par référendum une Assemblée constituante chargée de proposer une nouvelle Constitution.",
-        "theme": "institutions",
-        "source": {
-          "titre": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
-          "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
-          "date": "2026-12-21"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://lafranceinsoumise.fr",
-      "candidature": "https://lcp.fr/actualites/presidentielle-jean-luc-melenchon-officialise-sa-candidature-pour-2027-435851",
-      "photo": "https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_%28cropped%29.jpg",
-      "logo": "https://commons.wikimedia.org/wiki/File:LFI_Logo_2024.svg"
-    },
-    "sitesCampagne": [
-      "melenchon2027.fr",
-      "lafranceinsoumise.fr"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": "/logos/melenchon.png",
-    "logoCredit": "Logo de La France insoumise — Public domain (marque déposée) — Wikimedia Commons"
+ {
+  "id": "melenchon",
+  "dataGouv": "jean-luc-melenchon",
+  "nom": "Jean-Luc Mélenchon",
+  "nomFamille": "Mélenchon",
+  "parti": "La France insoumise (avec Les Écologistes)",
+  "photo": "/photos/melenchon.jpg",
+  "photoCredit": "jlm2017.fr — CC BY 4.0 — Wikimedia Commons",
+  "bio": "Fondateur de La France insoumise, candidat pour la quatrième fois (21,95 % au 1er tour en 2022). Les militants Écologistes ont approuvé le 13 décembre 2026, à 67 %, un accord de coalition avec LFI : leur candidate Marine Tondelier s'est désistée.",
+  "propositions": [
+   {
+    "texte": "Porter le SMIC à 1 700 euros net.",
+    "theme": "travail",
+    "source": {
+     "titre": "Smic à 1.700 euros, retraite à 60 ans, nucléaire... Ce que prévoient les 1.069 mesures du programme de Jean-Luc Mélenchon pour 2027 (RTL/AFP)",
+     "url": "https://www.rtl.fr/actu/politique/smic-a-1-700-euros-retraite-a-60-ans-nucleaire-ce-que-prevoient-les-1-069-mesures-du-programme-de-jean-luc-melenchon-pour-2027-7900693627",
+     "date": "2026-11-07"
+    }
+   },
+   {
+    "texte": "Abroger la réforme des retraites (retour à 62 ans), puis restaurer la retraite à 60 ans à taux plein pour 40 années de cotisation.",
+    "theme": "travail",
+    "source": {
+     "titre": "Smic à 1.700 euros, retraite à 60 ans, nucléaire... Ce que prévoient les 1.069 mesures du programme de Jean-Luc Mélenchon pour 2027 (RTL/AFP)",
+     "url": "https://www.rtl.fr/actu/politique/smic-a-1-700-euros-retraite-a-60-ans-nucleaire-ce-que-prevoient-les-1-069-mesures-du-programme-de-jean-luc-melenchon-pour-2027-7900693627",
+     "date": "2026-11-07"
+    }
+   },
+   {
+    "texte": "Instaurer un « ISF climatique », évalué à 10 milliards d’euros.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Présidentielle 2027 : Jean-Luc Mélenchon table sur 106 milliards de recettes supplémentaires et 82 milliards de dépenses nouvelles pour 2027",
+     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
+     "date": "2026-10-14"
+    }
+   },
+   {
+    "texte": "Remplacer les régions actuelles par treize régions organisées autour des bassins versants.",
+    "theme": "institutions",
+    "source": {
+     "titre": "Écorégions : Jean-Luc Mélenchon propose de redessiner la carte des régions",
+     "url": "https://www.publicsenat.fr/actualites/politique/ecoregions-jean-luc-melenchon-propose-de-redessiner-la-carte-des-regions-pour-faire-de-la-france-la-premiere-republique-ecologique-du-monde",
+     "date": "2026-07-02"
+    }
+   },
+   {
+    "texte": "Convoquer par référendum une Assemblée constituante chargée de proposer une nouvelle Constitution.",
+    "theme": "institutions",
+    "source": {
+     "titre": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+     "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+     "date": "2026-12-21"
+    }
+   },
+   {
+    "texte": "Instaurer le « 100 % Sécu » : intégrer les complémentaires à la Sécurité sociale pour rembourser à 100 % les soins prescrits.",
+    "theme": "sante",
+    "source": {
+     "titre": "Mélenchon 2027 – Plan thématique santé : comment nous allons reconstruire notre système de santé",
+     "url": "https://melenchon2027.fr/programme/plans-thematiques/sante/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Supprimer les franchises médicales et les participations forfaitaires sur les soins.",
+    "theme": "sante",
+    "source": {
+     "titre": "Mélenchon 2027 – Plan thématique santé : comment nous allons reconstruire notre système de santé",
+     "url": "https://melenchon2027.fr/programme/plans-thematiques/sante/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Interdire tasers, grenades de désencerclement et lanceurs de balles de défense pour la police du quotidien, au profit d'une stratégie de désescalade",
+    "theme": "securite",
+    "source": {
+     "titre": "L'Avenir en commun 2027 – Refonder une police républicaine (p. 172-173)",
+     "url": "https://www.lavenirencommun.org/programme/fonder-la-6e-republique/refonder-une-police-republicaine/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Mettre en place un mécanisme contraignant de régulation carcérale pour mettre fin à la surpopulation des prisons",
+    "theme": "securite",
+    "source": {
+     "titre": "L'Avenir en commun 2027 – Une politique de justice efficace (p. 175-176)",
+     "url": "https://www.lavenirencommun.org/programme/fonder-la-6e-republique/une-politique-de-justice-efficace/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Créer un service public laïc et gratuit des obsèques",
+    "theme": "societe",
+    "source": {
+     "titre": "La France insoumise publie son plan pour remettre la laïcité au service de l’émancipation",
+     "url": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-remettre-la-laicite-au-service-de-lemancipation/",
+     "date": "2026-12-09"
+    }
+   },
+   {
+    "texte": "Abroger le concordat d'Alsace-Moselle pour les cultes et le statut scolaire particulier",
+    "theme": "societe",
+    "source": {
+     "titre": "La France insoumise publie son plan pour remettre la laïcité au service de l’émancipation",
+     "url": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-remettre-la-laicite-au-service-de-lemancipation/",
+     "date": "2026-12-09"
+    }
+   },
+   {
+    "texte": "Se retirer immédiatement du commandement intégré de l'OTAN, puis, par étapes, de l'organisation elle-même.",
+    "theme": "europe",
+    "source": {
+     "titre": "Programme de Jean-Luc Mélenchon 2027 – Un monde ordonné, chapitre 2",
+     "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Désobéir aux règles européennes bloquantes, sans sortir de l'UE ni de la zone euro, pour appliquer le programme choisi par les Français.",
+    "theme": "europe",
+    "source": {
+     "titre": "Programme de Jean-Luc Mélenchon 2027 – Un monde ordonné, chapitre 1",
+     "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Réaliser au moins 700 000 isolations de qualité de logements par an, avec un appui public de 100 % des travaux pour les plus modestes, puis dégressif.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Mélenchon 2027 – Plan d'investissement BTP et logement",
+     "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Réquisitionner les logements vides dans le cadre d'un état d'urgence sociale.",
+    "theme": "logement",
+    "source": {
+     "titre": "Mélenchon 2027 – Plan thématique « Pauvreté » : créer un état d'urgence sociale",
+     "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+     "date": "2026-11-13"
+    }
+   },
+   {
+    "texte": "Abroger la loi Kasbarian relative aux expulsions locatives.",
+    "theme": "logement",
+    "source": {
+     "titre": "Mélenchon 2027 – Plan thématique « Pauvreté » : créer un état d'urgence sociale",
+     "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+     "date": "2026-11-13"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://lafranceinsoumise.fr",
+   "candidature": "https://lcp.fr/actualites/presidentielle-jean-luc-melenchon-officialise-sa-candidature-pour-2027-435851",
+   "photo": "https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_%28cropped%29.jpg",
+   "logo": "https://commons.wikimedia.org/wiki/File:LFI_Logo_2024.svg"
   },
-  {
-    "id": "glucksmann",
-    "dataGouv": "raphael-glucksmann",
-    "nom": "Raphaël Glucksmann",
-    "nomFamille": "Glucksmann",
-    "parti": "Place publique (primaire sociale-démocrate)",
-    "photo": "/photos/glucksmann.jpg",
-    "photoCredit": "European Union 2024 - Source : EP — European Parliament — Wikimedia Commons",
-    "bio": "Eurodéputé, cofondateur de Place publique. Vainqueur dès le premier tour de la primaire sociale-démocrate des 9 et 10 octobre 2026, devant Olivier Faure, Ségolène Royal, Emmanuel Maurel et Jérôme Guedj.",
-    "propositions": [
-      {
-        "texte": "Investir 200 milliards d’euros sur cinq ans dans la transition écologique.",
-        "theme": "ecologie",
-        "source": {
-          "titre": "Raphaël Glucksmann promet d'investir 200 milliards d'euros dans la transition écologique s'il est élu président",
-          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/raphael-glucksmann-promet-un-investissement-de-200-milliards-d-euros-dans-la-transition-ecologique-6373220",
-          "date": "2026-11-09"
-        }
-      },
-      {
-        "texte": "Instaurer une contribution exceptionnelle de 5 % sur les patrimoines supérieurs à 100 millions d’euros.",
-        "theme": "economie",
-        "source": {
-          "titre": "Raphaël Glucksmann promet d'investir 200 milliards d'euros dans la transition écologique s'il est élu président",
-          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/raphael-glucksmann-promet-un-investissement-de-200-milliards-d-euros-dans-la-transition-ecologique-6373220",
-          "date": "2026-11-09"
-        }
-      },
-      {
-        "texte": "Verser un chèque énergie de 500 euros à six millions de familles.",
-        "theme": "ecologie",
-        "source": {
-          "titre": "Raphaël Glucksmann promet d'investir 200 milliards d'euros dans la transition écologique s'il est élu président",
-          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/raphael-glucksmann-promet-un-investissement-de-200-milliards-d-euros-dans-la-transition-ecologique-6373220",
-          "date": "2026-11-09"
-        }
-      },
-      {
-        "texte": "Augmenter les salaires des enseignants d’au moins 10 %, et jusqu’à 25 % en milieu de carrière.",
-        "theme": "education",
-        "source": {
-          "titre": "Présidentielle 2027 : Raphaël Glucksmann détaille son programme sur les services publics",
-          "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
-          "date": "2026-11-12"
-        }
-      },
-      {
-        "texte": "Élire l’Assemblée nationale à la proportionnelle.",
-        "theme": "institutions",
-        "source": {
-          "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
-          "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
-          "date": "2026-12-18"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://placepublique.eu",
-      "candidature": "https://lcp.fr/actualites/primaire-socialiste-vainqueur-des-le-1er-tour-raphael-glucksmann-sera-le-candidat-de-la",
-      "photo": "https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg",
-      "logo": "https://commons.wikimedia.org/wiki/File:Logo_Place_publique.svg"
-    },
-    "sitesCampagne": [
-      "place-publique.eu",
-      "placepublique.eu",
-      "glucks2027.fr"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": "/logos/glucksmann.png",
-    "logoCredit": "Logo de Place publique — Public domain (marque déposée) — Wikimedia Commons"
+  "sitesCampagne": [
+   "melenchon2027.fr",
+   "lafranceinsoumise.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": "/logos/melenchon.png",
+  "logoCredit": "Logo de La France insoumise — Public domain (marque déposée) — Wikimedia Commons"
+ },
+ {
+  "id": "glucksmann",
+  "dataGouv": "raphael-glucksmann",
+  "nom": "Raphaël Glucksmann",
+  "nomFamille": "Glucksmann",
+  "parti": "Place publique (primaire sociale-démocrate)",
+  "photo": "/photos/glucksmann.jpg",
+  "photoCredit": "European Union 2024 - Source : EP — European Parliament — Wikimedia Commons",
+  "bio": "Eurodéputé, cofondateur de Place publique. Vainqueur dès le premier tour de la primaire sociale-démocrate des 9 et 10 octobre 2026, devant Olivier Faure, Ségolène Royal, Emmanuel Maurel et Jérôme Guedj.",
+  "propositions": [
+   {
+    "texte": "Investir 200 milliards d’euros sur cinq ans dans la transition écologique.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Raphaël Glucksmann promet d'investir 200 milliards d'euros dans la transition écologique s'il est élu président",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/raphael-glucksmann-promet-un-investissement-de-200-milliards-d-euros-dans-la-transition-ecologique-6373220",
+     "date": "2026-11-09"
+    }
+   },
+   {
+    "texte": "Instaurer une contribution exceptionnelle de 5 % sur les patrimoines supérieurs à 100 millions d’euros.",
+    "theme": "economie",
+    "source": {
+     "titre": "Raphaël Glucksmann promet d'investir 200 milliards d'euros dans la transition écologique s'il est élu président",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/raphael-glucksmann-promet-un-investissement-de-200-milliards-d-euros-dans-la-transition-ecologique-6373220",
+     "date": "2026-11-09"
+    }
+   },
+   {
+    "texte": "Verser un chèque énergie de 500 euros à six millions de familles.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Raphaël Glucksmann promet d'investir 200 milliards d'euros dans la transition écologique s'il est élu président",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/raphael-glucksmann-promet-un-investissement-de-200-milliards-d-euros-dans-la-transition-ecologique-6373220",
+     "date": "2026-11-09"
+    }
+   },
+   {
+    "texte": "Augmenter les salaires des enseignants d’au moins 10 %, et jusqu’à 25 % en milieu de carrière.",
+    "theme": "education",
+    "source": {
+     "titre": "Présidentielle 2027 : Raphaël Glucksmann détaille son programme sur les services publics",
+     "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
+     "date": "2026-11-12"
+    }
+   },
+   {
+    "texte": "Élire l’Assemblée nationale à la proportionnelle.",
+    "theme": "institutions",
+    "source": {
+     "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+     "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+     "date": "2026-12-18"
+    }
+   },
+   {
+    "texte": "Organiser une convention citoyenne sur la politique vis-à-vis des drogues, notamment la question de la légalisation du cannabis",
+    "theme": "securite",
+    "source": {
+     "titre": "Place publique – Projet « Acte I » (p. 60)",
+     "url": "https://www.place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Déployer massivement la justice restaurative et les travaux d'intérêt général, avec formation des magistrats et des personnels pénitentiaires",
+    "theme": "securite",
+    "source": {
+     "titre": "Place publique – Projet « Acte I » (p. 61)",
+     "url": "https://www.place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Instaurer un service civique obligatoire de dix mois pour tous les jeunes Français",
+    "theme": "societe",
+    "source": {
+     "titre": "Le Figaro — Violences : Raphaël Glucksmann propose un service civique obligatoire de 10 mois",
+     "url": "https://www.lefigaro.fr/politique/violences-raphael-glucksmann-propose-un-service-civique-obligatoire-de-10-mois-20260602",
+     "date": "2026-06-02"
+    }
+   },
+   {
+    "texte": "Proposer aux partenaires de l'UE d'étendre la dissuasion nucléaire française aux autres pays de l'Union, la France gardant la décision d'emploi.",
+    "theme": "europe",
+    "source": {
+     "titre": "Place publique – Projet « Acte un », p. 11",
+     "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=11",
+     "date": "2026-10-15"
+    }
+   },
+   {
+    "texte": "Mettre en place rapidement un fonds européen de défense de 500 milliards d'euros financé par un emprunt commun.",
+    "theme": "europe",
+    "source": {
+     "titre": "Place publique – Projet « Acte un », p. 11",
+     "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=11",
+     "date": "2026-10-15"
+    }
+   },
+   {
+    "texte": "Proposer un million de pompes à chaleur à 1 euro par jour.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Raphaël Glucksmann – Livret « Révolution écologique, les 100 premiers jours » (PDF)",
+     "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+     "date": "2026-11-09"
+    }
+   },
+   {
+    "texte": "Mettre fin aux exonérations fiscales sur le carburant des vols intérieurs et augmenter la taxe sur les billets d'avion.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Raphaël Glucksmann – Livret « Révolution écologique, les 100 premiers jours » (PDF)",
+     "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+     "date": "2026-11-09"
+    }
+   },
+   {
+    "texte": "Créer un fonds national pour aider les collectivités à acquérir du foncier et y développer du logement abordable.",
+    "theme": "logement",
+    "source": {
+     "titre": "Place publique – Acte I, notre vision pour la France (chantier 31 « Plan Marshall pour le logement », p. 64)",
+     "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+     "date": "2026-10-15"
+    }
+   },
+   {
+    "texte": "Encadrer les loyers dans les zones en grande tension.",
+    "theme": "logement",
+    "source": {
+     "titre": "Place publique – Acte I, notre vision pour la France (chantier 31 « Plan Marshall pour le logement », p. 64)",
+     "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+     "date": "2026-10-15"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://placepublique.eu",
+   "candidature": "https://lcp.fr/actualites/primaire-socialiste-vainqueur-des-le-1er-tour-raphael-glucksmann-sera-le-candidat-de-la",
+   "photo": "https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg",
+   "logo": "https://commons.wikimedia.org/wiki/File:Logo_Place_publique.svg"
   },
-  {
-    "id": "roussel",
-    "dataGouv": "fabien-roussel",
-    "nom": "Fabien Roussel",
-    "nomFamille": "Roussel",
-    "parti": "Parti communiste français",
-    "photo": "/photos/roussel.jpg",
-    "photoCredit": "Zouhair NAKARA — CC BY-SA 4.0 — Wikimedia Commons",
-    "bio": "Secrétaire national du PCF et député du Nord, déjà candidat en 2022. Il a officialisé sa candidature le 6 septembre 2026, après un vote des militants qui l'a validée à 72 %.",
-    "propositions": [
-      {
-        "texte": "Porter le SMIC à 2 200 € brut par mois.",
-        "theme": "travail",
-        "source": {
-          "titre": "Nos propositions",
-          "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
-          "date": "2026-11-30"
-        }
-      },
-      {
-        "texte": "Rétablir la retraite à taux plein à 60 ans.",
-        "theme": "travail",
-        "source": {
-          "titre": "Nos propositions",
-          "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
-          "date": "2026-11-30"
-        }
-      },
-      {
-        "texte": "Doubler la production d’électricité stable et décarbonée d’ici 2050.",
-        "theme": "ecologie",
-        "source": {
-          "titre": "Nos propositions",
-          "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
-          "date": "2026-11-30"
-        }
-      },
-      {
-        "texte": "Faire prendre en charge 100 % des soins prescrits par la Sécurité sociale.",
-        "theme": "sante",
-        "source": {
-          "titre": "Nos propositions",
-          "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
-          "date": "2026-11-30"
-        }
-      },
-      {
-        "texte": "Recruter 90 000 enseignantes et enseignants.",
-        "theme": "education",
-        "source": {
-          "titre": "Nos propositions",
-          "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
-          "date": "2026-11-30"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://www.pcf.fr",
-      "candidature": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389",
-      "photo": "https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg",
-      "logo": "https://commons.wikimedia.org/wiki/File:Logo_%E2%80%93_Parti_communiste_fran%C3%A7ais_%282018%29.svg"
-    },
-    "sitesCampagne": [
-      "pcf.fr",
-      "fabienroussel2027.fr"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": "/logos/roussel.png",
-    "logoCredit": "Logo de Parti communiste français — Public domain (marque déposée) — Wikimedia Commons"
+  "sitesCampagne": [
+   "place-publique.eu",
+   "placepublique.eu",
+   "glucks2027.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": "/logos/glucksmann.png",
+  "logoCredit": "Logo de Place publique — Public domain (marque déposée) — Wikimedia Commons"
+ },
+ {
+  "id": "roussel",
+  "dataGouv": "fabien-roussel",
+  "nom": "Fabien Roussel",
+  "nomFamille": "Roussel",
+  "parti": "Parti communiste français",
+  "photo": "/photos/roussel.jpg",
+  "photoCredit": "Zouhair NAKARA — CC BY-SA 4.0 — Wikimedia Commons",
+  "bio": "Secrétaire national du PCF et député du Nord, déjà candidat en 2022. Il a officialisé sa candidature le 6 septembre 2026, après un vote des militants qui l'a validée à 72 %.",
+  "propositions": [
+   {
+    "texte": "Porter le SMIC à 2 200 € brut par mois.",
+    "theme": "travail",
+    "source": {
+     "titre": "Nos propositions",
+     "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+     "date": "2026-11-30"
+    }
+   },
+   {
+    "texte": "Rétablir la retraite à taux plein à 60 ans.",
+    "theme": "travail",
+    "source": {
+     "titre": "Nos propositions",
+     "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+     "date": "2026-11-30"
+    }
+   },
+   {
+    "texte": "Doubler la production d’électricité stable et décarbonée d’ici 2050.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Nos propositions",
+     "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+     "date": "2026-11-30"
+    }
+   },
+   {
+    "texte": "Faire prendre en charge 100 % des soins prescrits par la Sécurité sociale.",
+    "theme": "sante",
+    "source": {
+     "titre": "Nos propositions",
+     "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+     "date": "2026-11-30"
+    }
+   },
+   {
+    "texte": "Recruter 90 000 enseignantes et enseignants.",
+    "theme": "education",
+    "source": {
+     "titre": "Nos propositions",
+     "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+     "date": "2026-11-30"
+    }
+   },
+   {
+    "texte": "Ouvrir 100 000 emplois dans le cadre d'un plan de développement de l'hôpital public.",
+    "theme": "sante",
+    "source": {
+     "titre": "Fabien Roussel 2027 – Recrutement de 100 000 personnels de santé",
+     "url": "https://www.fabienroussel2027.fr/pages/4GXIWJ1tKQath0yOFZVBtj/recrutement-de-100-000-personnels-de-sante",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Rétablir la police de proximité, supprimée en 2003",
+    "theme": "securite",
+    "source": {
+     "titre": "Fabien Roussel 2027 – Nos propositions",
+     "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Contraindre les entreprises à payer les femmes autant que les hommes en un an",
+    "theme": "societe",
+    "source": {
+     "titre": "Égalité professionnelle femmes-hommes — Site de campagne de Fabien Roussel",
+     "url": "https://fabienroussel2027.fr/pages/4fJ0O6i62ca35JNkayAoXD/egalite-professionnelle-femmes-hommes",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Sanctuariser les budgets et l'indépendance de l'audiovisuel public (France Télévisions, Radio France)",
+    "theme": "societe",
+    "source": {
+     "titre": "Défendre l'audiovisuel public : sanctuariser les budgets et l'indépendance des médias publics — Site de campagne de Fabien Roussel",
+     "url": "https://fabienroussel2027.fr/pages/XRvM6DhVKLRek6jmxHS0n/defendre-l-audiovisuel-public-sanctuariser-les-budgets-et-l-independance-des-medias-publics",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Sortir immédiatement de l'OTAN, première étape vers sa dissolution, et bâtir un espace de sécurité collective européen de l'Atlantique à l'Oural.",
+    "theme": "europe",
+    "source": {
+     "titre": "CommunisteS spécial 40e Congrès à Lille (volume 2), p. 30",
+     "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf#page=30",
+     "date": "2026-07-15"
+    }
+   },
+   {
+    "texte": "Rediriger la création monétaire de la BCE vers un fonds européen de développement économique, social et écologique.",
+    "theme": "europe",
+    "source": {
+     "titre": "CommunisteS spécial 40e Congrès à Lille (volume 2), p. 30",
+     "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf#page=30",
+     "date": "2026-07-15"
+    }
+   },
+   {
+    "texte": "Nationaliser TotalEnergies pour former, avec EDF et Engie, un grand pôle public de l'énergie.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Fabien Roussel 2027 – Nationalisation de TotalEnergies",
+     "url": "https://www.fabienroussel2027.fr/pages/JgoLaLrCL6n086RbfUetD/nationalisation-de-totalenergies",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Vendre un million de véhicules électriques populaires produits en France, à moins de 10 000 euros ou de 100 euros par mois.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Fabien Roussel 2027 – Nos propositions",
+     "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Remettre un million de logements inoccupés sur le marché des résidences principales.",
+    "theme": "logement",
+    "source": {
+     "titre": "Site de campagne de Fabien Roussel – Remettre 1 million de logements inoccupés sur le marché et produire 2 millions de logements en 5 ans",
+     "url": "https://www.fabienroussel2027.fr/pages/3p7Axd7jSoaeJVDVY72OdW/remettre-1-million-de-logements-inoccupes-sur-le-marche-des-residences-principales-et-produire-2-millions-de-logements-en-5-ans",
+     "date": "2026-11-20"
+    }
+   },
+   {
+    "texte": "Produire 200 000 logements sociaux par an, grâce au retour de 15 milliards d'euros par an d'aides de l'État à la construction.",
+    "theme": "logement",
+    "source": {
+     "titre": "Site de campagne de Fabien Roussel – Remettre 1 million de logements inoccupés sur le marché et produire 2 millions de logements en 5 ans",
+     "url": "https://www.fabienroussel2027.fr/pages/3p7Axd7jSoaeJVDVY72OdW/remettre-1-million-de-logements-inoccupes-sur-le-marche-des-residences-principales-et-produire-2-millions-de-logements-en-5-ans",
+     "date": "2026-11-20"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://www.pcf.fr",
+   "candidature": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389",
+   "photo": "https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg",
+   "logo": "https://commons.wikimedia.org/wiki/File:Logo_%E2%80%93_Parti_communiste_fran%C3%A7ais_%282018%29.svg"
   },
-  {
-    "id": "attal",
-    "dataGouv": "gabriel-attal",
-    "nom": "Gabriel Attal",
-    "nomFamille": "Attal",
-    "parti": "Renaissance",
-    "photo": "/photos/attal.jpg",
-    "photoCredit": "Ismail Aissoub — CC BY 4.0 — Wikimedia Commons",
-    "bio": "Ancien Premier ministre. A officialisé sa candidature le 22 mai 2026 autour de priorités liées à l'école, aux salaires, aux frontières et à l'intelligence artificielle. Il partage l'espace central avec Édouard Philippe (Horizons).",
-    "propositions": [
-      {
-        "texte": "Supprimer la CSG sur les 3 000 premiers euros bruts de chaque salaire.",
-        "theme": "economie",
-        "source": {
-          "titre": "Le plan de Gabriel Attal pour les salaires",
-          "url": "https://attalpresident.fr/actualites/gabriel-attal-plan-salaires-travail",
-          "date": "2026-12-14"
-        }
-      },
-      {
-        "texte": "Remplacer toutes les absences de professeurs grâce à une permanence dans chaque établissement.",
-        "theme": "education",
-        "source": {
-          "titre": "Lettre à la communauté éducative, par Anne Genetet",
-          "url": "https://attalpresident.fr/actualites/anne-genetet-lettre-communaute-educative",
-          "date": "2026-12-23"
-        }
-      },
-      {
-        "texte": "Faire voter par le Parlement des quotas d’immigration fondés sur les besoins identifiés par les partenaires sociaux.",
-        "theme": "immigration",
-        "source": {
-          "titre": "Sur LCI, Gabriel Attal défend sa vision pour la France",
-          "url": "https://attalpresident.fr/actualites/sur-lci-gabriel-attal-appelle-au-rassemblement-et-defend-sa-vision-pour-la-france",
-          "date": "2026-11-28"
-        }
-      },
-      {
-        "texte": "Investir 200 milliards d’euros dans l’IA d’ici 2040, à parts égales entre public et privé.",
-        "theme": "economie",
-        "source": {
-          "titre": "L’intelligence artificielle au service des Français selon Gabriel Attal",
-          "url": "https://attalpresident.fr/actualites/gabriel-attal-intelligence-artificielle-service-francais",
-          "date": "2026-12-19"
-        }
-      },
-      {
-        "texte": "Réaliser 150 milliards d’euros d’économies publiques sur le quinquennat.",
-        "theme": "economie",
-        "source": {
-          "titre": "Gabriel Attal dans le Financial Times",
-          "url": "https://attalpresident.fr/actualites/gabriel-attal-financial-times-fracture-generations",
-          "date": "2026-12-19"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://www.parti-renaissance.fr",
-      "candidature": "https://lcp.fr/actualites/presidentielle-2027-gabriel-attal-officialise-sa-candidature-436721",
-      "photo": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_%28close_crop%29.jpg",
-      "logo": "https://commons.wikimedia.org/wiki/File:Renaissance-logotype-officiel.svg"
-    },
-    "sitesCampagne": [
-      "attalpresident.fr",
-      "attal.app",
-      "parti-renaissance.fr",
-      "parti.re"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": "/logos/attal.png",
-    "logoCredit": "Logo de Renaissance — CC BY-SA 4.0 (marque déposée) — Wikimedia Commons"
+  "sitesCampagne": [
+   "pcf.fr",
+   "fabienroussel2027.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": "/logos/roussel.png",
+  "logoCredit": "Logo de Parti communiste français — Public domain (marque déposée) — Wikimedia Commons"
+ },
+ {
+  "id": "attal",
+  "dataGouv": "gabriel-attal",
+  "nom": "Gabriel Attal",
+  "nomFamille": "Attal",
+  "parti": "Renaissance",
+  "photo": "/photos/attal.jpg",
+  "photoCredit": "Ismail Aissoub — CC BY 4.0 — Wikimedia Commons",
+  "bio": "Ancien Premier ministre. A officialisé sa candidature le 22 mai 2026 autour de priorités liées à l'école, aux salaires, aux frontières et à l'intelligence artificielle. Il partage l'espace central avec Édouard Philippe (Horizons).",
+  "propositions": [
+   {
+    "texte": "Supprimer la CSG sur les 3 000 premiers euros bruts de chaque salaire.",
+    "theme": "economie",
+    "source": {
+     "titre": "Le plan de Gabriel Attal pour les salaires",
+     "url": "https://attalpresident.fr/actualites/gabriel-attal-plan-salaires-travail",
+     "date": "2026-12-14"
+    }
+   },
+   {
+    "texte": "Remplacer toutes les absences de professeurs grâce à une permanence dans chaque établissement.",
+    "theme": "education",
+    "source": {
+     "titre": "Lettre à la communauté éducative, par Anne Genetet",
+     "url": "https://attalpresident.fr/actualites/anne-genetet-lettre-communaute-educative",
+     "date": "2026-12-23"
+    }
+   },
+   {
+    "texte": "Faire voter par le Parlement des quotas d’immigration fondés sur les besoins identifiés par les partenaires sociaux.",
+    "theme": "immigration",
+    "source": {
+     "titre": "Sur LCI, Gabriel Attal défend sa vision pour la France",
+     "url": "https://attalpresident.fr/actualites/sur-lci-gabriel-attal-appelle-au-rassemblement-et-defend-sa-vision-pour-la-france",
+     "date": "2026-11-28"
+    }
+   },
+   {
+    "texte": "Investir 200 milliards d’euros dans l’IA d’ici 2040, à parts égales entre public et privé.",
+    "theme": "economie",
+    "source": {
+     "titre": "L’intelligence artificielle au service des Français selon Gabriel Attal",
+     "url": "https://attalpresident.fr/actualites/gabriel-attal-intelligence-artificielle-service-francais",
+     "date": "2026-12-19"
+    }
+   },
+   {
+    "texte": "Réaliser 150 milliards d’euros d’économies publiques sur le quinquennat.",
+    "theme": "economie",
+    "source": {
+     "titre": "Gabriel Attal dans le Financial Times",
+     "url": "https://attalpresident.fr/actualites/gabriel-attal-financial-times-fracture-generations",
+     "date": "2026-12-19"
+    }
+   },
+   {
+    "texte": "Recruter plus de 20 000 assistants médicaux pour décharger les médecins des tâches administratives.",
+    "theme": "sante",
+    "source": {
+     "titre": "Gabriel Attal – Programme (PDF), p. 48",
+     "url": "https://doc.attal.app/programme.pdf",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Rendre obligatoire la vaccination contre les papillomavirus de 11 à 14 ans.",
+    "theme": "sante",
+    "source": {
+     "titre": "Gabriel Attal – Programme (PDF), p. 49",
+     "url": "https://doc.attal.app/programme.pdf",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Voter une loi d'urgence pour construire des prisons et des centres de rétention, avec classement en opération d'intérêt national",
+    "theme": "securite",
+    "source": {
+     "titre": "Gabriel Attal 2027 – Construire prisons et centres de rétention par une loi d'urgence",
+     "url": "https://attalpresident.fr/programme/mesures/prisons-operation-interet-national",
+     "date": "2026-08-02"
+    }
+   },
+   {
+    "texte": "Supprimer les remises de peine et les aménagements de peine pour les multirécidivistes",
+    "theme": "securite",
+    "source": {
+     "titre": "Gabriel Attal 2027 – Supprimer les remises de peine et les aménagements des multirécidivistes",
+     "url": "https://attalpresident.fr/programme/mesures/supprimer-juge-application-peines",
+     "date": "2026-08-02"
+    }
+   },
+   {
+    "texte": "Un mois de service civique obligatoire avant 25 ans pour chaque jeune",
+    "theme": "societe",
+    "source": {
+     "titre": "Service civique obligatoire avant 25 ans — Gabriel Attal 2027",
+     "url": "https://www.attalpresident.fr/programme/mesures/mois-engagement-civique-jeunes",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Soumettre à référendum l'interdiction des réseaux sociaux avant quinze ans",
+    "theme": "societe",
+    "source": {
+     "titre": "Réseaux sociaux interdits avant 15 ans — Gabriel Attal 2027",
+     "url": "https://www.attalpresident.fr/programme/mesures/reseaux-sociaux-moins-de-quinze-ans",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Bâtir les États-Unis d'Europe : une économie unique avec un noyau dur de pays volontaires, un budget commun et un président élu au suffrage universel.",
+    "theme": "europe",
+    "source": {
+     "titre": "Gabriel Attal 2027 – Bâtir les États-Unis d'Europe",
+     "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+     "date": "2026-09-17"
+    }
+   },
+   {
+    "texte": "Développer avec les industriels une voiture électrique française vendue autour de 10 000 euros.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Gabriel Attal – Voiture électrique, carburants",
+     "url": "https://attalpresident.fr/actualites/gabriel-attal-voiture-electrique-carburants",
+     "date": "2026-12-25"
+    }
+   },
+   {
+    "texte": "Confirmer la commande des 14 réacteurs EPR2 et accélérer leur production.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Gabriel Attal – Programme (PDF, p. 39)",
+     "url": "https://doc.attal.app/programme.pdf",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Créer une Banque nationale pour le logement : l'État achète une partie du logement avec l'acquéreur pour réduire ses mensualités.",
+    "theme": "logement",
+    "source": {
+     "titre": "Gabriel Attal – Programme présidentiel 2027 (p. 56, « Le logement »)",
+     "url": "https://doc.attal.app/programme.pdf",
+     "date": "2026-12-10"
+    }
+   },
+   {
+    "texte": "Étendre la garantie Visale pour que l'État se porte caution de tous les locataires.",
+    "theme": "logement",
+    "source": {
+     "titre": "Gabriel Attal – Programme présidentiel 2027 (p. 56, « Le logement »)",
+     "url": "https://doc.attal.app/programme.pdf",
+     "date": "2026-12-10"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://www.parti-renaissance.fr",
+   "candidature": "https://lcp.fr/actualites/presidentielle-2027-gabriel-attal-officialise-sa-candidature-436721",
+   "photo": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_%28close_crop%29.jpg",
+   "logo": "https://commons.wikimedia.org/wiki/File:Renaissance-logotype-officiel.svg"
   },
-  {
-    "id": "philippe",
-    "dataGouv": "edouard-philippe",
-    "nom": "Édouard Philippe",
-    "nomFamille": "Philippe",
-    "parti": "Horizons",
-    "photo": "/photos/philippe.jpg",
-    "photoCredit": "Wasasaq8 — CC0 — Wikimedia Commons",
-    "bio": "Ancien Premier ministre et président de Horizons. Candidat déclaré dès septembre 2024, il veut s'attaquer aux « quatre ou cinq grands blocages » du pays. Il est en concurrence avec Gabriel Attal pour représenter le centre.",
-    "propositions": [
-      {
-        "texte": "Réformer les retraites : âge légal de départ à 65 ans et 45 années de cotisations.",
-        "theme": "travail",
-        "source": {
-          "titre": "Le pari de la vérité : le livre-programme d’Édouard Philippe",
-          "url": "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir",
-          "date": "2026-12-09"
-        }
-      },
-      {
-        "texte": "Ouvrir le temps de travail à la négociation collective.",
-        "theme": "travail",
-        "source": {
-          "titre": "Le pari de la vérité : le livre-programme d’Édouard Philippe",
-          "url": "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir",
-          "date": "2026-12-09"
-        }
-      },
-      {
-        "texte": "Réduire de 250 000 le nombre de postes de fonctionnaires pendant le quinquennat.",
-        "theme": "economie",
-        "source": {
-          "titre": "Edouard Philippe présente son projet",
-          "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
-          "date": "2026-11-18"
-        }
-      },
-      {
-        "texte": "Réduire le nombre d’élèves par classe en maternelle et en primaire.",
-        "theme": "education",
-        "source": {
-          "titre": "Edouard Philippe présente son projet",
-          "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
-          "date": "2026-11-18"
-        }
-      },
-      {
-        "texte": "Instaurer un moratoire sur le regroupement familial.",
-        "theme": "immigration",
-        "source": {
-          "titre": "Édouard Philippe présente le volume 1 de son programme",
-          "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa",
-          "date": "2026-11-18"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://www.horizonsleparti.fr",
-      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373",
-      "photo": "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_3x4_crop.jpg",
-      "logo": "https://commons.wikimedia.org/wiki/File:Logo_Parti_Politique_Horizons_-_2021.svg"
-    },
-    "sitesCampagne": [
-      "edouardphilippe.fr",
-      "horizonsleparti.fr"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": "/logos/philippe.png",
-    "logoCredit": "Logo de Horizons — Public domain (marque déposée) — Wikimedia Commons"
+  "sitesCampagne": [
+   "attalpresident.fr",
+   "attal.app",
+   "parti-renaissance.fr",
+   "parti.re"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": "/logos/attal.png",
+  "logoCredit": "Logo de Renaissance — CC BY-SA 4.0 (marque déposée) — Wikimedia Commons"
+ },
+ {
+  "id": "philippe",
+  "dataGouv": "edouard-philippe",
+  "nom": "Édouard Philippe",
+  "nomFamille": "Philippe",
+  "parti": "Horizons",
+  "photo": "/photos/philippe.jpg",
+  "photoCredit": "Wasasaq8 — CC0 — Wikimedia Commons",
+  "bio": "Ancien Premier ministre et président de Horizons. Candidat déclaré dès septembre 2024, il veut s'attaquer aux « quatre ou cinq grands blocages » du pays. Il est en concurrence avec Gabriel Attal pour représenter le centre.",
+  "propositions": [
+   {
+    "texte": "Réformer les retraites : âge légal de départ à 65 ans et 45 années de cotisations.",
+    "theme": "travail",
+    "source": {
+     "titre": "Le pari de la vérité : le livre-programme d’Édouard Philippe",
+     "url": "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir",
+     "date": "2026-12-09"
+    }
+   },
+   {
+    "texte": "Ouvrir le temps de travail à la négociation collective.",
+    "theme": "travail",
+    "source": {
+     "titre": "Le pari de la vérité : le livre-programme d’Édouard Philippe",
+     "url": "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir",
+     "date": "2026-12-09"
+    }
+   },
+   {
+    "texte": "Réduire de 250 000 le nombre de postes de fonctionnaires pendant le quinquennat.",
+    "theme": "economie",
+    "source": {
+     "titre": "Edouard Philippe présente son projet",
+     "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+     "date": "2026-11-18"
+    }
+   },
+   {
+    "texte": "Réduire le nombre d’élèves par classe en maternelle et en primaire.",
+    "theme": "education",
+    "source": {
+     "titre": "Edouard Philippe présente son projet",
+     "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+     "date": "2026-11-18"
+    }
+   },
+   {
+    "texte": "Instaurer un moratoire sur le regroupement familial.",
+    "theme": "immigration",
+    "source": {
+     "titre": "Édouard Philippe présente le volume 1 de son programme",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa",
+     "date": "2026-11-18"
+    }
+   },
+   {
+    "texte": "Obligation de solidarité : chaque médecin consacre au moins une semaine par an à des consultations ou gardes dans les zones qui manquent de soignants.",
+    "theme": "sante",
+    "source": {
+     "titre": "Édouard Philippe – Programme : santé",
+     "url": "https://www.edouardphilippe.fr/programme/sante",
+     "date": "2026-11-30"
+    }
+   },
+   {
+    "texte": "Former 14 000 médecins par an pendant le quinquennat.",
+    "theme": "sante",
+    "source": {
+     "titre": "Édouard Philippe – Programme : santé",
+     "url": "https://www.edouardphilippe.fr/programme/sante",
+     "date": "2026-11-30"
+    }
+   },
+   {
+    "texte": "Créer un « état d'urgence narco » : moyens juridiques d'exception, limités dans le temps et dans l'espace, dans les zones les plus touchées par le narcotrafic",
+    "theme": "securite",
+    "source": {
+     "titre": "Édouard Philippe – Programme : Sécurité",
+     "url": "https://www.edouardphilippe.fr/programme/securite",
+     "date": "2026-11-18"
+    }
+   },
+   {
+    "texte": "Rétablir les peines planchers, en particulier pour les atteintes aux policiers, gendarmes, pompiers et professeurs",
+    "theme": "securite",
+    "source": {
+     "titre": "Édouard Philippe – Programme : Sécurité",
+     "url": "https://www.edouardphilippe.fr/programme/securite",
+     "date": "2026-11-18"
+    }
+   },
+   {
+    "texte": "Rétablir un service national obligatoire et universel, avec une option militaire et plusieurs options civiles",
+    "theme": "societe",
+    "source": {
+     "titre": "Programme d'Édouard Philippe — Défense",
+     "url": "https://www.edouardphilippe.fr/programme/defense",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Réécrire la loi d'interdiction des réseaux sociaux aux moins de 15 ans avec un groupe de parlementaires et de juristes",
+    "theme": "societe",
+    "source": {
+     "titre": "Programme d'Édouard Philippe — Protection de l'enfance",
+     "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Obtenir que les pays de l'UE consacrent au moins 1 % de leur richesse nationale à des armements fabriqués en Europe (préférence européenne).",
+    "theme": "europe",
+    "source": {
+     "titre": "Édouard Philippe – Programme, Défense (mise à jour du 18 novembre 2026)",
+     "url": "https://www.edouardphilippe.fr/programme/defense",
+     "date": "2026-11-18"
+    }
+   },
+   {
+    "texte": "Instaurer un moratoire sur l'interdiction de location des passoires thermiques durant le quinquennat.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "France 24 / AFP – Édouard Philippe veut mettre en pause l'interdiction de location des passoires thermiques",
+     "url": "https://www.france24.com/fr/info-en-continu/20261119-%C3%A9douard-philippe-veut-mettre-en-pause-l-interdiction-de-location-des-passoires-thermiques",
+     "date": "2026-11-19"
+    }
+   },
+   {
+    "texte": "Renoncer aux deux prochains paliers de la norme environnementale de construction RE2020.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "France 24 / AFP – Édouard Philippe veut mettre en pause l'interdiction de location des passoires thermiques",
+     "url": "https://www.france24.com/fr/info-en-continu/20261119-%C3%A9douard-philippe-veut-mettre-en-pause-l-interdiction-de-location-des-passoires-thermiques",
+     "date": "2026-11-19"
+    }
+   },
+   {
+    "texte": "Supprimer les « frais de notaire » pour le premier achat d'un logement par les moins de 35 ans.",
+    "theme": "logement",
+    "source": {
+     "titre": "Édouard Philippe – Programme : Logement (propositions phares)",
+     "url": "https://www.edouardphilippe.fr/programme/logement",
+     "date": "2026-11-20"
+    }
+   },
+   {
+    "texte": "Instaurer un moratoire de cinq ans sur les normes relatives à la construction et à l'habitation des logements.",
+    "theme": "logement",
+    "source": {
+     "titre": "Édouard Philippe – Programme : Logement (propositions phares)",
+     "url": "https://www.edouardphilippe.fr/programme/logement",
+     "date": "2026-11-20"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://www.horizonsleparti.fr",
+   "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373",
+   "photo": "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_3x4_crop.jpg",
+   "logo": "https://commons.wikimedia.org/wiki/File:Logo_Parti_Politique_Horizons_-_2021.svg"
   },
-  {
-    "id": "retailleau",
-    "dataGouv": "bruno-retailleau",
-    "nom": "Bruno Retailleau",
-    "nomFamille": "Retailleau",
-    "parti": "Les Républicains",
-    "photo": "/photos/retailleau.jpg",
-    "photoCredit": "Anthonymontardyfr — CC BY 4.0 — Wikimedia Commons",
-    "bio": "Sénateur de la Vendée, président de LR et ancien ministre de l'Intérieur. Désigné candidat par les adhérents LR à la mi-avril 2026. Sa candidature a suscité deux dissidences à droite : David Lisnard et Xavier Bertrand.",
-    "propositions": [
-      {
-        "texte": "Baisser les cotisations de 30 milliards d’euros par an.",
-        "theme": "economie",
-        "source": {
-          "titre": "Rendre 500 euros par an à tous les salariés",
-          "url": "https://www.avecretailleau.fr/projet/mesure/rendre-30-milliards-d-euros-aux-salaries-et-aux-entreprises",
-          "date": "2026-09-24"
-        }
-      },
-      {
-        "texte": "Ne pas remplacer 400 000 départs en retraite sur le quinquennat, sans licenciement.",
-        "theme": "economie",
-        "source": {
-          "titre": "Fonctionnement de l’État",
-          "url": "https://www.avecretailleau.fr/projet/mesure/faire-mieux-le-fonctionnement-de-l-etat-revu-ses-agences",
-          "date": "2026-11-12"
-        }
-      },
-      {
-        "texte": "Départ possible dès 63 ans ; taux plein garanti à 65 ans, quels que soient les trimestres ; ces âges évolueront avec l’espérance de vie.",
-        "theme": "travail",
-        "source": {
-          "titre": "Retraites : départ dès 63 ans et taux plein à 65 ans",
-          "url": "https://www.avecretailleau.fr/projet/mesure/d",
-          "date": "2026-10-15"
-        }
-      },
-      {
-        "texte": "Créer 1 000 établissements publics autonomes d’ici à 2032.",
-        "theme": "education",
-        "source": {
-          "titre": "Créer mille écoles autonomes dans l’école publique",
-          "url": "https://www.avecretailleau.fr/projet/mesure/reconstruire-la-formation-et-le-recrutement-des-maitres",
-          "date": "2026-09-24"
-        }
-      },
-      {
-        "texte": "Supprimer le droit du sol sous toutes ses formes.",
-        "theme": "immigration",
-        "source": {
-          "titre": "Supprimer le droit du sol",
-          "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
-          "date": "2026-11-30"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://republicains.fr",
-      "candidature": "https://lcp.fr/actualites/presidentielle-bruno-retailleau-choisi-comme-candidat-officiel-des-republicains-435440",
-      "photo": "https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_%28cropped%29.jpg",
-      "logo": "https://commons.wikimedia.org/wiki/File:Les_R%C3%A9publicains_-_logo_%28France%2C_2023%29.svg"
-    },
-    "sitesCampagne": [
-      "avecretailleau.fr",
-      "republicains.fr"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": "/logos/retailleau.png",
-    "logoCredit": "Logo de Les Républicains — Public domain (marque déposée) — Wikimedia Commons"
+  "sitesCampagne": [
+   "edouardphilippe.fr",
+   "horizonsleparti.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": "/logos/philippe.png",
+  "logoCredit": "Logo de Horizons — Public domain (marque déposée) — Wikimedia Commons"
+ },
+ {
+  "id": "retailleau",
+  "dataGouv": "bruno-retailleau",
+  "nom": "Bruno Retailleau",
+  "nomFamille": "Retailleau",
+  "parti": "Les Républicains",
+  "photo": "/photos/retailleau.jpg",
+  "photoCredit": "Anthonymontardyfr — CC BY 4.0 — Wikimedia Commons",
+  "bio": "Sénateur de la Vendée, président de LR et ancien ministre de l'Intérieur. Désigné candidat par les adhérents LR à la mi-avril 2026. Sa candidature a suscité deux dissidences à droite : David Lisnard et Xavier Bertrand.",
+  "propositions": [
+   {
+    "texte": "Baisser les cotisations de 30 milliards d’euros par an.",
+    "theme": "economie",
+    "source": {
+     "titre": "Rendre 500 euros par an à tous les salariés",
+     "url": "https://www.avecretailleau.fr/projet/mesure/rendre-30-milliards-d-euros-aux-salaries-et-aux-entreprises",
+     "date": "2026-09-24"
+    }
+   },
+   {
+    "texte": "Ne pas remplacer 400 000 départs en retraite sur le quinquennat, sans licenciement.",
+    "theme": "economie",
+    "source": {
+     "titre": "Fonctionnement de l’État",
+     "url": "https://www.avecretailleau.fr/projet/mesure/faire-mieux-le-fonctionnement-de-l-etat-revu-ses-agences",
+     "date": "2026-11-12"
+    }
+   },
+   {
+    "texte": "Départ possible dès 63 ans ; taux plein garanti à 65 ans, quels que soient les trimestres ; ces âges évolueront avec l’espérance de vie.",
+    "theme": "travail",
+    "source": {
+     "titre": "Retraites : départ dès 63 ans et taux plein à 65 ans",
+     "url": "https://www.avecretailleau.fr/projet/mesure/d",
+     "date": "2026-10-15"
+    }
+   },
+   {
+    "texte": "Créer 1 000 établissements publics autonomes d’ici à 2032.",
+    "theme": "education",
+    "source": {
+     "titre": "Créer mille écoles autonomes dans l’école publique",
+     "url": "https://www.avecretailleau.fr/projet/mesure/reconstruire-la-formation-et-le-recrutement-des-maitres",
+     "date": "2026-09-24"
+    }
+   },
+   {
+    "texte": "Supprimer le droit du sol sous toutes ses formes.",
+    "theme": "immigration",
+    "source": {
+     "titre": "Supprimer le droit du sol",
+     "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
+     "date": "2026-11-30"
+    }
+   },
+   {
+    "texte": "Inscrire le droit à la sécurité dans la Constitution, à égalité avec les libertés fondamentales",
+    "theme": "securite",
+    "source": {
+     "titre": "Avec Retailleau – Inscrire le droit à la sécurité dans la Constitution",
+     "url": "https://www.avecretailleau.fr/projet/mesure/inscrire-le-droit-a-la-securite-dans-la-constitution",
+     "date": "2026-09-24"
+    }
+   },
+   {
+    "texte": "Abaisser la majorité pénale à quinze ans",
+    "theme": "securite",
+    "source": {
+     "titre": "Avec Retailleau – Inscrire le droit à la sécurité dans la Constitution",
+     "url": "https://www.avecretailleau.fr/projet/mesure/inscrire-le-droit-a-la-securite-dans-la-constitution",
+     "date": "2026-09-24"
+    }
+   },
+   {
+    "texte": "Un moratoire sur les lois sociétales : ne pas revenir sur ce qui a été voté",
+    "theme": "societe",
+    "source": {
+     "titre": "franceinfo — Présidentielle 2027 : en cas d'élection, Bruno Retailleau promet « un moratoire » sur les lois sociétales",
+     "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-en-cas-d-election-bruno-retailleau-promet-un-moratoire-sur-les-lois-societales_7906910.html",
+     "date": "2026-03-31"
+    }
+   },
+   {
+    "texte": "Réunir l'audiovisuel public dans un seul pôle, au sein d'une holding France Médias",
+    "theme": "societe",
+    "source": {
+     "titre": "Écran total — Le candidat LR à la présidentielle envisage toujours de réunir l'audiovisuel public dans une unique holding",
+     "url": "https://ecran-total.fr/2026/10/13/le-candidat-lr-a-la-presidentielle-envisage-toujours-de-reunir-laudiovisuel-public-dans-une-unique-holding/",
+     "date": "2026-10-13"
+    }
+   },
+   {
+    "texte": "Interdire d'appliquer les règles et jurisprudences de l'UE contraires à la Constitution ou hors des compétences reconnues à l'Union par les traités.",
+    "theme": "europe",
+    "source": {
+     "titre": "Avec Retailleau – Mesure : écarter le droit européen lorsqu'il excède ses compétences",
+     "url": "https://www.avecretailleau.fr/projet/mesure/investir-toutes-les-autorites-publiques-francaises-du",
+     "date": "2026-09-22"
+    }
+   },
+   {
+    "texte": "Prolonger les centrales nucléaires jusqu'à 80 ans.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Avec Retailleau – Prolonger les centrales nucléaires jusqu'à 80 ans",
+     "url": "https://avecretailleau.fr/projet/mesure/prolonger-les-centrales-nucleaires-jusqu-a-80-ans",
+     "date": "2026-09-22"
+    }
+   },
+   {
+    "texte": "Ne plus accorder d'aide publique aux nouveaux projets éoliens et solaires.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Avec Retailleau – Cesser de subventionner les éoliennes qui font monter la facture (mesure 85)",
+     "url": "https://avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les",
+     "date": "2026-09-22"
+    }
+   },
+   {
+    "texte": "Mettre fin aux quotas SRU et fixer les objectifs de logements sociaux par contrats territoriaux, selon les besoins locaux.",
+    "theme": "logement",
+    "source": {
+     "titre": "Bruno Retailleau 2027 – Mesure 70 : Mettre fin aux quotas SRU, construire des logements sociaux selon les besoins locaux",
+     "url": "https://www.avecretailleau.fr/projet/mesure/construire-des-logements-sociaux-selon-les-besoins-locaux",
+     "date": "2026-09-01"
+    }
+   },
+   {
+    "texte": "Verser aux communes 9 000 euros de TVA pour chaque logement neuf construit.",
+    "theme": "logement",
+    "source": {
+     "titre": "Bruno Retailleau 2027 – Verser 9 000 euros aux communes par logement neuf construit",
+     "url": "https://www.avecretailleau.fr/projet/mesure/verser-9-000-euros-aux-communes-par-logement-neuf-construit",
+     "date": "2026-09-01"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://republicains.fr",
+   "candidature": "https://lcp.fr/actualites/presidentielle-bruno-retailleau-choisi-comme-candidat-officiel-des-republicains-435440",
+   "photo": "https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_%28cropped%29.jpg",
+   "logo": "https://commons.wikimedia.org/wiki/File:Les_R%C3%A9publicains_-_logo_%28France%2C_2023%29.svg"
   },
-  {
-    "id": "lisnard",
-    "dataGouv": "david-lisnard",
-    "nom": "David Lisnard",
-    "nomFamille": "Lisnard",
-    "parti": "Nouvelle Énergie",
-    "photo": "/photos/lisnard.jpg",
-    "photoCredit": "Grégor Sauvagère — CC BY-SA 4.0 — Wikimedia Commons",
-    "bio": "Maire de Cannes. A quitté LR fin mars 2026 et annoncé sa candidature avec son parti Nouvelle Énergie, sur une ligne libérale. Il figure dans le trio de tête de plusieurs sondages de décembre 2026.",
-    "propositions": [
-      {
-        "texte": "Baisser de trois points la CSG des actifs, pour augmenter le salaire net de chaque actif.",
-        "theme": "economie",
-        "source": {
-          "titre": "Présidentielle 2027 : retraites, immigration, santé… Que propose David Lisnard ?",
-          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
-          "date": "2026-12-14"
-        }
-      },
-      {
-        "texte": "Ajouter un étage de capitalisation obligatoire et individuel aux retraites, en conservant un socle de répartition.",
-        "theme": "travail",
-        "source": {
-          "titre": "Lors de son meeting, David Lisnard prône le système de retraite par capitalisation",
-          "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-nous-allons-batir-un-nouveau-modele-dans-son-meeting-david-lisnard-prone-le-systeme-de-retraite-par-capitalisation-2481694.html",
-          "date": "2026-12-13"
-        }
-      },
-      {
-        "texte": "Instaurer progressivement un crédit scolarité : financement public équivalent, que la famille choisisse l’école publique ou privée.",
-        "theme": "education",
-        "source": {
-          "titre": "Quel candidat à la présidentielle 2027 propose le crédit scolarité ?",
-          "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-le-credit-scolarite/",
-          "date": "2026-12-11"
-        }
-      },
-      {
-        "texte": "Diviser par huit la délivrance de titres de séjour.",
-        "theme": "immigration",
-        "source": {
-          "titre": "Que propose David Lisnard sur l’immigration ?",
-          "url": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-sur-l-immigration/",
-          "date": "2026-11-27"
-        }
-      },
-      {
-        "texte": "Construire 20 000 places de prison, par délégation de service public et en faisant payer les détenus.",
-        "theme": "securite",
-        "source": {
-          "titre": "Quel candidat à la présidentielle 2027 propose de construire des places de prison ?",
-          "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/",
-          "date": "2026-11-27"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://www.unenouvelleenergie.fr",
-      "candidature": "https://lcp.fr/actualites/je-suis-candidat-david-lisnard-quitte-lr-et-relance-le-debat-sur-une-primaire-a-droite",
-      "photo": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg",
-      "logo": "https://commons.wikimedia.org/wiki/File:Nouvelle_Energie.png"
-    },
-    "sitesCampagne": [
-      "unenouvelleenergie.fr",
-      "ambitionfrance.org"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": "/logos/lisnard.png",
-    "logoCredit": "Logo de Nouvelle Énergie — CC BY-SA 4.0 (marque déposée) — Wikimedia Commons"
+  "sitesCampagne": [
+   "avecretailleau.fr",
+   "republicains.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": "/logos/retailleau.png",
+  "logoCredit": "Logo de Les Républicains — Public domain (marque déposée) — Wikimedia Commons"
+ },
+ {
+  "id": "lisnard",
+  "dataGouv": "david-lisnard",
+  "nom": "David Lisnard",
+  "nomFamille": "Lisnard",
+  "parti": "Nouvelle Énergie",
+  "photo": "/photos/lisnard.jpg",
+  "photoCredit": "Grégor Sauvagère — CC BY-SA 4.0 — Wikimedia Commons",
+  "bio": "Maire de Cannes. A quitté LR fin mars 2026 et annoncé sa candidature avec son parti Nouvelle Énergie, sur une ligne libérale. Il figure dans le trio de tête de plusieurs sondages de décembre 2026.",
+  "propositions": [
+   {
+    "texte": "Baisser de trois points la CSG des actifs, pour augmenter le salaire net de chaque actif.",
+    "theme": "economie",
+    "source": {
+     "titre": "Présidentielle 2027 : retraites, immigration, santé… Que propose David Lisnard ?",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+     "date": "2026-12-14"
+    }
+   },
+   {
+    "texte": "Ajouter un étage de capitalisation obligatoire et individuel aux retraites, en conservant un socle de répartition.",
+    "theme": "travail",
+    "source": {
+     "titre": "Lors de son meeting, David Lisnard prône le système de retraite par capitalisation",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-nous-allons-batir-un-nouveau-modele-dans-son-meeting-david-lisnard-prone-le-systeme-de-retraite-par-capitalisation-2481694.html",
+     "date": "2026-12-13"
+    }
+   },
+   {
+    "texte": "Instaurer progressivement un crédit scolarité : financement public équivalent, que la famille choisisse l’école publique ou privée.",
+    "theme": "education",
+    "source": {
+     "titre": "Quel candidat à la présidentielle 2027 propose le crédit scolarité ?",
+     "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-le-credit-scolarite/",
+     "date": "2026-12-11"
+    }
+   },
+   {
+    "texte": "Diviser par huit la délivrance de titres de séjour.",
+    "theme": "immigration",
+    "source": {
+     "titre": "Que propose David Lisnard sur l’immigration ?",
+     "url": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-sur-l-immigration/",
+     "date": "2026-11-27"
+    }
+   },
+   {
+    "texte": "Construire 20 000 places de prison, par délégation de service public et en faisant payer les détenus.",
+    "theme": "securite",
+    "source": {
+     "titre": "Quel candidat à la présidentielle 2027 propose de construire des places de prison ?",
+     "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/",
+     "date": "2026-11-27"
+    }
+   },
+   {
+    "texte": "Instaurer un conventionnement différencié : la Sécurité sociale rembourse mieux les actes dans les zones sous-dotées que dans les zones saturées.",
+    "theme": "sante",
+    "source": {
+     "titre": "Une nouvelle énergie (David Lisnard) – Notre programme : santé",
+     "url": "https://www.unenouvelleenergie.fr/notre-programme/sante/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Doubler le nombre d'étudiants en médecine d'ici 2030.",
+    "theme": "sante",
+    "source": {
+     "titre": "Une nouvelle énergie (David Lisnard) – Notre programme : santé",
+     "url": "https://www.unenouvelleenergie.fr/notre-programme/sante/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Abaisser la majorité pénale à 16 ans",
+    "theme": "securite",
+    "source": {
+     "titre": "David Lisnard – Notre programme : sécurité",
+     "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Rétablir les peines planchers pour les récidivistes",
+    "theme": "securite",
+    "source": {
+     "titre": "David Lisnard – Notre programme : sécurité",
+     "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Rétablir un service militaire universel et court, en caserne et en uniforme",
+    "theme": "societe",
+    "source": {
+     "titre": "Nouvelle Énergie — David Lisnard raconte son service militaire (Paris Match)",
+     "url": "https://www.unenouvelleenergie.fr/une-experience-formatrice-quil-ne-faut-pas-idealiser-david-lisnard-raconte-son-service-militaire/",
+     "date": "2025-12-12"
+    }
+   },
+   {
+    "texte": "Négocier un Traité de démocratisation de l'Europe pour revoir la répartition des compétences et renforcer le Conseil européen et le Parlement européen.",
+    "theme": "europe",
+    "source": {
+     "titre": "Une nouvelle énergie – Programme : être maître de notre destin",
+     "url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Obtenir pour la France, comme le Danemark, une dispense des règles communes de l'UE en matière d'asile et d'immigration.",
+    "theme": "europe",
+    "source": {
+     "titre": "Une nouvelle énergie – Que pense David Lisnard de l'Union européenne ?",
+     "url": "https://www.unenouvelleenergie.fr/questions/que-pense-david-lisnard-de-l-union-europeenne/",
+     "date": "2026-11-27"
+    }
+   },
+   {
+    "texte": "Fonder la stratégie énergétique sur le nucléaire et l'hydroélectricité, complétés par des renouvelables en autoconsommation individuelle ou collective.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Nouvelle Énergie – Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle",
+     "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+     "date": "2026-12-02"
+    }
+   },
+   {
+    "texte": "Supprimer les zones à faibles émissions par une loi dès l'arrivée au pouvoir.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Nouvelle Énergie – Quel candidat à la présidentielle 2027 veut supprimer les zones à faibles émissions (ZFE) ?",
+     "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-zones-a-faibles-emissions-zfe/",
+     "date": "2026-10-16"
+    }
+   },
+   {
+    "texte": "Supprimer l'article 55 de la loi SRU, qui impose aux communes 20 % puis 25 % de logements sociaux.",
+    "theme": "logement",
+    "source": {
+     "titre": "Nouvelle Énergie – Programme : Réussir une nouvelle ambition française",
+     "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Supprimer le diagnostic de performance énergétique (DPE).",
+    "theme": "logement",
+    "source": {
+     "titre": "Nouvelle Énergie – David Lisnard face à la crise du logement : « Il est temps de briser cette spirale infernale ! » (entretien au Figaro)",
+     "url": "https://www.unenouvelleenergie.fr/david-lisnard-face-a-la-crise-du-logement-il-est-temps-de-briser-cette-spirale-infernale/",
+     "date": "2025-12-05"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://www.unenouvelleenergie.fr",
+   "candidature": "https://lcp.fr/actualites/je-suis-candidat-david-lisnard-quitte-lr-et-relance-le-debat-sur-une-primaire-a-droite",
+   "photo": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg",
+   "logo": "https://commons.wikimedia.org/wiki/File:Nouvelle_Energie.png"
   },
-  {
-    "id": "le-pen",
-    "dataGouv": "marine-le-pen",
-    "nom": "Marine Le Pen",
-    "nomFamille": "Le Pen",
-    "parti": "Rassemblement national",
-    "photo": "/photos/le-pen.jpg",
-    "photoCredit": "Vox España — CC0 — Wikimedia Commons",
-    "bio": "Présidente du groupe RN à l'Assemblée. Condamnée en appel le 7 juillet 2026 (affaire des assistants parlementaires européens) à trois ans de prison dont un sous bracelet électronique et 45 mois d'inéligibilité dont 30 avec sursis ; elle reste éligible (un pourvoi en cassation, annoncé, suspend les peines) et a annoncé sa candidature le soir même.",
-    "propositions": [
-      {
-        "texte": "Abaisser de 20 % à 5,5 % la TVA sur le gaz, le fioul et l’électricité.",
-        "theme": "economie",
-        "source": {
-          "titre": "Pouvoir d'achat : Marine Le Pen propose une TVA à 0% sur les produits de première nécessité",
-          "url": "https://www.capital.fr/votre-argent/pouvoir-d-achat-marine-le-pen-propose-une-tva-a-0-sur-les-produits-de-premiere-necessite-1531894",
-          "date": "2026-11-16"
-        }
-      },
-      {
-        "texte": "Permettre un référendum d’initiative populaire à partir de deux millions de signatures.",
-        "theme": "institutions",
-        "source": {
-          "titre": "Le Pen toujours pour le référendum d’initiative populaire, mais à partir de 2 millions de signatures",
-          "url": "https://www.lagazettefrance.fr/article/le-pen-toujours-pour-le-referendum-d-initiative-populaire-mais-a-partir-de-2-millions-de-signatures",
-          "date": "2026-12-09"
-        }
-      },
-      {
-        "texte": "Départ à la retraite à 60-62 ans, avec 40 à 42 ans de cotisation selon la date du premier emploi réel.",
-        "theme": "travail",
-        "source": {
-          "titre": "Âge de départ, capitalisation… Marine Le Pen dévoile son projet de réforme des retraites",
-          "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-60-a-62-ans-capitalisation-marine-le-pen-devoile-son-projet-de-reforme-des-retraites-2476352.html",
-          "date": "2026-11-17"
-        }
-      },
-      {
-        "texte": "Donner aux Français la priorité d’accès au logement social.",
-        "theme": "logement",
-        "source": {
-          "titre": "Quelle société pour demain ? Revoyez les temps forts du débat organisé par LCI",
-          "url": "https://www.tf1info.fr/politique/elections/presidentielle/quelle-societe-pour-demain-precarite-logement-retraites-revoyez-les-temps-forts-du-debat-organise-par-lci-en-association-avec-les-restos-du-coeur-2471255.html",
-          "date": "2026-11-16"
-        }
-      },
-      {
-        "texte": "Réaliser 140 milliards d’euros nets d’économies d’ici 2032 par rapport à 2026.",
-        "theme": "economie",
-        "source": {
-          "titre": "Présidentielle 2027 : Marine Le Pen promet 140 milliards d’euros net d’économies d’ici à 2032",
-          "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-a-2032_8224807.html",
-          "date": "2026-10-06"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://rassemblementnational.fr",
-      "candidature": "https://lcp.fr/actualites/ce-soir-je-suis-candidate-a-l-election-presidentielle-annonce-marine-le-pen-438886",
-      "photo": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_%28cropped%29.jpg",
-      "logo": "https://commons.wikimedia.org/wiki/File:Logo_Rassemblement_National.svg"
-    },
-    "sitesCampagne": [
-      "marinelepen.com",
-      "rassemblementnational.fr"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": "/logos/le-pen.png",
-    "logoCredit": "Logo de Rassemblement national — Public domain (marque déposée) — Wikimedia Commons"
+  "sitesCampagne": [
+   "unenouvelleenergie.fr",
+   "ambitionfrance.org"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": "/logos/lisnard.png",
+  "logoCredit": "Logo de Nouvelle Énergie — CC BY-SA 4.0 (marque déposée) — Wikimedia Commons"
+ },
+ {
+  "id": "le-pen",
+  "dataGouv": "marine-le-pen",
+  "nom": "Marine Le Pen",
+  "nomFamille": "Le Pen",
+  "parti": "Rassemblement national",
+  "photo": "/photos/le-pen.jpg",
+  "photoCredit": "Vox España — CC0 — Wikimedia Commons",
+  "bio": "Présidente du groupe RN à l'Assemblée. Condamnée en appel le 7 juillet 2026 (affaire des assistants parlementaires européens) à trois ans de prison dont un sous bracelet électronique et 45 mois d'inéligibilité dont 30 avec sursis ; elle reste éligible (un pourvoi en cassation, annoncé, suspend les peines) et a annoncé sa candidature le soir même.",
+  "propositions": [
+   {
+    "texte": "Abaisser de 20 % à 5,5 % la TVA sur le gaz, le fioul et l’électricité.",
+    "theme": "economie",
+    "source": {
+     "titre": "Pouvoir d'achat : Marine Le Pen propose une TVA à 0% sur les produits de première nécessité",
+     "url": "https://www.capital.fr/votre-argent/pouvoir-d-achat-marine-le-pen-propose-une-tva-a-0-sur-les-produits-de-premiere-necessite-1531894",
+     "date": "2026-11-16"
+    }
+   },
+   {
+    "texte": "Permettre un référendum d’initiative populaire à partir de deux millions de signatures.",
+    "theme": "institutions",
+    "source": {
+     "titre": "Le Pen toujours pour le référendum d’initiative populaire, mais à partir de 2 millions de signatures",
+     "url": "https://www.lagazettefrance.fr/article/le-pen-toujours-pour-le-referendum-d-initiative-populaire-mais-a-partir-de-2-millions-de-signatures",
+     "date": "2026-12-09"
+    }
+   },
+   {
+    "texte": "Départ à la retraite à 60-62 ans, avec 40 à 42 ans de cotisation selon la date du premier emploi réel.",
+    "theme": "travail",
+    "source": {
+     "titre": "Âge de départ, capitalisation… Marine Le Pen dévoile son projet de réforme des retraites",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-60-a-62-ans-capitalisation-marine-le-pen-devoile-son-projet-de-reforme-des-retraites-2476352.html",
+     "date": "2026-11-17"
+    }
+   },
+   {
+    "texte": "Donner aux Français la priorité d’accès au logement social.",
+    "theme": "logement",
+    "source": {
+     "titre": "Quelle société pour demain ? Revoyez les temps forts du débat organisé par LCI",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/quelle-societe-pour-demain-precarite-logement-retraites-revoyez-les-temps-forts-du-debat-organise-par-lci-en-association-avec-les-restos-du-coeur-2471255.html",
+     "date": "2026-11-16"
+    }
+   },
+   {
+    "texte": "Réaliser 140 milliards d’euros nets d’économies d’ici 2032 par rapport à 2026.",
+    "theme": "economie",
+    "source": {
+     "titre": "Présidentielle 2027 : Marine Le Pen promet 140 milliards d’euros net d’économies d’ici à 2032",
+     "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-a-2032_8224807.html",
+     "date": "2026-10-06"
+    }
+   },
+   {
+    "texte": "Abaisser la majorité pénale à 16 ans",
+    "theme": "securite",
+    "source": {
+     "titre": "Marine Le Pen – Tract de campagne « Défendons la République »",
+     "url": "https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Rétablir les peines plancher",
+    "theme": "securite",
+    "source": {
+     "titre": "Marine Le Pen – Tract de campagne « Défendons la République »",
+     "url": "https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Maintenir une défense nationale non déléguée ni mutualisée, avec une armée nationale et l'arme nucléaire à disposition exclusive de la France.",
+    "theme": "europe",
+    "source": {
+     "titre": "Discours de Marine Le Pen à Orléans",
+     "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+     "date": "2026-10-25"
+    }
+   },
+   {
+    "texte": "Ramener la TVA de 20 % à 5,5 % sur toutes les énergies.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Marine Le Pen – Tract « Avec Marine, une énergie moins chère » (PDF)",
+     "url": "https://marinelepen.com/materiel-de-campagne/01a21885-6629-79f3-8970-2f0504345a23/telecharger",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Créer « 100 % Rénov' » : un prêt à taux zéro pour rénover les logements et réduire les factures.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Marine Le Pen – Tract « Avec Marine, une énergie moins chère » (PDF)",
+     "url": "https://marinelepen.com/materiel-de-campagne/01a21885-6629-79f3-8970-2f0504345a23/telecharger",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Abroger la loi SRU, qui impose 20 à 25 % de logements sociaux aux communes.",
+    "theme": "logement",
+    "source": {
+     "titre": "Marine Le Pen – Discours de rentrée à Hénin-Beaumont, consacré au pouvoir d'achat et au logement",
+     "url": "https://www.marinelepen.com/actualites/discours-de-marine-le-pen-a-henin-beaumont",
+     "date": "2026-09-13"
+    }
+   },
+   {
+    "texte": "Mettre gratuitement à disposition des constructeurs le foncier public, en contrepartie de logements à loyer modéré.",
+    "theme": "logement",
+    "source": {
+     "titre": "Marine Le Pen – Discours de rentrée à Hénin-Beaumont, consacré au pouvoir d'achat et au logement",
+     "url": "https://www.marinelepen.com/actualites/discours-de-marine-le-pen-a-henin-beaumont",
+     "date": "2026-09-13"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://rassemblementnational.fr",
+   "candidature": "https://lcp.fr/actualites/ce-soir-je-suis-candidate-a-l-election-presidentielle-annonce-marine-le-pen-438886",
+   "photo": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_%28cropped%29.jpg",
+   "logo": "https://commons.wikimedia.org/wiki/File:Logo_Rassemblement_National.svg"
   },
-  {
-    "id": "zemmour",
-    "dataGouv": "eric-zemmour",
-    "nom": "Éric Zemmour",
-    "nomFamille": "Zemmour",
-    "parti": "Reconquête",
-    "photo": "/photos/zemmour.jpg",
-    "photoCredit": "Anh De France — CC0 — Wikimedia Commons",
-    "bio": "Fondateur de Reconquête, candidat en 2022 (environ 7 % au 1er tour). Il a officialisé sa candidature pour 2027 le 17 septembre 2026 sur BFMTV.",
-    "propositions": [
-      {
-        "texte": "Expulser les étrangers au chômage depuis plus de six mois.",
-        "theme": "immigration",
-        "source": {
-          "titre": "Éric Zemmour au JDD : « Tout faire pour que notre avenir soit français »",
-          "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
-          "date": "2026-11-15"
-        }
-      },
-      {
-        "texte": "Réserver les aides sociales non contributives aux Français.",
-        "theme": "immigration",
-        "source": {
-          "titre": "Éric Zemmour au JDD : « Tout faire pour que notre avenir soit français »",
-          "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
-          "date": "2026-11-15"
-        }
-      },
-      {
-        "texte": "Supprimer la CSG sur les revenus d’activité.",
-        "theme": "economie",
-        "source": {
-          "titre": "Objectif Élysée 2027 : suppression de la CSG, hausse de 10 % des revenus, les annonces fiscales d’Éric Zemmour",
-          "url": "https://www.europe1.fr/politique/objectif-elysee-2027-suppression-de-la-csg-hausse-de-10-des-revenus-les-annonces-fiscales-deric-zemmour-1245685",
-          "date": "2026-11-26"
-        }
-      },
-      {
-        "texte": "Construire très rapidement 100 000 places de prison en préfabriqué.",
-        "theme": "securite",
-        "source": {
-          "titre": "Présidentielle : Éric Zemmour souhaite supprimer 800 000 postes dans la fonction publique (franceinfo)",
-          "url": "https://www.radiofrance.fr/franceinfo/podcasts/nos-services-publics/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique-4014402",
-          "date": "2026-11-12"
-        }
-      },
-      {
-        "texte": "Mettre fin au collège unique.",
-        "theme": "education",
-        "source": {
-          "titre": "Objectif Élysée 2027 : « Le vrai problème de l’école, c’est l’effondrement du niveau scolaire », clame Éric Zemmour",
-          "url": "https://www.europe1.fr/societe/objectif-elysee-2027-le-vrai-probleme-de-lecole-cest-leffondrement-du-niveau-scolaire-clame-eric-zemmour-1245694",
-          "date": "2026-11-26"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://www.reconquete.fr",
-      "candidature": "https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871",
-      "photo": "https://commons.wikimedia.org/wiki/File:Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg",
-      "logo": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Reconquest_%28political_party%29.svg"
-    },
-    "sitesCampagne": [
-      "ericzemmour.fr",
-      "reconquete.fr"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": "/logos/zemmour.png",
-    "logoCredit": "Logo de Reconquête — Public domain (marque déposée) — Wikimedia Commons"
+  "sitesCampagne": [
+   "marinelepen.com",
+   "rassemblementnational.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": "/logos/le-pen.png",
+  "logoCredit": "Logo de Rassemblement national — Public domain (marque déposée) — Wikimedia Commons"
+ },
+ {
+  "id": "zemmour",
+  "dataGouv": "eric-zemmour",
+  "nom": "Éric Zemmour",
+  "nomFamille": "Zemmour",
+  "parti": "Reconquête",
+  "photo": "/photos/zemmour.jpg",
+  "photoCredit": "Anh De France — CC0 — Wikimedia Commons",
+  "bio": "Fondateur de Reconquête, candidat en 2022 (environ 7 % au 1er tour). Il a officialisé sa candidature pour 2027 le 17 septembre 2026 sur BFMTV.",
+  "propositions": [
+   {
+    "texte": "Expulser les étrangers au chômage depuis plus de six mois.",
+    "theme": "immigration",
+    "source": {
+     "titre": "Éric Zemmour au JDD : « Tout faire pour que notre avenir soit français »",
+     "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
+     "date": "2026-11-15"
+    }
+   },
+   {
+    "texte": "Réserver les aides sociales non contributives aux Français.",
+    "theme": "immigration",
+    "source": {
+     "titre": "Éric Zemmour au JDD : « Tout faire pour que notre avenir soit français »",
+     "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
+     "date": "2026-11-15"
+    }
+   },
+   {
+    "texte": "Supprimer la CSG sur les revenus d’activité.",
+    "theme": "economie",
+    "source": {
+     "titre": "Objectif Élysée 2027 : suppression de la CSG, hausse de 10 % des revenus, les annonces fiscales d’Éric Zemmour",
+     "url": "https://www.europe1.fr/politique/objectif-elysee-2027-suppression-de-la-csg-hausse-de-10-des-revenus-les-annonces-fiscales-deric-zemmour-1245685",
+     "date": "2026-11-26"
+    }
+   },
+   {
+    "texte": "Construire très rapidement 100 000 places de prison en préfabriqué.",
+    "theme": "securite",
+    "source": {
+     "titre": "Présidentielle : Éric Zemmour souhaite supprimer 800 000 postes dans la fonction publique (franceinfo)",
+     "url": "https://www.radiofrance.fr/franceinfo/podcasts/nos-services-publics/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique-4014402",
+     "date": "2026-11-12"
+    }
+   },
+   {
+    "texte": "Mettre fin au collège unique.",
+    "theme": "education",
+    "source": {
+     "titre": "Objectif Élysée 2027 : « Le vrai problème de l’école, c’est l’effondrement du niveau scolaire », clame Éric Zemmour",
+     "url": "https://www.europe1.fr/societe/objectif-elysee-2027-le-vrai-probleme-de-lecole-cest-leffondrement-du-niveau-scolaire-clame-eric-zemmour-1245694",
+     "date": "2026-11-26"
+    }
+   },
+   {
+    "texte": "Supprimer l'aide médicale d'État (AME).",
+    "theme": "sante",
+    "source": {
+     "titre": "Éric Zemmour – Priorités",
+     "url": "https://www.ericzemmour.fr/priorites",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Instaurer des peines plancher",
+    "theme": "securite",
+    "source": {
+     "titre": "Éric Zemmour – Nos priorités pour les Français (#3 Fin du laxisme : retour à l'ordre)",
+     "url": "https://www.ericzemmour.fr/priorites",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Mettre fin aux aménagements de peine",
+    "theme": "securite",
+    "source": {
+     "titre": "Éric Zemmour – Nos priorités pour les Français (#3 Fin du laxisme : retour à l'ordre)",
+     "url": "https://www.ericzemmour.fr/priorites",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Réformer l'audiovisuel avec la privatisation du service public",
+    "theme": "societe",
+    "source": {
+     "titre": "Var Actu — Éric Zemmour à Toulon : les annonces à retenir de son premier meeting pour 2027",
+     "url": "https://www.varactu.fr/eric-zemmour-a-toulon-les-annonces-a-retenir-de-son-premier-meeting-pour-2027/",
+     "date": "2026-11-22"
+    }
+   },
+   {
+    "texte": "Préserver l'anonymat des utilisateurs sur internet",
+    "theme": "societe",
+    "source": {
+     "titre": "Parlons Politique — Liberté d'expression et contrôle des médias : ce que changerait la promesse de Zemmour de supprimer l'Arcom",
+     "url": "https://www.parlons-politique.fr/elections/liberte-dexpression-et-controle-des-medias-ce-que-changerait-la-promesse-de-zemmour-de-supprimer-larcom_31645/",
+     "date": "2026-11-21"
+    }
+   },
+   {
+    "texte": "Rejeter immédiatement et définitivement l'accord de libre-échange UE-Mercosur.",
+    "theme": "europe",
+    "source": {
+     "titre": "Éric Zemmour – Tract Mercosur, p. 2",
+     "url": "https://assets.ericzemmour.fr/ressources/tracts/mercosur.pdf",
+     "date": "2025-02-17"
+    }
+   },
+   {
+    "texte": "Supprimer tous les soutiens publics aux énergies renouvelables.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Éric Zemmour – Tract « Vérité, pouvoir d'achat » (PDF)",
+     "url": "https://assets.ericzemmour.fr/ressources/tracts/verite-pouvoir-achat.pdf",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Baisser de 40 centimes les taxes sur les carburants.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Éric Zemmour – Nos priorités",
+     "url": "https://www.ericzemmour.fr/priorites",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Réserver le logement social aux Français.",
+    "theme": "logement",
+    "source": {
+     "titre": "Éric Zemmour – Priorités : « Préférence nationale : Français d'abord »",
+     "url": "https://www.ericzemmour.fr/priorites",
+     "date": "2026-12-27"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://www.reconquete.fr",
+   "candidature": "https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871",
+   "photo": "https://commons.wikimedia.org/wiki/File:Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg",
+   "logo": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Reconquest_%28political_party%29.svg"
   },
-  {
-    "id": "bertrand",
-    "dataGouv": "xavier-bertrand",
-    "nom": "Xavier Bertrand",
-    "nomFamille": "Bertrand",
-    "parti": "Nous France",
-    "photo": "/photos/bertrand.jpg",
-    "photoCredit": "Claudio Centonze / European Union, 2025 / EC - Audiovisual Service — CC BY 4.0 — Wikimedia Commons",
-    "bio": "Président de la région Hauts-de-France, ancien ministre. Ex-Les Républicains, il a officialisé sa candidature en août 2026, sans passer par une primaire, sur une ligne de droite sociale et d'autorité.",
-    "propositions": [
-      {
-        "texte": "Baisser l’impôt sur le revenu pour les premières tranches.",
-        "theme": "economie",
-        "source": {
-          "titre": "Xavier Bertrand se présente comme le candidat des classes moyennes contre les extrêmes (AFP)",
-          "url": "https://www.nousfrance.fr/2025/10/xavier-bertrand-se-presente-comme-le-candidat-des-classes-moyennes-contre-les-extremes-afp/",
-          "date": "2025-10-25"
-        }
-      },
-      {
-        "texte": "Mettre en place des quotas migratoires.",
-        "theme": "immigration",
-        "source": {
-          "titre": "Xavier Bertrand se présente comme le candidat des classes moyennes contre les extrêmes (AFP)",
-          "url": "https://www.nousfrance.fr/2025/10/xavier-bertrand-se-presente-comme-le-candidat-des-classes-moyennes-contre-les-extremes-afp/",
-          "date": "2025-10-25"
-        }
-      },
-      {
-        "texte": "Ajouter un étage obligatoire de capitalisation aux retraites.",
-        "theme": "travail",
-        "source": {
-          "titre": "Présidentielle 2027 : Xavier Bertrand, un non-candidat en campagne (L’Opinion)",
-          "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
-          "date": "2026-08-19"
-        }
-      },
-      {
-        "texte": "Réinvestir intégralement dans la santé chaque euro économisé grâce à une meilleure organisation.",
-        "theme": "sante",
-        "source": {
-          "titre": "Santé : On ne redressera pas la France en renonçant à soigner les Français",
-          "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-sante-priorite-nationale/",
-          "date": "2026-12-10"
-        }
-      },
-      {
-        "texte": "Réunir les mandats de conseiller départemental et régional en un mandat territorial.",
-        "theme": "institutions",
-        "source": {
-          "titre": "Congrès des maires de l’Aisne : simplifier l’organisation territoriale",
-          "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-congres-maires-aisne/",
-          "date": "2026-11-13"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://www.nousfrance.fr",
-      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
-      "photo": "https://commons.wikimedia.org/wiki/File:Xavier_Bertrand_-_2025_(cropped).jpg"
-    },
-    "sitesCampagne": [
-      "nousfrance.fr"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": null,
-    "logoCredit": null
+  "sitesCampagne": [
+   "ericzemmour.fr",
+   "reconquete.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": "/logos/zemmour.png",
+  "logoCredit": "Logo de Reconquête — Public domain (marque déposée) — Wikimedia Commons"
+ },
+ {
+  "id": "bertrand",
+  "dataGouv": "xavier-bertrand",
+  "nom": "Xavier Bertrand",
+  "nomFamille": "Bertrand",
+  "parti": "Nous France",
+  "photo": "/photos/bertrand.jpg",
+  "photoCredit": "Claudio Centonze / European Union, 2025 / EC - Audiovisual Service — CC BY 4.0 — Wikimedia Commons",
+  "bio": "Président de la région Hauts-de-France, ancien ministre. Ex-Les Républicains, il a officialisé sa candidature en août 2026, sans passer par une primaire, sur une ligne de droite sociale et d'autorité.",
+  "propositions": [
+   {
+    "texte": "Baisser l’impôt sur le revenu pour les premières tranches.",
+    "theme": "economie",
+    "source": {
+     "titre": "Xavier Bertrand se présente comme le candidat des classes moyennes contre les extrêmes (AFP)",
+     "url": "https://www.nousfrance.fr/2025/10/xavier-bertrand-se-presente-comme-le-candidat-des-classes-moyennes-contre-les-extremes-afp/",
+     "date": "2025-10-25"
+    }
+   },
+   {
+    "texte": "Mettre en place des quotas migratoires.",
+    "theme": "immigration",
+    "source": {
+     "titre": "Xavier Bertrand se présente comme le candidat des classes moyennes contre les extrêmes (AFP)",
+     "url": "https://www.nousfrance.fr/2025/10/xavier-bertrand-se-presente-comme-le-candidat-des-classes-moyennes-contre-les-extremes-afp/",
+     "date": "2025-10-25"
+    }
+   },
+   {
+    "texte": "Ajouter un étage obligatoire de capitalisation aux retraites.",
+    "theme": "travail",
+    "source": {
+     "titre": "Présidentielle 2027 : Xavier Bertrand, un non-candidat en campagne (L’Opinion)",
+     "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+     "date": "2026-08-19"
+    }
+   },
+   {
+    "texte": "Réinvestir intégralement dans la santé chaque euro économisé grâce à une meilleure organisation.",
+    "theme": "sante",
+    "source": {
+     "titre": "Santé : On ne redressera pas la France en renonçant à soigner les Français",
+     "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-sante-priorite-nationale/",
+     "date": "2026-12-10"
+    }
+   },
+   {
+    "texte": "Réunir les mandats de conseiller départemental et régional en un mandat territorial.",
+    "theme": "institutions",
+    "source": {
+     "titre": "Congrès des maires de l’Aisne : simplifier l’organisation territoriale",
+     "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-congres-maires-aisne/",
+     "date": "2026-11-13"
+    }
+   },
+   {
+    "texte": "Redonner au ministère de la Santé, et non à Bercy, la définition des priorités de la politique de santé.",
+    "theme": "sante",
+    "source": {
+     "titre": "Nous France – Xavier Bertrand : la santé, priorité nationale",
+     "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-sante-priorite-nationale/",
+     "date": "2026-12-10"
+    }
+   },
+   {
+    "texte": "Proposer un référendum portant notamment sur les peines planchers et les quotas migratoires",
+    "theme": "securite",
+    "source": {
+     "titre": "Le Point (repris par Nous France) – « Que l'État arrête de nous faire les poches » : à Saint-Quentin, Xavier Bertrand s'échauffe pour la présidentielle",
+     "url": "https://www.nousfrance.fr/2025/10/que-letat-arrete-de-nous-faire-les-poches-a-saint-quentin-xavier-bertrand-sechauffe-pour-la-presidentielle-le-point/",
+     "date": "2025-10-26"
+    }
+   },
+   {
+    "texte": "Refuser l'accord UE-Mercosur en l'état et saisir sans tarder la Cour de justice de l'Union européenne (CJUE).",
+    "theme": "europe",
+    "source": {
+     "titre": "Saisir la CJUE, le dernier recours contre le Mercosur (J. Dive et X. Bertrand, La Tribune)",
+     "url": "https://www.nousfrance.fr/2026/01/saisir-la-cjue-le-dernier-recours-contre-le-mercosur-par-julien-dive-et-xavier-bertrand-la-tribune/",
+     "date": "2026-01-08"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://www.nousfrance.fr",
+   "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+   "photo": "https://commons.wikimedia.org/wiki/File:Xavier_Bertrand_-_2025_(cropped).jpg"
   },
-  {
-    "id": "villepin",
-    "dataGouv": "dominique-de-villepin",
-    "nom": "Dominique de Villepin",
-    "nomFamille": "de Villepin",
-    "parti": "La France humaniste",
-    "photo": "/photos/villepin.jpg",
-    "photoCredit": "Georges Seguin (Okki) — CC BY-SA 3.0 — Wikimedia Commons",
-    "bio": "Ancien Premier ministre et ministre des Affaires étrangères, connu pour son discours à l'ONU de 2003. Il a officialisé sa candidature le 20 novembre 2026, comme alternative au macronisme, à LFI et au RN.",
-    "propositions": [
-      {
-        "texte": "Supprimer progressivement les niches fiscales et sociales pendant le quinquennat, avec certaines exceptions.",
-        "theme": "economie",
-        "source": {
-          "titre": "Big Bang : La règle républicaine",
-          "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
-          "date": "2026-08-28"
-        }
-      },
-      {
-        "texte": "Basculer, sur deux quinquennats, plus de 200 Md€ de cotisations non contributives (famille, santé, handicap) vers la CSG.",
-        "theme": "economie",
-        "source": {
-          "titre": "Big Bang : La règle républicaine",
-          "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
-          "date": "2026-08-28"
-        }
-      },
-      {
-        "texte": "Instaurer un prix unique du carbone, dont les recettes seraient redistribuées à tous sous forme d’un dividende climat universel.",
-        "theme": "ecologie",
-        "source": {
-          "titre": "Big Bang : La règle républicaine",
-          "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
-          "date": "2026-08-28"
-        }
-      },
-      {
-        "texte": "Revaloriser d’au moins 10 % les salaires de l’ensemble des personnels scolaires.",
-        "theme": "education",
-        "source": {
-          "titre": "Refonder l'école pour refaire société",
-          "url": "https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html",
-          "date": "2026-09-01"
-        }
-      },
-      {
-        "texte": "Créer un Conseil de sécurité européen réunissant notamment les cinq plus grands États membres de l’Union.",
-        "theme": "europe",
-        "source": {
-          "titre": "Conférence de la Paix",
-          "url": "https://lafrancehumaniste.fr/articles/conference-de-la-paix.html",
-          "date": "2026-11-12"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://lafrancehumaniste.fr",
-      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
-      "photo": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_(2010).jpg",
-      "logo": "https://commons.wikimedia.org/wiki/File:La_France_Humaniste.jpg"
-    },
-    "sitesCampagne": [
-      "lafrancehumaniste.fr"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": "/logos/villepin.png",
-    "logoCredit": "Logo de La France humaniste — CC BY-SA 4.0 — Wikimedia Commons"
+  "sitesCampagne": [
+   "nousfrance.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": null,
+  "logoCredit": null
+ },
+ {
+  "id": "villepin",
+  "dataGouv": "dominique-de-villepin",
+  "nom": "Dominique de Villepin",
+  "nomFamille": "de Villepin",
+  "parti": "La France humaniste",
+  "photo": "/photos/villepin.jpg",
+  "photoCredit": "Georges Seguin (Okki) — CC BY-SA 3.0 — Wikimedia Commons",
+  "bio": "Ancien Premier ministre et ministre des Affaires étrangères, connu pour son discours à l'ONU de 2003. Il a officialisé sa candidature le 20 novembre 2026, comme alternative au macronisme, à LFI et au RN.",
+  "propositions": [
+   {
+    "texte": "Supprimer progressivement les niches fiscales et sociales pendant le quinquennat, avec certaines exceptions.",
+    "theme": "economie",
+    "source": {
+     "titre": "Big Bang : La règle républicaine",
+     "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+     "date": "2026-08-28"
+    }
+   },
+   {
+    "texte": "Basculer, sur deux quinquennats, plus de 200 Md€ de cotisations non contributives (famille, santé, handicap) vers la CSG.",
+    "theme": "economie",
+    "source": {
+     "titre": "Big Bang : La règle républicaine",
+     "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+     "date": "2026-08-28"
+    }
+   },
+   {
+    "texte": "Instaurer un prix unique du carbone, dont les recettes seraient redistribuées à tous sous forme d’un dividende climat universel.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Big Bang : La règle républicaine",
+     "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+     "date": "2026-08-28"
+    }
+   },
+   {
+    "texte": "Revaloriser d’au moins 10 % les salaires de l’ensemble des personnels scolaires.",
+    "theme": "education",
+    "source": {
+     "titre": "Refonder l'école pour refaire société",
+     "url": "https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html",
+     "date": "2026-09-01"
+    }
+   },
+   {
+    "texte": "Créer un Conseil de sécurité européen réunissant notamment les cinq plus grands États membres de l’Union.",
+    "theme": "europe",
+    "source": {
+     "titre": "Conférence de la Paix",
+     "url": "https://lafrancehumaniste.fr/articles/conference-de-la-paix.html",
+     "date": "2026-11-12"
+    }
+   },
+   {
+    "texte": "Plafonner le reste à charge annuel des assurés selon leur niveau de revenu.",
+    "theme": "sante",
+    "source": {
+     "titre": "La France Humaniste – Projet France 2027, chapitre 13 : La santé en partage (proposition 126)",
+     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Augmenter de 50 % les dépenses de prévention au cours du quinquennat.",
+    "theme": "sante",
+    "source": {
+     "titre": "La France Humaniste – Projet France 2027, chapitre 13 : La santé en partage (proposition 124)",
+     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Créer 15 000 places dans des structures éducatives fermées de nouvelle génération pour les primo-délinquants",
+    "theme": "securite",
+    "source": {
+     "titre": "Dominique de Villepin – La France humaniste, chapitre 7 (proposition 72)",
+     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Créer une agence de renseignement contre le narcotrafic, sur le modèle de la DEA américaine",
+    "theme": "securite",
+    "source": {
+     "titre": "Dominique de Villepin – La France humaniste, chapitre 7 (proposition 67)",
+     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Interdire les algorithmes de défilement infini pour maîtriser le temps d'exposition des enfants aux écrans",
+    "theme": "societe",
+    "source": {
+     "titre": "Réussir à nouveau — chapitre 24, proposition 243 (La France humaniste)",
+     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-24.html",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Atteindre obligatoirement au moins 40 % de chaque sexe parmi les cadres dirigeants dès 2028",
+    "theme": "societe",
+    "source": {
+     "titre": "Réussir à nouveau — chapitre 18, proposition 185 (La France humaniste)",
+     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-18.html",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Réformer l'OTAN pour y inscrire un pilier de défense européen, membre immédiat de l'Alliance, avec un état-major européen.",
+    "theme": "europe",
+    "source": {
+     "titre": "Projet France 2027 – Chapitre 10, proposition 88",
+     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Proposer dès 2027 une conférence de mise en œuvre de la paix en Palestine, en conditionnant les clauses de l'accord d'association UE-Israël.",
+    "theme": "europe",
+    "source": {
+     "titre": "Projet France 2027 – Chapitre 11, proposition 97",
+     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Réduire de moitié l'usage des produits phytosanitaires d'ici 2030 et restaurer haies, bandes enherbées et mares.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "La France humaniste – Réussir à nouveau, chapitre 22 (proposition 219)",
+     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Proposer un million de véhicules électriques compacts en leasing social sur le quinquennat.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "La France humaniste – Réussir à nouveau, chapitre 12 (proposition 114)",
+     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Instaurer une garantie locative universelle : tout assureur habitation couvrirait les bailleurs contre les impayés, quel que soit le locataire.",
+    "theme": "logement",
+    "source": {
+     "titre": "Villepin – Projet France 2027 « Réussir à nouveau », chapitre 12, proposition 111",
+     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+     "date": "2026-11-20"
+    }
+   },
+   {
+    "texte": "Créer un statut de logement social coopératif permettant de constituer un apport pour acquérir plus tard un logement du parc privé.",
+    "theme": "logement",
+    "source": {
+     "titre": "Villepin – Projet France 2027 « Réussir à nouveau », chapitre 12, proposition 108",
+     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+     "date": "2026-11-20"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://lafrancehumaniste.fr",
+   "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+   "photo": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_(2010).jpg",
+   "logo": "https://commons.wikimedia.org/wiki/File:La_France_Humaniste.jpg"
   },
-  {
-    "id": "batho",
-    "dataGouv": "delphine-batho",
-    "nom": "Delphine Batho",
-    "nomFamille": "Batho",
-    "parti": "Génération écologie",
-    "photo": "/photos/batho.jpg",
-    "photoCredit": "DeuxSevres79 — CC BY-SA 4.0 — Wikimedia Commons",
-    "bio": "Députée des Deux-Sèvres, ancienne ministre de l'Écologie et présidente de Génération écologie. Candidate déclarée à la présidentielle de 2027 sur une ligne d'écologie politique indépendante.",
-    "propositions": [
-      {
-        "texte": "Interdire les pesticides cancérogènes.",
-        "theme": "ecologie",
-        "source": {
-          "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
-          "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
-          "date": "2026-12-24"
-        }
-      },
-      {
-        "texte": "Aider les agriculteurs à se convertir à l’agriculture biologique.",
-        "theme": "ecologie",
-        "source": {
-          "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
-          "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
-          "date": "2026-12-24"
-        }
-      },
-      {
-        "texte": "Tout faire pour que la loi régulant l’installation des médecins, votée à l’Assemblée et bloquée au Sénat, soit adoptée.",
-        "theme": "sante",
-        "source": {
-          "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
-          "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
-          "date": "2026-12-24"
-        }
-      },
-      {
-        "texte": "Faire de l’adaptation des écoles aux canicules un chantier d’ampleur nationale, urgent, à mobiliser d’ici l’été prochain.",
-        "theme": "ecologie",
-        "source": {
-          "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
-          "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
-          "date": "2026-12-24"
-        }
-      },
-      {
-        "texte": "Fonder le budget de l’État sur des objectifs d’état de santé de la France plutôt que sur la croissance du PIB.",
-        "theme": "sante",
-        "source": {
-          "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
-          "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
-          "date": "2026-12-24"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://www.delphinebatho.fr",
-      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
-      "photo": "https://commons.wikimedia.org/wiki/File:Delphine_Batho_(cropped).png"
-    },
-    "sitesCampagne": [
-      "delphinebatho.fr",
-      "generationecologie.fr"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": null,
-    "logoCredit": null
+  "sitesCampagne": [
+   "lafrancehumaniste.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": "/logos/villepin.png",
+  "logoCredit": "Logo de La France humaniste — CC BY-SA 4.0 — Wikimedia Commons"
+ },
+ {
+  "id": "batho",
+  "dataGouv": "delphine-batho",
+  "nom": "Delphine Batho",
+  "nomFamille": "Batho",
+  "parti": "Génération écologie",
+  "photo": "/photos/batho.jpg",
+  "photoCredit": "DeuxSevres79 — CC BY-SA 4.0 — Wikimedia Commons",
+  "bio": "Députée des Deux-Sèvres, ancienne ministre de l'Écologie et présidente de Génération écologie. Candidate déclarée à la présidentielle de 2027 sur une ligne d'écologie politique indépendante.",
+  "propositions": [
+   {
+    "texte": "Interdire les pesticides cancérogènes.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
+     "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
+     "date": "2026-12-24"
+    }
+   },
+   {
+    "texte": "Aider les agriculteurs à se convertir à l’agriculture biologique.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
+     "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
+     "date": "2026-12-24"
+    }
+   },
+   {
+    "texte": "Tout faire pour que la loi régulant l’installation des médecins, votée à l’Assemblée et bloquée au Sénat, soit adoptée.",
+    "theme": "sante",
+    "source": {
+     "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
+     "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
+     "date": "2026-12-24"
+    }
+   },
+   {
+    "texte": "Faire de l’adaptation des écoles aux canicules un chantier d’ampleur nationale, urgent, à mobiliser d’ici l’été prochain.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
+     "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
+     "date": "2026-12-24"
+    }
+   },
+   {
+    "texte": "Fonder le budget de l’État sur des objectifs d’état de santé de la France plutôt que sur la croissance du PIB.",
+    "theme": "sante",
+    "source": {
+     "titre": "Delphine Batho : « L'écologie politique est en train d'organiser sa disparition »",
+     "url": "https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition",
+     "date": "2026-12-24"
+    }
+   },
+   {
+    "texte": "Rendre le Nutri-Score obligatoire.",
+    "theme": "sante",
+    "source": {
+     "titre": "Delphine Batho – La pleine santé (mesure 03)",
+     "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Créer un Défenseur de la santé humaine et animale, doté de pouvoirs d'enquête et pouvant être saisi par les citoyens.",
+    "theme": "sante",
+    "source": {
+     "titre": "Delphine Batho – La pleine santé (mesure 05)",
+     "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Créer un ministère régalien de la sécurité civile",
+    "theme": "securite",
+    "source": {
+     "titre": "Delphine Batho – La sécurité climatique et la paix",
+     "url": "https://delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Développer massivement la géothermie et l'autoconsommation collective.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Delphine Batho – La sécurité climatique et la paix",
+     "url": "https://delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Créer une sécurité sociale climatique face aux dommages des catastrophes.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Delphine Batho – La sécurité climatique et la paix",
+     "url": "https://delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
+     "date": "2026-12-27"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://www.delphinebatho.fr",
+   "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+   "photo": "https://commons.wikimedia.org/wiki/File:Delphine_Batho_(cropped).png"
   },
-  {
-    "id": "arthaud",
-    "dataGouv": "nathalie-arthaud",
-    "nom": "Nathalie Arthaud",
-    "nomFamille": "Arthaud",
-    "parti": "Lutte ouvrière",
-    "photo": "/photos/arthaud.jpg",
-    "photoCredit": "Kokluts — CC BY-SA 4.0 — Wikimedia Commons",
-    "bio": "Porte-parole de Lutte ouvrière, candidate à la présidentielle en 2012, 2017 et 2022 (0,56 % en 2022). Elle porte la voix des travailleurs et la perspective d'un renversement du capitalisme.",
-    "propositions": [
-      {
-        "texte": "Fixer le SMIC à 2 200 euros nets par mois.",
-        "theme": "travail",
-        "source": {
-          "titre": "Un système insoutenable !",
-          "url": "https://www.lutte-ouvriere.org/portail/journal/systeme-insoutenable-210551.html",
-          "date": "2026-12-09"
-        }
-      },
-      {
-        "texte": "Répartir le travail entre tous sans diminution de salaire.",
-        "theme": "travail",
-        "source": {
-          "titre": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud",
-          "url": "https://portail.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
-          "date": "2026-09-29"
-        }
-      },
-      {
-        "texte": "Si les patrons disent ne pas avoir les moyens, qu’ils lèvent le secret sur leurs comptabilités et rendent leurs comptes en banque publics.",
-        "theme": "economie",
-        "source": {
-          "titre": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud",
-          "url": "https://portail.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
-          "date": "2026-09-29"
-        }
-      },
-      {
-        "texte": "Régulariser les personnes sans papiers.",
-        "theme": "immigration",
-        "source": {
-          "titre": "18 décembre : contre le racisme et pour la régularisation",
-          "url": "https://lutte-ouvriere.org/journal/article/18-decembre-contre-racisme-regularisation-210721.html",
-          "date": "2026-12-16"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://www.lutte-ouvriere.org",
-      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
-      "photo": "https://commons.wikimedia.org/wiki/File:Nathalie_Arthaud_(LO)_19-05-2024.jpg",
-      "logo": "https://commons.wikimedia.org/wiki/File:Logo_Lutte_Ouvri%C3%A8re.svg"
-    },
-    "sitesCampagne": [
-      "lutte-ouvriere.org"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": "/logos/arthaud.png",
-    "logoCredit": "Logo de Lutte ouvrière — domaine public — Wikimedia Commons"
+  "sitesCampagne": [
+   "delphinebatho.fr",
+   "generationecologie.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": null,
+  "logoCredit": null
+ },
+ {
+  "id": "arthaud",
+  "dataGouv": "nathalie-arthaud",
+  "nom": "Nathalie Arthaud",
+  "nomFamille": "Arthaud",
+  "parti": "Lutte ouvrière",
+  "photo": "/photos/arthaud.jpg",
+  "photoCredit": "Kokluts — CC BY-SA 4.0 — Wikimedia Commons",
+  "bio": "Porte-parole de Lutte ouvrière, candidate à la présidentielle en 2012, 2017 et 2022 (0,56 % en 2022). Elle porte la voix des travailleurs et la perspective d'un renversement du capitalisme.",
+  "propositions": [
+   {
+    "texte": "Fixer le SMIC à 2 200 euros nets par mois.",
+    "theme": "travail",
+    "source": {
+     "titre": "Un système insoutenable !",
+     "url": "https://www.lutte-ouvriere.org/portail/journal/systeme-insoutenable-210551.html",
+     "date": "2026-12-09"
+    }
+   },
+   {
+    "texte": "Répartir le travail entre tous sans diminution de salaire.",
+    "theme": "travail",
+    "source": {
+     "titre": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud",
+     "url": "https://portail.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+     "date": "2026-09-29"
+    }
+   },
+   {
+    "texte": "Si les patrons disent ne pas avoir les moyens, qu’ils lèvent le secret sur leurs comptabilités et rendent leurs comptes en banque publics.",
+    "theme": "economie",
+    "source": {
+     "titre": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud",
+     "url": "https://portail.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+     "date": "2026-09-29"
+    }
+   },
+   {
+    "texte": "Régulariser les personnes sans papiers.",
+    "theme": "immigration",
+    "source": {
+     "titre": "18 décembre : contre le racisme et pour la régularisation",
+     "url": "https://lutte-ouvriere.org/journal/article/18-decembre-contre-racisme-regularisation-210721.html",
+     "date": "2026-12-16"
+    }
+   },
+   {
+    "texte": "Exproprier sans indemnité ni rachat les actionnaires des grands groupes, en commençant par ceux de l'industrie pétrolière et de l'armement.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Lutte ouvrière – Brochure été 2026 (PDF)",
+     "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Réquisitionner tous les logements vacants, face au nombre de personnes sans logement.",
+    "theme": "logement",
+    "source": {
+     "titre": "Lutte ouvrière – Brève « Logement : un toit pour toutes et tous »",
+     "url": "https://lutte-ouvriere.org/portail/breves/logement-toit-toutes-195933.html",
+     "date": "2026-07-21"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://www.lutte-ouvriere.org",
+   "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+   "photo": "https://commons.wikimedia.org/wiki/File:Nathalie_Arthaud_(LO)_19-05-2024.jpg",
+   "logo": "https://commons.wikimedia.org/wiki/File:Logo_Lutte_Ouvri%C3%A8re.svg"
   },
-  {
-    "id": "dupont-aignan",
-    "dataGouv": "nicolas-dupont-aignan",
-    "nom": "Nicolas Dupont-Aignan",
-    "nomFamille": "Dupont-Aignan",
-    "parti": "Debout la France",
-    "photo": "/photos/dupont-aignan.jpg",
-    "photoCredit": "Debout la France — CC BY-SA 4.0 — Wikimedia Commons",
-    "bio": "Maire d'Yerres (Essonne) depuis 2026, ancien député, président de Debout la France, candidat à la présidentielle en 2002, 2012, 2017 et 2022. Souverainiste, il plaide pour une sortie de l'Union européenne telle qu'elle existe.",
-    "propositions": [
-      {
-        "texte": "Organiser un référendum sur l’appartenance de la France à l’Union européenne.",
-        "theme": "europe",
-        "source": {
-          "titre": "Affaires européennes",
-          "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
-          "date": "2026-11-25"
-        }
-      },
-      {
-        "texte": "Instaurer un référendum d’initiative citoyenne sur la loi ou la Constitution, à partir d’un million de signatures d’électeurs inscrits.",
-        "theme": "institutions",
-        "source": {
-          "titre": "Refonder et moraliser notre démocratie",
-          "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
-          "date": "2026-12-14"
-        }
-      },
-      {
-        "texte": "Diviser par deux le prix de l’électricité dès la première année.",
-        "theme": "ecologie",
-        "source": {
-          "titre": "Économie et finances",
-          "url": "https://www.debout-la-france.fr/projet/economie-travail/",
-          "date": "2026-12-15"
-        }
-      },
-      {
-        "texte": "Limiter strictement le regroupement familial.",
-        "theme": "immigration",
-        "source": {
-          "titre": "Immigration et assimilation",
-          "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
-          "date": "2026-12-15"
-        }
-      },
-      {
-        "texte": "Recruter 10 000 policiers et gendarmes supplémentaires nets en cinq ans.",
-        "theme": "securite",
-        "source": {
-          "titre": "Sécurité",
-          "url": "https://www.debout-la-france.fr/projet/securite/",
-          "date": "2026-12-04"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://www.debout-la-france.fr",
-      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
-      "photo": "https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan,_homme_politique_fran%C3%A7ais.jpg",
-      "logo": "https://commons.wikimedia.org/wiki/File:Debout_la_France_logo_(2017).svg"
-    },
-    "sitesCampagne": [
-      "debout-la-france.fr",
-      "dupontaignan.fr"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": "/logos/dupont-aignan.png",
-    "logoCredit": "Logo de Debout la France — domaine public — Wikimedia Commons"
+  "sitesCampagne": [
+   "lutte-ouvriere.org"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": "/logos/arthaud.png",
+  "logoCredit": "Logo de Lutte ouvrière — domaine public — Wikimedia Commons"
+ },
+ {
+  "id": "dupont-aignan",
+  "dataGouv": "nicolas-dupont-aignan",
+  "nom": "Nicolas Dupont-Aignan",
+  "nomFamille": "Dupont-Aignan",
+  "parti": "Debout la France",
+  "photo": "/photos/dupont-aignan.jpg",
+  "photoCredit": "Debout la France — CC BY-SA 4.0 — Wikimedia Commons",
+  "bio": "Maire d'Yerres (Essonne) depuis 2026, ancien député, président de Debout la France, candidat à la présidentielle en 2002, 2012, 2017 et 2022. Souverainiste, il plaide pour une sortie de l'Union européenne telle qu'elle existe.",
+  "propositions": [
+   {
+    "texte": "Organiser un référendum sur l’appartenance de la France à l’Union européenne.",
+    "theme": "europe",
+    "source": {
+     "titre": "Affaires européennes",
+     "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+     "date": "2026-11-25"
+    }
+   },
+   {
+    "texte": "Instaurer un référendum d’initiative citoyenne sur la loi ou la Constitution, à partir d’un million de signatures d’électeurs inscrits.",
+    "theme": "institutions",
+    "source": {
+     "titre": "Refonder et moraliser notre démocratie",
+     "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+     "date": "2026-12-14"
+    }
+   },
+   {
+    "texte": "Diviser par deux le prix de l’électricité dès la première année.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Économie et finances",
+     "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+     "date": "2026-12-15"
+    }
+   },
+   {
+    "texte": "Limiter strictement le regroupement familial.",
+    "theme": "immigration",
+    "source": {
+     "titre": "Immigration et assimilation",
+     "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+     "date": "2026-12-15"
+    }
+   },
+   {
+    "texte": "Recruter 10 000 policiers et gendarmes supplémentaires nets en cinq ans.",
+    "theme": "securite",
+    "source": {
+     "titre": "Sécurité",
+     "url": "https://www.debout-la-france.fr/projet/securite/",
+     "date": "2026-12-04"
+    }
+   },
+   {
+    "texte": "Porter de 8 500 à 13 000 le nombre de nouveaux médecins diplômés chaque année.",
+    "theme": "sante",
+    "source": {
+     "titre": "Debout la France – Projet : santé",
+     "url": "https://www.debout-la-france.fr/projet/sante/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Faire reprendre par l'État la totalité de la dette hospitalière.",
+    "theme": "sante",
+    "source": {
+     "titre": "Debout la France – Projet : santé",
+     "url": "https://www.debout-la-france.fr/projet/sante/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Instaurer une présomption de légitime défense pour les policiers ayant fait usage de leur arme",
+    "theme": "securite",
+    "source": {
+     "titre": "Debout la France – Projet : sécurité (30 mesures)",
+     "url": "https://www.debout-la-france.fr/projet/securite/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Créer 40 000 places de prison nouvelles, dont 20 000 par réhabilitation de casernes désaffectées",
+    "theme": "securite",
+    "source": {
+     "titre": "Debout la France – Projet : sécurité (30 mesures)",
+     "url": "https://www.debout-la-france.fr/projet/securite/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Rétablir un service national de trois mois, incluant le permis de conduire financé par l'État",
+    "theme": "societe",
+    "source": {
+     "titre": "Debout la France — Projet : famille",
+     "url": "https://debout-la-france.fr/projet/famille/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Créer un label « F-H » allégeant les cotisations des entreprises qui respectent l'égalité salariale",
+    "theme": "societe",
+    "source": {
+     "titre": "Debout la France — Projet : combat pour les femmes",
+     "url": "https://debout-la-france.fr/projet/combat-pour-les-femmes/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Sortir du commandement intégré de l'OTAN pour regagner l'indépendance militaire et stratégique de la France.",
+    "theme": "europe",
+    "source": {
+     "titre": "Debout la France – Livret Défense nationale, p. 5",
+     "url": "https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf",
+     "date": "2025-04-15"
+    }
+   },
+   {
+    "texte": "Mettre fin au SCAF et se retirer du projet de drone MALE européen pour confier ces développements à l'industrie nationale.",
+    "theme": "europe",
+    "source": {
+     "titre": "Debout la France – Livret Défense nationale, p. 7",
+     "url": "https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf",
+     "date": "2025-04-15"
+    }
+   },
+   {
+    "texte": "Doubler le budget de MaPrimeRénov' en redéployant les aides au solaire et à l'éolien vers un grand programme d'isolation des logements.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Debout la France – Projet : Environnement et énergie",
+     "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Supprimer l'interdiction des véhicules thermiques à l'horizon 2035 imposée par l'Union européenne.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Debout la France – Projet : Transports et automobilistes",
+     "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Mettre fin à l'objectif de zéro artificialisation nette en excluant le terrain des maisons individuelles du calcul de l'artificialisation.",
+    "theme": "logement",
+    "source": {
+     "titre": "Debout la France – Projet Logement : 30 mesures pour une France de propriétaires",
+     "url": "https://www.debout-la-france.fr/projet/logement/",
+     "date": "2026-12-17"
+    }
+   },
+   {
+    "texte": "Instaurer une « Maison à 1 euro » pour les biens abandonnés des zones en fort recul démographique, attribuée par le maire à un non-propriétaire.",
+    "theme": "logement",
+    "source": {
+     "titre": "Debout la France – Projet Logement : 30 mesures pour une France de propriétaires",
+     "url": "https://www.debout-la-france.fr/projet/logement/",
+     "date": "2026-12-17"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://www.debout-la-france.fr",
+   "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+   "photo": "https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan,_homme_politique_fran%C3%A7ais.jpg",
+   "logo": "https://commons.wikimedia.org/wiki/File:Debout_la_France_logo_(2017).svg"
   },
-  {
-    "id": "philippot",
-    "dataGouv": "florian-philippot",
-    "nom": "Florian Philippot",
-    "nomFamille": "Philippot",
-    "parti": "Les Patriotes",
-    "photo": "/photos/philippot.jpg",
-    "photoCredit": "Films et documetnaires — CC BY 4.0 — Wikimedia Commons",
-    "bio": "Ancien vice-président du Front national, président des Patriotes. Souverainiste, il défend la sortie de l'UE, de l'euro et de l'OTAN. Il a indiqué qu'il se retirerait si Philippe de Villiers se présentait.",
-    "propositions": [
-      {
-        "texte": "Faire sortir la France de l’Union européenne.",
-        "theme": "europe",
-        "source": {
-          "titre": "Grandes orientations pour un projet patriote",
-          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-          "date": "2026-09-24"
-        }
-      },
-      {
-        "texte": "Créer un référendum d’initiative citoyenne sur tout sujet et l’inscrire dans la Constitution.",
-        "theme": "institutions",
-        "source": {
-          "titre": "Grandes orientations pour un projet patriote",
-          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-          "date": "2026-09-24"
-        }
-      },
-      {
-        "texte": "Rétablir le monopole public national d’EDF.",
-        "theme": "ecologie",
-        "source": {
-          "titre": "Grandes orientations pour un projet patriote",
-          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-          "date": "2026-09-24"
-        }
-      },
-      {
-        "texte": "Baisser l’âge de départ à la retraite si les Français le désirent.",
-        "theme": "travail",
-        "source": {
-          "titre": "Grandes orientations pour un projet patriote",
-          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-          "date": "2026-09-24"
-        }
-      },
-      {
-        "texte": "Rétablir les prix planchers pour assurer un revenu décent aux agriculteurs (selon le projet, uniquement possible en quittant l’UE).",
-        "theme": "economie",
-        "source": {
-          "titre": "Grandes orientations pour un projet patriote",
-          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-          "date": "2026-09-24"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://lespatriotes.fr",
-      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
-      "photo": "https://commons.wikimedia.org/wiki/File:Florian_Philippot.jpg"
-    },
-    "sitesCampagne": [
-      "les-patriotes.fr",
-      "lespatriotes.fr",
-      "lafrancede2027.fr"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": null,
-    "logoCredit": null
+  "sitesCampagne": [
+   "debout-la-france.fr",
+   "dupontaignan.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": "/logos/dupont-aignan.png",
+  "logoCredit": "Logo de Debout la France — domaine public — Wikimedia Commons"
+ },
+ {
+  "id": "philippot",
+  "dataGouv": "florian-philippot",
+  "nom": "Florian Philippot",
+  "nomFamille": "Philippot",
+  "parti": "Les Patriotes",
+  "photo": "/photos/philippot.jpg",
+  "photoCredit": "Films et documetnaires — CC BY 4.0 — Wikimedia Commons",
+  "bio": "Ancien vice-président du Front national, président des Patriotes. Souverainiste, il défend la sortie de l'UE, de l'euro et de l'OTAN. Il a indiqué qu'il se retirerait si Philippe de Villiers se présentait.",
+  "propositions": [
+   {
+    "texte": "Faire sortir la France de l’Union européenne.",
+    "theme": "europe",
+    "source": {
+     "titre": "Grandes orientations pour un projet patriote",
+     "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09-24"
+    }
+   },
+   {
+    "texte": "Créer un référendum d’initiative citoyenne sur tout sujet et l’inscrire dans la Constitution.",
+    "theme": "institutions",
+    "source": {
+     "titre": "Grandes orientations pour un projet patriote",
+     "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09-24"
+    }
+   },
+   {
+    "texte": "Rétablir le monopole public national d’EDF.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Grandes orientations pour un projet patriote",
+     "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09-24"
+    }
+   },
+   {
+    "texte": "Baisser l’âge de départ à la retraite si les Français le désirent.",
+    "theme": "travail",
+    "source": {
+     "titre": "Grandes orientations pour un projet patriote",
+     "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09-24"
+    }
+   },
+   {
+    "texte": "Rétablir les prix planchers pour assurer un revenu décent aux agriculteurs (selon le projet, uniquement possible en quittant l’UE).",
+    "theme": "economie",
+    "source": {
+     "titre": "Grandes orientations pour un projet patriote",
+     "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09-24"
+    }
+   },
+   {
+    "texte": "Supprimer les Agences régionales de santé (ARS).",
+    "theme": "sante",
+    "source": {
+     "titre": "Les Patriotes – Projet pour la France 2026 (PDF), section Santé",
+     "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Assurer une liberté vaccinale pour tous les citoyens et les soignants.",
+    "theme": "sante",
+    "source": {
+     "titre": "Les Patriotes – Projet pour la France 2026 (PDF), section Santé",
+     "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Réinstaurer les peines planchers",
+    "theme": "securite",
+    "source": {
+     "titre": "Les Patriotes – Grandes orientations pour un projet patriote 2026-2027 (p. 11)",
+     "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Construire les dizaines de milliers de places de prison qui manquent",
+    "theme": "securite",
+    "source": {
+     "titre": "Les Patriotes – Grandes orientations pour un projet patriote 2026-2027 (p. 11)",
+     "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Quitter l'OTAN, première condition de l'indépendance de la France sur la scène internationale.",
+    "theme": "europe",
+    "source": {
+     "titre": "Les Patriotes – Projet pour la France 2026, p. 10",
+     "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09-30"
+    }
+   },
+   {
+    "texte": "Rejeter la création d'une armée européenne.",
+    "theme": "europe",
+    "source": {
+     "titre": "Les Patriotes – Projet pour la France 2026, p. 10",
+     "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09-30"
+    }
+   },
+   {
+    "texte": "Décréter un moratoire total et définitif sur l'éolien et démanteler les éoliennes installées.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Les Patriotes – Projet pour la France 2026 (PDF, section Énergie)",
+     "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Préserver la voiture thermique au-delà de 2035.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Les Patriotes – Projet pour la France 2026 (PDF)",
+     "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-12-27"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://lespatriotes.fr",
+   "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+   "photo": "https://commons.wikimedia.org/wiki/File:Florian_Philippot.jpg"
   },
-  {
-    "id": "asselineau",
-    "dataGouv": "francois-asselineau",
-    "nom": "François Asselineau",
-    "nomFamille": "Asselineau",
-    "parti": "Union populaire républicaine",
-    "photo": "/photos/asselineau.jpg",
-    "photoCredit": "Union Populaire Républicaine — CC BY-SA 4.0 — Wikimedia Commons",
-    "bio": "Fondateur et président de l'Union populaire républicaine, candidat à la présidentielle en 2017 (0,92 %) et 2022 (parrainages insuffisants). Il défend la sortie de l'Union européenne, de l'euro et de l'OTAN.",
-    "propositions": [
-      {
-        "texte": "Déclencher l’article 50 pour faire sortir la France de l’Union européenne.",
-        "theme": "europe",
-        "source": {
-          "titre": "François Asselineau invité de François Boulo sur Praxis",
-          "url": "https://upr.fr/medias/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026",
-          "date": "2026-12-12"
-        }
-      },
-      {
-        "texte": "Faire sortir la France de l’OTAN.",
-        "theme": "europe",
-        "source": {
-          "titre": "François Asselineau invité de François Boulo sur Praxis",
-          "url": "https://upr.fr/medias/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026",
-          "date": "2026-12-12"
-        }
-      },
-      {
-        "texte": "Revaloriser le salaire minimum.",
-        "theme": "travail",
-        "source": {
-          "titre": "François Asselineau reçoit Georges Kuzmanovic de Fréquence populaire",
-          "url": "https://upr.fr/medias/francois-asselineau-recoit-georges-kuzmanovic-de-frequence-populaire-11-09-2026",
-          "date": "2026-09-11"
-        }
-      },
-      {
-        "texte": "Inscrire la retraite par répartition dans la Constitution.",
-        "theme": "travail",
-        "source": {
-          "titre": "François Asselineau invité de Lucas del Castillo sur Radio VL",
-          "url": "https://upr.fr/medias/francois-asselineau-invite-de-lucas-del-castillo-sur-radio-vl-18-12-2026",
-          "date": "2026-12-20"
-        }
-      },
-      {
-        "texte": "Instaurer un référendum d’initiative citoyenne.",
-        "theme": "institutions",
-        "source": {
-          "titre": "Discours de rentrée 2026 de François Asselineau",
-          "url": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
-          "date": "2026-09-30"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://www.upr.fr",
-      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
-      "photo": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_ASSELINEAU.jpg",
-      "logo": "https://commons.wikimedia.org/wiki/File:Logo_UPR.png"
-    },
-    "sitesCampagne": [
-      "upr.fr"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": "/logos/asselineau.png",
-    "logoCredit": "Logo de l'Union populaire républicaine — domaine public — Wikimedia Commons"
+  "sitesCampagne": [
+   "les-patriotes.fr",
+   "lespatriotes.fr",
+   "lafrancede2027.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": null,
+  "logoCredit": null
+ },
+ {
+  "id": "asselineau",
+  "dataGouv": "francois-asselineau",
+  "nom": "François Asselineau",
+  "nomFamille": "Asselineau",
+  "parti": "Union populaire républicaine",
+  "photo": "/photos/asselineau.jpg",
+  "photoCredit": "Union Populaire Républicaine — CC BY-SA 4.0 — Wikimedia Commons",
+  "bio": "Fondateur et président de l'Union populaire républicaine, candidat à la présidentielle en 2017 (0,92 %) et 2022 (parrainages insuffisants). Il défend la sortie de l'Union européenne, de l'euro et de l'OTAN.",
+  "propositions": [
+   {
+    "texte": "Déclencher l’article 50 pour faire sortir la France de l’Union européenne.",
+    "theme": "europe",
+    "source": {
+     "titre": "François Asselineau invité de François Boulo sur Praxis",
+     "url": "https://upr.fr/medias/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026",
+     "date": "2026-12-12"
+    }
+   },
+   {
+    "texte": "Faire sortir la France de l’OTAN.",
+    "theme": "europe",
+    "source": {
+     "titre": "François Asselineau invité de François Boulo sur Praxis",
+     "url": "https://upr.fr/medias/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026",
+     "date": "2026-12-12"
+    }
+   },
+   {
+    "texte": "Revaloriser le salaire minimum.",
+    "theme": "travail",
+    "source": {
+     "titre": "François Asselineau reçoit Georges Kuzmanovic de Fréquence populaire",
+     "url": "https://upr.fr/medias/francois-asselineau-recoit-georges-kuzmanovic-de-frequence-populaire-11-09-2026",
+     "date": "2026-09-11"
+    }
+   },
+   {
+    "texte": "Inscrire la retraite par répartition dans la Constitution.",
+    "theme": "travail",
+    "source": {
+     "titre": "François Asselineau invité de Lucas del Castillo sur Radio VL",
+     "url": "https://upr.fr/medias/francois-asselineau-invite-de-lucas-del-castillo-sur-radio-vl-18-12-2026",
+     "date": "2026-12-20"
+    }
+   },
+   {
+    "texte": "Instaurer un référendum d’initiative citoyenne.",
+    "theme": "institutions",
+    "source": {
+     "titre": "Discours de rentrée 2026 de François Asselineau",
+     "url": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
+     "date": "2026-09-30"
+    }
+   },
+   {
+    "texte": "Récompenser les entreprises respectant l'égalité salariale femmes-hommes par un abattement supplémentaire de 5 % de charges",
+    "theme": "societe",
+    "source": {
+     "titre": "UPR — Programme 2022 (égalité salariale)",
+     "url": "https://www.upr.fr/notre-programme/programme-2022",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Sortir de l'euro et revenir à une monnaie nationale, le franc.",
+    "theme": "europe",
+    "source": {
+     "titre": "UPR – Le retour au franc",
+     "url": "https://www.upr.fr/le-retour-au-franc",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Garantir l'incessibilité de l'arme nucléaire française et du siège permanent de la France au Conseil de sécurité de l'ONU.",
+    "theme": "europe",
+    "source": {
+     "titre": "UPR – Nos fondamentaux",
+     "url": "https://www.upr.fr/nos-fondamentaux",
+     "date": "2026-12-27"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://www.upr.fr",
+   "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+   "photo": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_ASSELINEAU.jpg",
+   "logo": "https://commons.wikimedia.org/wiki/File:Logo_UPR.png"
   },
-  {
-    "id": "polony",
-    "dataGouv": "natacha-polony",
-    "nom": "Natacha Polony",
-    "nomFamille": "Polony",
-    "parti": "Nous sommes la France",
-    "photo": "/photos/polony.jpg",
-    "photoCredit": "Georges Biard — CC BY-SA 3.0 — Wikimedia Commons",
-    "bio": "Journaliste et essayiste, ancienne directrice de la rédaction de Marianne. Candidate déclarée à la présidentielle de 2027 sur une ligne républicaine et souverainiste, centrée sur l'école et le débat démocratique.",
-    "propositions": [
-      {
-        "texte": "Augmenter de 250 euros par mois les salaires nets jusqu’à 4 500 euros brut.",
-        "theme": "travail",
-        "source": {
-          "titre": "Discours du premier meeting — Le pouvoir d’achat",
-          "url": "https://www.npolony.fr/discours/premier-meeting/le-pouvoir-d-achat",
-          "date": "2026-12-12"
-        }
-      },
-      {
-        "texte": "Créer un fonds souverain d’au moins 400 milliards d’euros pour l’investissement productif.",
-        "theme": "economie",
-        "source": {
-          "titre": "Discours du premier meeting — Un New Deal productif",
-          "url": "https://www.npolony.fr/discours/premier-meeting/un-new-deal-productif",
-          "date": "2026-12-12"
-        }
-      },
-      {
-        "texte": "Augmenter d’au moins 20 % la rémunération des professeurs.",
-        "theme": "education",
-        "source": {
-          "titre": "Refonder un système éducatif qui garantit la promesse républicaine",
-          "url": "https://www.npolony.fr/projet/ecole",
-          "date": "2026-12-21"
-        }
-      },
-      {
-        "texte": "Instaurer un référendum d’initiative citoyenne.",
-        "theme": "institutions",
-        "source": {
-          "titre": "Discours du premier meeting — Responsabilité politique et souveraineté populaire",
-          "url": "https://www.npolony.fr/discours/premier-meeting/responsabilite-politique-et-souverainete-populaire",
-          "date": "2026-12-12"
-        }
-      },
-      {
-        "texte": "Déployer 20 000 médecins de plus dans les déserts médicaux via un service territorial obligatoire de trois ans pour les nouveaux médecins.",
-        "theme": "sante",
-        "source": {
-          "titre": "Discours du premier meeting — La santé",
-          "url": "https://www.npolony.fr/discours/premier-meeting/la-sante",
-          "date": "2026-12-12"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://www.npolony.fr",
-      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
-      "photo": "https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg"
-    },
-    "sitesCampagne": [
-      "npolony.fr"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": null,
-    "logoCredit": null
+  "sitesCampagne": [
+   "upr.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": "/logos/asselineau.png",
+  "logoCredit": "Logo de l'Union populaire républicaine — domaine public — Wikimedia Commons"
+ },
+ {
+  "id": "polony",
+  "dataGouv": "natacha-polony",
+  "nom": "Natacha Polony",
+  "nomFamille": "Polony",
+  "parti": "Nous sommes la France",
+  "photo": "/photos/polony.jpg",
+  "photoCredit": "Georges Biard — CC BY-SA 3.0 — Wikimedia Commons",
+  "bio": "Journaliste et essayiste, ancienne directrice de la rédaction de Marianne. Candidate déclarée à la présidentielle de 2027 sur une ligne républicaine et souverainiste, centrée sur l'école et le débat démocratique.",
+  "propositions": [
+   {
+    "texte": "Augmenter de 250 euros par mois les salaires nets jusqu’à 4 500 euros brut.",
+    "theme": "travail",
+    "source": {
+     "titre": "Discours du premier meeting — Le pouvoir d’achat",
+     "url": "https://www.npolony.fr/discours/premier-meeting/le-pouvoir-d-achat",
+     "date": "2026-12-12"
+    }
+   },
+   {
+    "texte": "Créer un fonds souverain d’au moins 400 milliards d’euros pour l’investissement productif.",
+    "theme": "economie",
+    "source": {
+     "titre": "Discours du premier meeting — Un New Deal productif",
+     "url": "https://www.npolony.fr/discours/premier-meeting/un-new-deal-productif",
+     "date": "2026-12-12"
+    }
+   },
+   {
+    "texte": "Augmenter d’au moins 20 % la rémunération des professeurs.",
+    "theme": "education",
+    "source": {
+     "titre": "Refonder un système éducatif qui garantit la promesse républicaine",
+     "url": "https://www.npolony.fr/projet/ecole",
+     "date": "2026-12-21"
+    }
+   },
+   {
+    "texte": "Instaurer un référendum d’initiative citoyenne.",
+    "theme": "institutions",
+    "source": {
+     "titre": "Discours du premier meeting — Responsabilité politique et souveraineté populaire",
+     "url": "https://www.npolony.fr/discours/premier-meeting/responsabilite-politique-et-souverainete-populaire",
+     "date": "2026-12-12"
+    }
+   },
+   {
+    "texte": "Déployer 20 000 médecins de plus dans les déserts médicaux via un service territorial obligatoire de trois ans pour les nouveaux médecins.",
+    "theme": "sante",
+    "source": {
+     "titre": "Discours du premier meeting — La santé",
+     "url": "https://www.npolony.fr/discours/premier-meeting/la-sante",
+     "date": "2026-12-12"
+    }
+   },
+   {
+    "texte": "Garantir aux patients les plus fragiles un médecin ou une équipe traitante sous 6 mois.",
+    "theme": "sante",
+    "source": {
+     "titre": "Natacha Polony – Projet : médecin",
+     "url": "https://www.npolony.fr/projet/medecin",
+     "date": "2026-11-23"
+    }
+   },
+   {
+    "texte": "Créer ou labelliser 500 maisons de santé.",
+    "theme": "sante",
+    "source": {
+     "titre": "Natacha Polony – Projet : médecin",
+     "url": "https://www.npolony.fr/projet/medecin",
+     "date": "2026-11-23"
+    }
+   },
+   {
+    "texte": "Instaurer des peines planchers de prison ferme, courtes et immédiates dès la première condamnation pour violence, infraction avec arme ou narcotrafic",
+    "theme": "securite",
+    "source": {
+     "titre": "Natacha Polony – 15 mesures du programme (mesure 10, p. 13)",
+     "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Rendre imprescriptibles les viols et agressions sexuelles commis sur des mineurs",
+    "theme": "securite",
+    "source": {
+     "titre": "Natacha Polony – 15 mesures du programme (p. 18)",
+     "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Faire de la lutte contre la pédocriminalité et l'inceste la grande cause du quinquennat",
+    "theme": "societe",
+    "source": {
+     "titre": "15 mesures pour changer la France — mesure 15, Protection de l'enfance (Natacha Polony 2027)",
+     "url": "https://www.npolony.fr/projet/mesures",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Exiger que 90 % de la part nationale des recettes douanières reviennent au pays de destination finale des marchandises, 10 % restant au pays d'entrée.",
+    "theme": "europe",
+    "source": {
+     "titre": "Discours de Natacha Polony – premier meeting (12 décembre 2026)",
+     "url": "https://www.npolony.fr/discours/premier-meeting",
+     "date": "2026-12-12"
+    }
+   },
+   {
+    "texte": "Relancer le programme nucléaire, notamment la recherche sur les réacteurs de quatrième génération, ASTRID, le thorium et la fusion.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Natacha Polony – Discours du premier meeting",
+     "url": "https://www.npolony.fr/discours/premier-meeting",
+     "date": "2026-12-12"
+    }
+   },
+   {
+    "texte": "Multiplier par dix la réutilisation des eaux usées traitées d'ici 2030.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Natacha Polony – 15 mesures pour changer la France (PDF, mesure 14 : Grand Plan Eau)",
+     "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Plafonner les loyers selon un système national de points, inspiré du modèle néerlandais, et geler les loyers plafonnés pendant cinq ans.",
+    "theme": "logement",
+    "source": {
+     "titre": "Natacha Polony – « 15 mesures pour changer la France », mesure 4 : Logement",
+     "url": "https://www.npolony.fr/projet/mesures",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Taxer davantage les multipropriétaires dans les zones tendues où sévit la pénurie de logements.",
+    "theme": "logement",
+    "source": {
+     "titre": "Natacha Polony – Discours du premier meeting, 12 décembre 2026 (Espace Charenton, Paris)",
+     "url": "https://www.npolony.fr/discours/premier-meeting",
+     "date": "2026-12-12"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://www.npolony.fr",
+   "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+   "photo": "https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg"
   },
-  {
-    "id": "kazib",
-    "dataGouv": "anasse-kazib",
-    "nom": "Anasse Kazib",
-    "nomFamille": "Kazib",
-    "parti": "Révolution permanente",
-    "photo": "/photos/kazib.jpg",
-    "photoCredit": "PabloMorao27 — CC BY-SA 4.0 — Wikimedia Commons",
-    "bio": "Syndicaliste cheminot (SUD-Rail) et porte-parole de Révolution permanente. Candidat déclaré depuis le 1er juin 2026, sur une ligne anticapitaliste et révolutionnaire.",
-    "propositions": [
-      {
-        "texte": "Porter le SMIC à 2 000 € net.",
-        "theme": "travail",
-        "source": {
-          "titre": "Notre programme — Axe 1 : Vivre, et plus survivre (anasse2027.fr)",
-          "url": "https://anasse2027.fr/programme",
-          "date": "2026-12-24"
-        }
-      },
-      {
-        "texte": "Instaurer la semaine de 28 heures sans baisse de salaire.",
-        "theme": "travail",
-        "source": {
-          "titre": "Notre programme — Axe 2 : Confisquer le pouvoir aux patrons (anasse2027.fr)",
-          "url": "https://anasse2027.fr/programme",
-          "date": "2026-12-24"
-        }
-      },
-      {
-        "texte": "Fixer la retraite à 60 ans, ou 55 ans pour les métiers pénibles, sans condition d’annuités.",
-        "theme": "travail",
-        "source": {
-          "titre": "Notre programme — Axe 1 : Vivre, et plus survivre (anasse2027.fr)",
-          "url": "https://anasse2027.fr/programme",
-          "date": "2026-12-24"
-        }
-      },
-      {
-        "texte": "Exproprier les secteurs stratégiques (énergie, transports, banques, santé…) et les placer sous le contrôle des travailleurs.",
-        "theme": "economie",
-        "source": {
-          "titre": "Notre programme — Axe 2 : Confisquer le pouvoir aux patrons (anasse2027.fr)",
-          "url": "https://anasse2027.fr/programme",
-          "date": "2026-12-24"
-        }
-      },
-      {
-        "texte": "Régulariser tous les sans-papiers, avec liberté de circulation et d’installation.",
-        "theme": "immigration",
-        "source": {
-          "titre": "Notre programme — Axe 3 : Unifier la nouvelle classe ouvrière (anasse2027.fr)",
-          "url": "https://anasse2027.fr/programme",
-          "date": "2026-12-24"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://www.revolutionpermanente.fr",
-      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
-      "photo": "https://commons.wikimedia.org/wiki/File:Anasse_Kazib,_d%C3%A9cembre_2021.jpg"
-    },
-    "sitesCampagne": [
-      "revolutionpermanente.fr",
-      "anasse2027.fr"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": null,
-    "logoCredit": null
+  "sitesCampagne": [
+   "npolony.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": null,
+  "logoCredit": null
+ },
+ {
+  "id": "kazib",
+  "dataGouv": "anasse-kazib",
+  "nom": "Anasse Kazib",
+  "nomFamille": "Kazib",
+  "parti": "Révolution permanente",
+  "photo": "/photos/kazib.jpg",
+  "photoCredit": "PabloMorao27 — CC BY-SA 4.0 — Wikimedia Commons",
+  "bio": "Syndicaliste cheminot (SUD-Rail) et porte-parole de Révolution permanente. Candidat déclaré depuis le 1er juin 2026, sur une ligne anticapitaliste et révolutionnaire.",
+  "propositions": [
+   {
+    "texte": "Porter le SMIC à 2 000 € net.",
+    "theme": "travail",
+    "source": {
+     "titre": "Notre programme — Axe 1 : Vivre, et plus survivre (anasse2027.fr)",
+     "url": "https://anasse2027.fr/programme",
+     "date": "2026-12-24"
+    }
+   },
+   {
+    "texte": "Instaurer la semaine de 28 heures sans baisse de salaire.",
+    "theme": "travail",
+    "source": {
+     "titre": "Notre programme — Axe 2 : Confisquer le pouvoir aux patrons (anasse2027.fr)",
+     "url": "https://anasse2027.fr/programme",
+     "date": "2026-12-24"
+    }
+   },
+   {
+    "texte": "Fixer la retraite à 60 ans, ou 55 ans pour les métiers pénibles, sans condition d’annuités.",
+    "theme": "travail",
+    "source": {
+     "titre": "Notre programme — Axe 1 : Vivre, et plus survivre (anasse2027.fr)",
+     "url": "https://anasse2027.fr/programme",
+     "date": "2026-12-24"
+    }
+   },
+   {
+    "texte": "Exproprier les secteurs stratégiques (énergie, transports, banques, santé…) et les placer sous le contrôle des travailleurs.",
+    "theme": "economie",
+    "source": {
+     "titre": "Notre programme — Axe 2 : Confisquer le pouvoir aux patrons (anasse2027.fr)",
+     "url": "https://anasse2027.fr/programme",
+     "date": "2026-12-24"
+    }
+   },
+   {
+    "texte": "Régulariser tous les sans-papiers, avec liberté de circulation et d’installation.",
+    "theme": "immigration",
+    "source": {
+     "titre": "Notre programme — Axe 3 : Unifier la nouvelle classe ouvrière (anasse2027.fr)",
+     "url": "https://anasse2027.fr/programme",
+     "date": "2026-12-24"
+    }
+   },
+   {
+    "texte": "Abroger les lois qualifiées de sécuritaires, racistes et islamophobes, à commencer par la loi de 2004",
+    "theme": "securite",
+    "source": {
+     "titre": "Anasse Kazib 2027 – Programme (Axe 4)",
+     "url": "https://anasse2027.fr/programme",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Dissoudre les corps spéciaux de police",
+    "theme": "securite",
+    "source": {
+     "titre": "Anasse Kazib 2027 – Programme (Axe 4)",
+     "url": "https://anasse2027.fr/programme",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Avortement, PMA, transitions libres et gratuits",
+    "theme": "societe",
+    "source": {
+     "titre": "Programme d'Anasse Kazib 2027",
+     "url": "https://anasse2027.fr/programme",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Retirer les troupes françaises déployées à l'étranger.",
+    "theme": "europe",
+    "source": {
+     "titre": "Dépliant Anasse Kazib 2027, p. 4 (axe 5)",
+     "url": "https://anasse2027.fr/programme/depliant-anasse-2027.pdf",
+     "date": "2026-10-27"
+    }
+   },
+   {
+    "texte": "Démanteler l'appareil militaire français et ne plus consacrer de financement à la guerre.",
+    "theme": "europe",
+    "source": {
+     "titre": "Dépliant Anasse Kazib 2027, p. 4 (axe 5)",
+     "url": "https://anasse2027.fr/programme/depliant-anasse-2027.pdf",
+     "date": "2026-10-27"
+    }
+   },
+   {
+    "texte": "Exproprier les entreprises du secteur de l'énergie et les placer sous le contrôle des travailleurs.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Anasse Kazib 2027 – Programme",
+     "url": "https://anasse2027.fr/programme",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Exproprier les logements vides.",
+    "theme": "logement",
+    "source": {
+     "titre": "Anasse Kazib 2027 – Dépliant de campagne (premières mesures)",
+     "url": "https://anasse2027.fr/programme/depliant-anasse-2027.pdf",
+     "date": "2026-10-27"
+    }
+   },
+   {
+    "texte": "Plafonner et geler les loyers.",
+    "theme": "logement",
+    "source": {
+     "titre": "Anasse Kazib 2027 – Dépliant de campagne (premières mesures)",
+     "url": "https://anasse2027.fr/programme/depliant-anasse-2027.pdf",
+     "date": "2026-10-27"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://www.revolutionpermanente.fr",
+   "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+   "photo": "https://commons.wikimedia.org/wiki/File:Anasse_Kazib,_d%C3%A9cembre_2021.jpg"
   },
-  {
-    "id": "labib",
-    "dataGouv": "selma-labib",
-    "nom": "Selma Labib",
-    "nomFamille": "Labib",
-    "parti": "NPA-Révolutionnaires",
-    "photo": null,
-    "photoCredit": null,
-    "bio": "Conductrice de bus de 30 ans, porte-parole du NPA-Révolutionnaires, désignée candidate en juin 2026. Elle veut porter une voix ouvrière et indépendante, dans la lignée d'Olivier Besancenot et Philippe Poutou.",
-    "propositions": [
-      {
-        "texte": "Augmenter les salaires d’au moins 400 euros.",
-        "theme": "travail",
-        "source": {
-          "titre": "De 2026 à 2027… la lutte continue !",
-          "url": "https://www.npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue",
-          "date": "2026-12-21"
-        }
-      },
-      {
-        "texte": "Interdire les licenciements.",
-        "theme": "travail",
-        "source": {
-          "titre": "De 2026 à 2027… la lutte continue !",
-          "url": "https://www.npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue",
-          "date": "2026-12-21"
-        }
-      },
-      {
-        "texte": "Exproprier les grands groupes sans indemnités ni rachat.",
-        "theme": "economie",
-        "source": {
-          "titre": "Compte-rendu du meeting du 28 novembre de lancement de notre campagne pour la Présidentielle à Paris",
-          "url": "https://www.npa-revolutionnaires.org/articles/compte-rendu-du-meeting-du-28-novembre-de-lancement-de-notre-campagne-pour-la-presidentielle-a-paris",
-          "date": "2026-12-12"
-        }
-      },
-      {
-        "texte": "Ouvrir les frontières.",
-        "theme": "immigration",
-        "source": {
-          "titre": "De 2026 à 2027… la lutte continue !",
-          "url": "https://www.npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue",
-          "date": "2026-12-21"
-        }
-      }
-    ],
-    "liens": {
-      "site": "https://www.npa-revolutionnaires.org",
-      "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
-    },
-    "sitesCampagne": [
-      "npa-revolutionnaires.org"
-    ],
-    "statut": "declare",
-    "misAJour": "2026-12-24",
-    "logo": null,
-    "logoCredit": null
-  }
+  "sitesCampagne": [
+   "revolutionpermanente.fr",
+   "anasse2027.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": null,
+  "logoCredit": null
+ },
+ {
+  "id": "labib",
+  "dataGouv": "selma-labib",
+  "nom": "Selma Labib",
+  "nomFamille": "Labib",
+  "parti": "NPA-Révolutionnaires",
+  "photo": null,
+  "photoCredit": null,
+  "bio": "Conductrice de bus de 30 ans, porte-parole du NPA-Révolutionnaires, désignée candidate en juin 2026. Elle veut porter une voix ouvrière et indépendante, dans la lignée d'Olivier Besancenot et Philippe Poutou.",
+  "propositions": [
+   {
+    "texte": "Augmenter les salaires d’au moins 400 euros.",
+    "theme": "travail",
+    "source": {
+     "titre": "De 2026 à 2027… la lutte continue !",
+     "url": "https://www.npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue",
+     "date": "2026-12-21"
+    }
+   },
+   {
+    "texte": "Interdire les licenciements.",
+    "theme": "travail",
+    "source": {
+     "titre": "De 2026 à 2027… la lutte continue !",
+     "url": "https://www.npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue",
+     "date": "2026-12-21"
+    }
+   },
+   {
+    "texte": "Exproprier les grands groupes sans indemnités ni rachat.",
+    "theme": "economie",
+    "source": {
+     "titre": "Compte-rendu du meeting du 28 novembre de lancement de notre campagne pour la Présidentielle à Paris",
+     "url": "https://www.npa-revolutionnaires.org/articles/compte-rendu-du-meeting-du-28-novembre-de-lancement-de-notre-campagne-pour-la-presidentielle-a-paris",
+     "date": "2026-12-12"
+    }
+   },
+   {
+    "texte": "Ouvrir les frontières.",
+    "theme": "immigration",
+    "source": {
+     "titre": "De 2026 à 2027… la lutte continue !",
+     "url": "https://www.npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue",
+     "date": "2026-12-21"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://www.npa-revolutionnaires.org",
+   "candidature": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+  },
+  "sitesCampagne": [
+   "npa-revolutionnaires.org"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-24",
+  "logo": null,
+  "logoCredit": null
+ },
+ {
+  "id": "becht",
+  "dataGouv": "olivier-becht",
+  "nom": "Olivier Becht",
+  "nomFamille": "Becht",
+  "parti": "Sans étiquette (Le Projet France)",
+  "bio": "Magistrat administratif de formation (Sciences Po, ENA), né en 1976 à Strasbourg, Olivier Becht a été maire de Rixheim (2008-2017) puis député du Haut-Rhin (2017-2022, puis depuis 2024). Ministre délégué chargé du Commerce extérieur, de l’Attractivité et des Français de l’étranger (2022-2024), il a présidé le groupe Agir ensemble. Candidat « sans étiquette » à la présidentielle de 2027 depuis septembre 2026, il porte « Le Projet France ».",
+  "propositions": [
+   {
+    "texte": "Supprimer la moitié des normes et procédures en deux ans, sans renoncer aux exigences de sécurité, de santé ou d’environnement.",
+    "theme": "economie",
+    "source": {
+     "titre": "Le Projet France, partie 4 « Un nouveau modèle économique » (becht2027.fr)",
+     "url": "https://becht2027.fr/chapitre/partie-4/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Instaurer un CDI universel garantissant un revenu à tous, qui remplace l’assurance chômage, le revenu de solidarité et les aides au logement.",
+    "theme": "travail",
+    "source": {
+     "titre": "Le Projet France, partie 5 « Un nouveau modèle social » (becht2027.fr)",
+     "url": "https://becht2027.fr/chapitre/partie-5/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Lancer la filière des carburants de synthèse, à base d’hydrogène et de carbone capté, pour remplacer kérosène, fioul, essence et diesel.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Le Projet France, partie 4 « Un nouveau modèle économique » (becht2027.fr)",
+     "url": "https://becht2027.fr/chapitre/partie-4/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Instaurer un référendum d’initiative citoyenne sur tout sujet de l’article 34 de la Constitution, avec les signatures de 2 % du corps électoral.",
+    "theme": "institutions",
+    "source": {
+     "titre": "Le Projet France, partie 8 « Organisation de la République et des Libertés » (becht2027.fr)",
+     "url": "https://becht2027.fr/chapitre/partie-8/",
+     "date": "2026-12-27"
+    }
+   },
+   {
+    "texte": "Créer une Confédération européenne, d’abord de 6 à 10 États volontaires autour de l’axe franco-allemand, au sein d’une « Europe des 3 cercles ».",
+    "theme": "europe",
+    "source": {
+     "titre": "Le Projet France, partie 9 « Un nouveau modèle de rayonnement » (becht2027.fr)",
+     "url": "https://becht2027.fr/chapitre/partie-9/",
+     "date": "2026-12-27"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://becht2027.fr",
+   "candidature": "https://www.parlons-politique.fr/elections/candidature-presidentielle-2027-olivier-becht-mise-sur-lindependance-pour-convaincre-les-electeurs-eloignes-des-partis_27747/",
+   "programme": "https://becht2027.fr/projet-france/le-livre/",
+   "photo": "https://commons.wikimedia.org/wiki/File:Olivier_Becht_2.jpg"
+  },
+  "sitesCampagne": [
+   "becht2027.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-27",
+  "photo": "/photos/becht.jpg",
+  "photoCredit": "Jean-Luc Hauser — CC BY-SA 4.0 — Wikimedia Commons"
+ },
+ {
+  "id": "branco",
+  "dataGouv": "juan-branco",
+  "nom": "Juan Branco",
+  "nomFamille": "Branco",
+  "parti": "Les Ruches Françaises (Les Ruches)",
+  "bio": "Écrivain et docteur en droit (thèse soutenue en 2014 à l'ENS), il a conseillé WikiLeaks et Julian Assange à partir de 2015 et publié plusieurs ouvrages sur Emmanuel Macron. Il annonce sa candidature à la présidentielle de 2027 le 19 décembre 2025 sur Sud Radio ; le mouvement Les Ruches Françaises porte sa campagne et son programme « La Voie ».",
+  "propositions": [
+   {
+    "texte": "Soumettre aux Français la création d'un référendum d'initiative citoyenne (RIC) en toutes matières.",
+    "theme": "institutions",
+    "source": {
+     "titre": "Quel RIC propose Juan Branco ? (site Ruches Françaises, extraits de La Voie)",
+     "url": "https://ruches.org/le-projet/questions/referendum-initiative-citoyenne",
+     "date": "2026-07-16"
+    }
+   },
+   {
+    "texte": "Organiser un référendum sur la sortie de l'Union européenne et de l'euro.",
+    "theme": "europe",
+    "source": {
+     "titre": "Juan Branco veut-il sortir de l’Union européenne ? (site Ruches Françaises, extraits de La Voie)",
+     "url": "https://ruches.org/le-projet/questions/union-europeenne-et-euro",
+     "date": "2026-07-16"
+    }
+   },
+   {
+    "texte": "Rétablir l'impôt de solidarité sur la fortune (ISF), avec un précompte sur les droits de succession.",
+    "theme": "economie",
+    "source": {
+     "titre": "Juan Branco veut-il rétablir l’ISF ? (site Ruches Françaises, extraits de La Voie)",
+     "url": "https://ruches.org/le-projet/questions/isf-et-successions",
+     "date": "2026-07-16"
+    }
+   },
+   {
+    "texte": "Construire quatorze réacteurs nucléaires EPR 2.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Juan Branco est-il pour le nucléaire ? (site Ruches Françaises, extraits de La Voie)",
+     "url": "https://ruches.org/le-projet/questions/nucleaire",
+     "date": "2026-07-16"
+    }
+   },
+   {
+    "texte": "Fixer un SMIC d'au moins 1 500 euros nets par mois à temps plein, comme plancher national.",
+    "theme": "travail",
+    "source": {
+     "titre": "Quel SMIC propose Juan Branco ? (site Ruches Françaises, extraits de La Voie)",
+     "url": "https://ruches.org/le-projet/questions/smic",
+     "date": "2026-07-16"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://ruches.org",
+   "candidature": "https://www.sudradio.fr/sud-radio/lavocat-juan-branco-candidat-a-la-presidentielle",
+   "programme": "https://ruches.org/le-projet",
+   "bio": "https://ruches.org/juan-branco",
+   "photo": "https://commons.wikimedia.org/wiki/File:2019_-_Centre_Stage_-_Day_2_VJR21618_(49023696343).jpg"
+  },
+  "sitesCampagne": [
+   "ruches.org"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-27",
+  "photo": "/photos/branco.jpg",
+  "photoCredit": "Vaughn Ridley / Web Summit (via Sportsfile) — CC BY 2.0 — Wikimedia Commons"
+ },
+ {
+  "id": "mikolajczak",
+  "dataGouv": "antoine-mikolajczak",
+  "nom": "Antoine Mikolajczak",
+  "nomFamille": "Mikolajczak",
+  "parti": "Équinoxe",
+  "bio": "Né en 1998 à Paillart (Oise), ingénieur formé à l’ICAM Lille, Antoine Mikolajczak a passé cinq ans à monter des projets énergétiques avec des élus, agriculteurs et habitants. Engagé chez Équinoxe depuis 2024, tête de liste citoyenne aux municipales de 2026, il a été désigné candidat à la présidentielle par les adhérents en avril 2026 (jugement majoritaire).",
+  "propositions": [
+   {
+    "texte": "Élire le président de la République au jugement majoritaire pour un mandat unique de sept ans.",
+    "theme": "institutions",
+    "source": {
+     "titre": "Programme 2027 – Opération Montesquieu : partage du pouvoir",
+     "url": "https://parti-equinoxe.fr/programme-2027/operation-montesquieu-partage-du-pouvoir/",
+     "date": "2026-11-05"
+    }
+   },
+   {
+    "texte": "Instaurer une taxe carbone dont 80 % sont reversés chaque mois aux ménages et 20 % financent la transition.",
+    "theme": "ecologie",
+    "source": {
+     "titre": "Programme 2027 – Récompenser les ménages les plus sobres",
+     "url": "https://parti-equinoxe.fr/programme-2027/recompenser-les-menages-les-plus-sobres/",
+     "date": "2026-11-05"
+    }
+   },
+   {
+    "texte": "Instaurer un compte notionnel dès 2029 avec un âge minimum de départ à la retraite de 63 ans.",
+    "theme": "travail",
+    "source": {
+     "titre": "Chaque génération compte – Notre réforme des retraites",
+     "url": "https://parti-equinoxe.fr/reforme-retraites/",
+     "date": "2026-12-18"
+    }
+   },
+   {
+    "texte": "Conditionner l’installation des médecins libéraux aux besoins prioritaires de chaque territoire.",
+    "theme": "sante",
+    "source": {
+     "titre": "Programme 2027 – Un soignant près de chez vous",
+     "url": "https://parti-equinoxe.fr/programme-2027/un-soignant-pres-de-chez-vous/",
+     "date": "2026-11-05"
+    }
+   },
+   {
+    "texte": "Rétablir l’impôt sur la fortune selon le barème d’avant 2018.",
+    "theme": "economie",
+    "source": {
+     "titre": "Contre-budget 2027 (Équinoxe)",
+     "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+     "date": "2026-11-18"
+    }
+   }
+  ],
+  "liens": {
+   "site": "https://parti-equinoxe.fr/qui-est-antoine-mikolajczak/",
+   "candidature": "https://parti-equinoxe.fr/retour-sur-le-lancement-de-campagne-dequinoxe/",
+   "programme": "https://parti-equinoxe.fr/programme-2027/"
+  },
+  "sitesCampagne": [
+   "parti-equinoxe.fr"
+  ],
+  "statut": "declare",
+  "misAJour": "2026-12-27"
+ }
 ]

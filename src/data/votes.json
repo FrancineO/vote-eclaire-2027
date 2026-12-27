@@ -2,7 +2,8 @@
  "deputes": {
   "le-pen": "PA720614",
   "attal": "PA722190",
-  "batho": "PA335999"
+  "batho": "PA335999",
+  "becht": "PA642935"
  },
  "scrutins": {
   "217": {
@@ -136,6 +137,9 @@
     },
     "batho": {
      "vote": "contre"
+    },
+    "becht": {
+     "vote": "absent"
     }
    }
   },
@@ -270,6 +274,9 @@
     },
     "batho": {
      "vote": "pour"
+    },
+    "becht": {
+     "vote": "absent"
     }
    }
   },
@@ -404,6 +411,9 @@
      "delegation": true
     },
     "batho": {
+     "vote": "absent"
+    },
+    "becht": {
      "vote": "absent"
     }
    }
@@ -541,6 +551,9 @@
     "batho": {
      "vote": "contre",
      "delegation": true
+    },
+    "becht": {
+     "vote": "pour"
     }
    }
   },
@@ -675,6 +688,9 @@
     },
     "batho": {
      "vote": "pour"
+    },
+    "becht": {
+     "vote": "absent"
     }
    }
   },
@@ -808,6 +824,9 @@
      "vote": "absent"
     },
     "batho": {
+     "vote": "absent"
+    },
+    "becht": {
      "vote": "absent"
     }
    }
@@ -945,6 +964,10 @@
     },
     "batho": {
      "vote": "pour"
+    },
+    "becht": {
+     "vote": "pour",
+     "delegation": true
     }
    }
   },
@@ -1080,6 +1103,9 @@
     },
     "batho": {
      "vote": "pour"
+    },
+    "becht": {
+     "vote": "pour"
     }
    }
   },
@@ -1214,6 +1240,9 @@
     },
     "batho": {
      "vote": "contre"
+    },
+    "becht": {
+     "vote": "contre"
     }
    }
   },
@@ -1347,6 +1376,10 @@
      "vote": "pour"
     },
     "batho": {
+     "vote": "pour",
+     "delegation": true
+    },
+    "becht": {
      "vote": "pour",
      "delegation": true
     }

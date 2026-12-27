@@ -45,6 +45,24 @@ const apres = new Set(autres);
 const ajoutes = autres.filter((n) => !avant.has(n));
 const retires = site.autresCandidats.filter((n) => !apres.has(n));
 
+// Candidatures retirées d'après la liste officielle (pas de jugement éditorial : on recopie le statut et son libellé).
+const retiresListe = lignes
+  .filter((l) => l.statut === 'retiré')
+  .map((l) => ({ nom: l.nom, parti: l.parti, etat: l.etat_de_la_candidature, date: l.date_etat }))
+  .sort((a, b) => b.date.localeCompare(a.date) || a.nom.localeCompare(b.nom, 'fr'));
+const retiresModifies = JSON.stringify(retiresListe) !== JSON.stringify(site.candidatsRetires ?? []);
+const nouveauxRetires = retiresListe.filter((r) => !(site.candidatsRetires ?? []).some((x) => x.nom === r.nom));
+
+if (retiresModifies) {
+  ajouterRapport('Candidatures retirées', [
+    ...nouveauxRetires.map((r) => `Nouvelle candidature retirée : **${r.nom}** (${r.parti}) — ${r.etat}.`),
+    'La section « Ne sont plus dans la course » de la page Candidats est mise à jour automatiquement.',
+  ]);
+  site.candidatsRetires = retiresListe;
+  site.candidatsAu = aujourdhui();
+  if (!drapeau('--dry')) ecrireDonnees('site', site);
+}
+
 if (ajoutes.length || retires.length) {
   const raison = (nom) => lignes.find((l) => l.nom === nom)?.etat_de_la_candidature;
   ajouterRapport('Candidatures', [

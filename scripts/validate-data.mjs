@@ -25,7 +25,7 @@ for (const q of questions) {
 }
 for (const c of candidats) {
   if (c.bio.length > 500) err(`${c.id}: bio > 500 caractères`);
-  if (c.propositions.length < 3 || c.propositions.length > 5) err(`${c.id}: entre 3 et 5 propositions attendues`);
+  if (c.propositions.length < 3 || c.propositions.length > 20) err(`${c.id}: entre 3 et 20 axes de campagne attendus`);
   for (const [i, p] of c.propositions.entries()) {
     const ou = `${c.id}: proposition ${i + 1}`;
     if (typeof p.texte !== 'string' || !p.texte.trim() || p.texte.length > 160) err(`${ou} : texte vide ou > 160 caractères`);
