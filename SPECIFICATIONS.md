@@ -39,7 +39,7 @@ Le site **ne donne pas de consigne de vote** : il fournit un point de départ po
 |---|---|---|
 | **Primo-votant (18-25 ans)** | Comprendre rapidement « qui pense quoi » | Parcours court (< 10 min), langage simple, partage social |
 | **Électeur indécis** | Comparer en détail 2-3 candidats | Comparateur, détail par question, sources |
-| **Enseignant (lycée, EMC)** | Animer une séance sur le débat démocratique | Mode classe, résultats agrégés anonymes de la classe |
+| **Enseignant (lycée, EMC)** | Animer une séance sur le débat démocratique | Page « En classe » : fiche imprimable, questions de débat, sans collecte de données |
 | **Journaliste / curieux** | Vérifier la méthode | Page méthodologie, données ouvertes (JSON) |
 
 ---
@@ -60,8 +60,11 @@ Le site **ne donne pas de consigne de vote** : il fournit un point de départ po
 | F5 | Pages Méthodologie / À propos / Mentions légales | P1 |
 | F6 | Carte politique 2D | P2 |
 | F7 | Partage sur les réseaux sociaux | P2 |
-| F8 | Statistiques agrégées anonymes | P2 |
-| F9 | Mode enseignant / classe | P3 |
+| F8 | ~~Statistiques agrégées anonymes~~ — **abandonnée** (le site ne collecte aucune donnée) | — |
+| F9 | Page « En classe » : fiche pédagogique imprimable (sans sessions ni statistiques) | P3 — livrée |
+| F10 | Votes individuels des députés et comparaison programme / actes | P2 — livrée |
+| F11 | Guide « Voter en 2027 » (dates, inscription, procuration, parrainages) | P2 — livrée |
+| F12 | Pondération par thème, reprise des réponses (lien, fichier, impression), comparaison sur la fiche candidat, bascule second tour | P2 — livrée |
 
 ---
 
@@ -125,7 +128,7 @@ Pour chaque candidat officiel :
 - Nom, photo (libre de droits ou fournie par l'équipe de campagne), parti / soutiens.
 - Biographie factuelle courte (≤ 500 caractères, même format pour tous).
 - Positions sur les 30 questions avec justification et sources.
-- Axes de campagne : 3 à 5 mesures que le candidat met lui-même en avant, en formulation brève, neutre et fidèle à la source (≤ 160 caractères), chacune rattachée à un thème du questionnaire et avec un lien précis vers la source qui l'énonce et sa date.
+- Axes de campagne : de 3 à 20 mesures que le candidat met lui-même en avant, en formulation brève, neutre et fidèle à la source (≤ 160 caractères), chacune rattachée à un thème du questionnaire et avec un lien précis vers la source qui l'énonce et sa date.
 - Liens officiels : site de campagne, programme PDF, réseaux sociaux.
 - Date de dernière mise à jour + lien vers l'historique (commit GitHub).
 
@@ -140,7 +143,7 @@ Pour chaque candidat officiel :
 - Filtre par thème.
 - URL partageable (ex. `/comparer?c=a,b&theme=ecologie`) – ne contient **aucune** donnée sur l'utilisateur.
 
-**Axes de campagne (`/axes`) :** vue courte complémentaire du comparateur, qui ne charge que les 3 à 5 mesures que chaque candidat met lui-même en avant.
+**Axes de campagne (`/axes`) :** vue courte complémentaire du comparateur, qui ne charge que les mesures que chaque candidat met lui-même en avant.
 - « Par thème » : on choisit un thème et l'on voit, pour chaque candidat qui a un axe sur ce thème, ses axes (texte court, lien et date de la source). Les candidats sans axe sur le thème sont listés en une ligne, avec un rappel que cela ne signifie pas l'absence de position (lien vers la fiche et le comparateur). Un thème sans aucun axe recensé n'est pas proposé, et la page le signale.
 - « Par candidat » : liste alphabétique de tous les candidats, dépliable, chaque axe affichant son thème.
 - Ordre alphabétique, jamais d'ordre de mérite. URL partageable (`/axes?theme=ecologie`, `/axes?vue=candidat`).
@@ -181,30 +184,38 @@ Pour chaque candidat officiel :
 
 ---
 
-### F8 – Statistiques agrégées anonymes (P2)
+### F8 – Statistiques agrégées anonymes (abandonnée)
 
-**Objectif :** mesurer l'usage du site et, éventuellement, la répartition des réponses par question.
-
-**Deux niveaux distincts :**
-
-1. **Mesure d'audience** (pages vues, questionnaires terminés) – Cloudflare Web Analytics ou Plausible/Umami auto-hébergé, **sans cookie**, exempté de consentement CNIL.
-2. **Répartition des réponses par question** (ex. « 62 % des utilisateurs sont d'accord avec l'affirmation 12 ») :
-   - **Opt-in explicite** à la fin du questionnaire (case non pré-cochée) ;
-   - envoi de **compteurs uniquement** (question → réponse), sans identifiant, sans IP conservée, sans horodatage fin ;
-   - les scores de proximité par candidat ne sont **jamais** collectés ni publiés.
-
-> ⚠️ **Point juridique (cf. §6.3) :** la publication de statistiques du type « X % des utilisateurs sont proches du candidat Y » pourrait être assimilée à un **sondage** au sens de la loi n° 77-808 du 19 juillet 1977 (échantillon non représentatif, interdiction la veille et le jour du scrutin, contrôle de la Commission des sondages). **Décision :** ne publier que des statistiques par question (opinions sur des sujets), jamais par candidat, et suspendre toute publication la veille et le jour du scrutin. À faire valider.
+**Décision :** le site ne collecte aucune donnée, même agrégée : ni mesure d'audience, ni répartition des réponses, ni compteurs. Les opinions politiques sont des données sensibles (RGPD, art. 9), et toute statistique publiée risquerait d'être assimilée à un sondage (loi n° 77-808 du 19 juillet 1977). Le site est entièrement statique et n'a aucun serveur applicatif ; le calcul reste dans le navigateur. Les anciens points de cette fonctionnalité (opt-in, Worker, D1, Turnstile) ne sont pas mis en œuvre.
 
 ---
 
-### F9 – Mode enseignant / classe (P3)
+### F9 – Page « En classe » (P3, livrée)
 
-- L'enseignant crée une session → un **code à 6 caractères** est généré (sans compte, sans e-mail).
-- Les élèves saisissent le code avant le questionnaire.
-- À la fin, l'élève peut (opt-in) envoyer ses réponses **anonymes** à la session.
-- L'enseignant voit un tableau de bord agrégé : répartition des réponses par question (pas de résultats individuels, pas de scores par candidat). Affichage seulement si ≥ 5 participants (anti-réidentification).
-- Expiration automatique des sessions après 7 jours, données supprimées.
-- Fiche pédagogique téléchargeable (PDF) : déroulé de séance d'EMC, questions de débat.
+- Page `/classe` : fiche pédagogique imprimable (objectifs, déroulé de 55 minutes, activité de vérification d'une source, conseils de posture).
+- Questions de débat calculées mécaniquement à partir des positions (au moins six positions connues, camps les plus équilibrés, deux sujets au plus par thème, questions « extra » exclues), présentées avec des effectifs et sans noms de candidats.
+- Aucune session, aucun code, aucun tableau de bord agrégé : chaque élève garde ses réponses dans son navigateur.
+
+---
+
+### F10 – Votes individuels et comparaison programme / actes (P2, livrée)
+
+- `scripts/maj-votes.mjs` lit les données ouvertes de l'Assemblée nationale : nature du texte, étape de la procédure, lien vers le dossier législatif, vote personnel des candidats ayant siégé dans la 17ᵉ législature (pour, contre, abstention, absent, délégation, mise au point).
+- La fiche affiche, pour chaque scrutin rattaché à une question, la position du programme et le vote personnel, avec une comparaison mécanique (« même sens », « sens opposé », « non comparable »). Tous les scrutins rattachés sont affichés.
+- Les candidats qui n'ont pas siégé dans cette législature ne sont pas comparés (mention explicite).
+
+### F11 – Guide « Voter en 2027 » (P2, livrée)
+
+- Page `/guide` (données dans `src/data/guide.json`) : dates des scrutins, inscription, procuration, vote, parrainages, campagne, vote blanc.
+- Chaque fait porte un statut (officiel, non officiel, inconnu), une source avec date ou date de consultation ; les points non confirmés sont listés à part.
+- `scripts/veille-sources.mjs` surveille les pages de référence du guide chaque semaine.
+
+### F12 – Pondération, reprise des réponses et comparaison sur la fiche (P2, livrée)
+
+- Pondération par thème sur la page de résultats (ignorer, normal, important, très important), conservée localement.
+- Reprise des réponses sans serveur : lien, fichier, impression.
+- Comparaison des réponses du visiteur avec un candidat directement sur sa fiche (score pondéré, filtres, tableau des divergences).
+- Bascule second tour : seuls les finalistes sont comparés.
 
 ---
 
