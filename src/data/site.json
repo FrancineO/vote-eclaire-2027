@@ -18,6 +18,11 @@
     "statistiques": true,
     "classe": true
   },
+  "audience": {
+    "fournisseur": "GoatCounter",
+    "code": "",
+    "confidentialite": "https://www.goatcounter.com/help/privacy"
+  },
   "notifications": {
     "fournisseur": "Brevo",
     "action": "",

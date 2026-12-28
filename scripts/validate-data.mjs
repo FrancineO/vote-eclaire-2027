@@ -11,6 +11,12 @@ const votes = lire('votes');
 const erreurs = [];
 const err = (m) => erreurs.push(m);
 
+// Mesure d'audience : désactivée tant que `code` est vide ; sinon c'est le code d'un compte GoatCounter (lettres minuscules, chiffres, tirets).
+const audience = lire('site').audience;
+if (audience.code && !/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(audience.code)) {
+  err('site.json: audience.code doit être un code GoatCounter valide (minuscules, chiffres, tirets) ou vide pour désactiver la mesure');
+}
+
 // Notifications par e-mail : désactivées tant que `action` est vide ; sinon le formulaire doit viser une adresse https.
 const notifications = lire('site').notifications;
 if (notifications.action) {

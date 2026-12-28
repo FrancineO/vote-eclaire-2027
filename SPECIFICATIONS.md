@@ -60,12 +60,13 @@ Le site **ne donne pas de consigne de vote** : il fournit un point de départ po
 | F5 | Pages Méthodologie / À propos / Mentions légales | P1 |
 | F6 | Carte politique 2D | P2 |
 | F7 | Partage sur les réseaux sociaux | P2 |
-| F8 | ~~Statistiques agrégées anonymes~~ — **abandonnée** (le site ne collecte aucune donnée) | — |
+| F8 | ~~Statistiques agrégées anonymes~~ — **abandonnée** (aucune réponse, aucune répartition, aucun compteur par candidat ; la seule mesure retenue est l'audience, cf. F14) | — |
 | F9 | Page « En classe » : fiche pédagogique imprimable (sans sessions ni statistiques) | P3 — livrée |
 | F10 | Votes individuels des députés et comparaison programme / actes | P2 — livrée |
 | F11 | Guide « Voter en 2027 » (dates, inscription, procuration, parrainages) | P2 — livrée |
 | F12 | Pondération par thème, reprise des réponses (lien, fichier, impression), comparaison sur la fiche candidat, bascule second tour | P2 — livrée |
 | F13 | Notifications par e-mail lors des mises à jour des positions (service d'envoi externe, double inscription) | P3 — livrée, à brancher |
+| F14 | Mesure d'audience anonyme sans cookie (GoatCounter, script auto-hébergé, refus possible) | P3 — livrée, à brancher |
 
 ---
 
@@ -187,7 +188,7 @@ Pour chaque candidat officiel :
 
 ### F8 – Statistiques agrégées anonymes (abandonnée)
 
-**Décision :** le site ne collecte aucune donnée, même agrégée : ni mesure d'audience, ni répartition des réponses, ni compteurs. Les opinions politiques sont des données sensibles (RGPD, art. 9), et toute statistique publiée risquerait d'être assimilée à un sondage (loi n° 77-808 du 19 juillet 1977). Le site est entièrement statique et n'a aucun serveur applicatif ; le calcul reste dans le navigateur. Les anciens points de cette fonctionnalité (opt-in, Worker, D1, Turnstile) ne sont pas mis en œuvre.
+**Décision :** le site ne collecte ni les réponses au questionnaire, ni leur répartition, ni aucun compteur par candidat. Les opinions politiques sont des données sensibles (RGPD, art. 9), et toute statistique publiée risquerait d'être assimilée à un sondage (loi n° 77-808 du 19 juillet 1977). Le site est entièrement statique et n'a aucun serveur applicatif ; le calcul reste dans le navigateur. Les anciens points de cette fonctionnalité (opt-in, Worker, D1, Turnstile) ne sont pas mis en œuvre. La seule mesure admise est la fréquentation du site (nombre de visites et pages consultées), décrite en F14.
 
 ---
 
@@ -231,6 +232,20 @@ Pour chaque candidat officiel :
   3. Reprendre l'adresse `action` du code HTML du formulaire dans `notifications.action`.
   4. Après chaque fusion d'une mise à jour notable des positions : envoyer une campagne aux abonnés (factuelle, neutre). Aucun envoi pendant les périodes de silence électoral (`periodesSilence`).
 - Si un autre fournisseur est choisi, adapter `champEmail`, `piege`, `champsCaches`, `fournisseur` et `confidentialite` dans `site.json`.
+
+### F14 – Mesure d'audience anonyme (P3, livrée, à brancher)
+
+- **But :** savoir combien de personnes visitent le site et quelles pages sont consultées, pour décider où concentrer le travail éditorial. Rien d'autre : jamais les réponses, jamais les scores, jamais de statistique par candidat.
+- **Outil :** **GoatCounter** (logiciel libre, données agrégées sans cookie, sans stockage dans le navigateur hors la clé du refus, sans adresse IP conservée ni identifiant). Hébergé dans l'Union européenne (Finlande, Allemagne).
+- **Principe :** le script `public/count.js` est une copie auto-hébergée (aucun script tiers n'est chargé ; licence ISC conservée en tête de fichier). Il n'envoie que le chemin de la page, le référent, le titre, la largeur d'écran et la chaîne de requête de l'URL ; **jamais le fragment `#…`**, qui contient les liens de reprise des réponses.
+- **Refus :** page `/confidentialite`, bouton « Ne plus compter mes visites » (clé locale `skipgc`, sans cookie).
+- **Activation :** désactivée tant que `audience.code` est vide dans `src/data/site.json` (aucun script chargé, aucun paragraphe affiché). `scripts/validate-data.mjs` valide le format du code ; la CSP n'ajoute l'origine `https://<code>.goatcounter.com` à `img-src` et `connect-src` que lorsque le code est renseigné.
+- **Mise en service :**
+  1. Créer un compte sur goatcounter.com et choisir le code du site.
+  2. Réglages : laisser désactivés le stockage des pages vues individuelles et les statistiques publiques ; le tableau de bord reste privé.
+  3. Renseigner `audience.code` dans `site.json`, puis publier.
+  4. Ouvrir une fois `https://vote-eclaire.fr/#toggle-goatcounter` dans son propre navigateur pour exclure ses visites.
+- **Règles :** aucun chiffre d'audience n'est publié, notamment pendant les périodes de silence électoral (`periodesSilence`). La mention de la page Confidentialité décrit le traitement ; elle reste exacte tant que ces réglages sont respectés. Ce n'est pas un avis juridique : à revalider avec l'éditeur.
 
 ---
 
@@ -292,11 +307,11 @@ C'est **le facteur clé de crédibilité** du projet. Pour un projet individuel,
 - Les opinions politiques sont des **données sensibles** (art. 9 RGPD) → principe retenu : **ne pas les collecter**.
 - Questionnaire et calcul 100 % côté client ; stockage local uniquement (`localStorage`), effaçable.
 - Notifications par e-mail (F13) : seule donnée personnelle traitée, facultative. L'adresse est transmise directement au prestataire d'envoi (le site ne la reçoit pas) ; base légale : consentement, confirmé par double inscription ; finalité unique (prévenir des mises à jour des positions) ; désinscription à tout moment, suppression sur demande ; jamais rapprochée des réponses au questionnaire. À inscrire au registre des traitements de l'éditeur.
-- Statistiques (F8/F9) : opt-in explicite, données agrégées non rattachables à une personne, pas d'IP stockée. Une **AIPD (analyse d'impact)** simplifiée est recommandée si F8/F9 sont activées.
+- Mesure d'audience (F14) : données agrégées non rattachables à une personne, pas d'IP stockée, aucune réponse au questionnaire, refus possible à tout moment. À inscrire au registre des traitements de l'éditeur.
 - Politique de confidentialité claire et courte.
 
 ### 6.2 Cookies et traceurs
-- Aucun cookie de mesure, publicité ou réseau social. Analytics sans cookie → **pas de bandeau de consentement nécessaire**.
+- Aucun cookie de mesure, publicité ou réseau social. Mesure d'audience sans cookie ni stockage (F14) → **pas de bandeau de consentement** ; pas de Google Analytics, qui en exigerait un.
 - Polices et scripts auto-hébergés (pas de Google Fonts distant).
 
 ### 6.3 Droit électoral
@@ -350,7 +365,7 @@ C'est **le facteur clé de crédibilité** du projet. Pour un projet individuel,
 | Contenu | Fichiers **JSON/YAML dans Git** (+ optionnellement Decap CMS pour éditer via une interface) | 0 € | Pas de base de données ni de back-office à sécuriser ; historique public des modifications |
 | Hébergement | **Cloudflare Pages** | 0 € | Bande passante illimitée, CDN, anti-DDoS, HTTPS |
 | API stats / classe | **Cloudflare Workers + D1** (SQLite) | 0 € (100 000 requêtes/jour gratuites) | Suffisant pour un projet personnel ; plafond à surveiller |
-| Mesure d'audience | **Cloudflare Web Analytics** | 0 € | Sans cookie, sans consentement |
+| Mesure d'audience | **GoatCounter** (F14) | 0 € (usage non commercial) | Sans cookie, sans consentement, données hébergées dans l'UE |
 | Graphiques | SVG fait main ou bibliothèque légère (ex. Chart.css) | 0 € | Accessibilité maîtrisée |
 | Image de partage | Canvas API (navigateur) | 0 € | Aucune donnée envoyée à un serveur |
 | CI / tests | **GitHub Actions** (validation des données, tests unitaires Vitest, tests a11y axe-core, Lighthouse CI) | 0 € | Gratuit pour les dépôts publics |

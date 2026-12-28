@@ -3,7 +3,9 @@ import Base from '../layouts/Base.astro';
 import { u } from '../lib/url';
 import { site } from '../lib/data';
 import { notificationsActives } from '../lib/notifications';
+import { audienceActive, CLE_REFUS_AUDIENCE } from '../lib/audience';
 const notifActives = notificationsActives(site.notifications);
+const audience = audienceActive(site.audience);
 ---
 <Base titre="Confidentialité">
   <h1>Confidentialité</h1>
@@ -13,6 +15,14 @@ const notifActives = notificationsActives(site.notifications);
     <li>Le bouton « Effacer mes réponses » du questionnaire supprime ces données, y compris l'importance que vous avez donnée aux thèmes.</li>
     <li>Pour retrouver vos réponses ailleurs, vous pouvez les télécharger dans un fichier ou copier un « lien de reprise ». Rien n'est envoyé au site : le fichier est créé sur votre appareil, et le lien place vos réponses dans la partie de l'adresse qui n'est jamais transmise à un serveur. Attention : quiconque reçoit ce lien peut lire vos réponses, et certaines messageries analysent les liens qu'on leur envoie ; ne le partagez qu'avec des personnes de confiance. À l'arrivée d'un lien de reprise, vos réponses sont retirées de l'adresse affichée et ne sont chargées qu'après votre confirmation.</li>
     <li>Aucun cookie, aucun traceur publicitaire, aucun script ou police tiers.</li>
+    {audience && (
+      <li id="audience">
+        <strong>Mesure d'audience anonyme.</strong> Le site compte ses visites avec {site.audience.fournisseur}, un outil sans cookie qui ne dépose rien sur votre appareil et dont le script est hébergé par ce site.
+        Il ne conserve que des totaux par page et par jour : pages vues, pays (déduit de l'adresse IP, qui n'est pas conservée), navigateur, système, largeur d'écran, langue et site d'origine. Aucun profil n'est constitué et vos visites ne sont pas suivies d'une page à l'autre.
+        <strong>Vos réponses au questionnaire n'y figurent jamais</strong> : elles ne sont ni dans l'adresse des pages comptées, ni transmises. Les chiffres ne sont pas publics et ne servent qu'à savoir si le site est utile et à quelles pages l'améliorer. Les données sont hébergées dans l'Union européenne (Allemagne et Finlande), selon la <a href={site.audience.confidentialite} rel="noopener">politique de confidentialité de {site.audience.fournisseur}</a>.
+        Vous pouvez refuser d'être compté : <button type="button" class="btn sec" id="refus-audience" data-cle={CLE_REFUS_AUDIENCE} hidden></button>
+      </li>
+    )}
     <li>Le <a href={u('/contact')}>formulaire de contact</a> ne transmet rien depuis le site : il prépare un e-mail dans votre messagerie, que vous relisez avant de l'envoyer. Si vous l'envoyez, votre adresse et votre message arrivent dans la boîte de l'auteur et ne servent qu'à vous répondre.</li>
     {notifActives && (
       <li id="notifications">
@@ -24,4 +34,23 @@ const notifActives = notificationsActives(site.notifications);
     )}
   </ul>
   <p>Le lien « Soutenir » mène vers Liberapay ou Buy Me a Coffee, des services tiers qui ont leur propre politique de confidentialité. Nous ne recevons aucune information sur les donateurs en dehors de ce que ces plateformes nous transmettent, et vos réponses au questionnaire ne sont jamais transmises.</p>
+  <script>
+    const bouton = document.querySelector<HTMLButtonElement>('#refus-audience');
+    const cle = bouton?.dataset.cle;
+    if (bouton && cle) {
+      const refuse = () => {
+        try { return localStorage.getItem(cle) === 't'; } catch { return false; }
+      };
+      const afficher = () => { bouton.textContent = refuse() ? 'Me recompter (annuler mon refus)' : 'Ne plus compter mes visites'; };
+      bouton.hidden = false;
+      bouton.addEventListener('click', () => {
+        try {
+          if (refuse()) localStorage.removeItem(cle);
+          else localStorage.setItem(cle, 't');
+        } catch { /* stockage indisponible : le refus ne peut pas être mémorisé */ }
+        afficher();
+      });
+      afficher();
+    }
+  </script>
 </Base>

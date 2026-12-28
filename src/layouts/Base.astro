@@ -6,8 +6,10 @@ import '../styles/couleurs.css';
 import Logo from '../components/Logo.astro';
 import { candidats, site, statsCandidats, statsPositions } from '../lib/data';
 import { notificationsActives } from '../lib/notifications';
+import { urlCompteur } from '../lib/audience';
 interface Props { titre?: string; description?: string; ariane?: [string, string][] }
 const notifActives = notificationsActives(site.notifications);
+const compteur = urlCompteur(site.audience.code);
 const { titre, description = site.slogan, ariane } = Astro.props;
 const messageDemo = site.messageDemo
   .replace('{integres}', String(statsCandidats.integres))
@@ -86,6 +88,7 @@ const menu = [
     <meta property="og:image:alt" content="Vote éclairé, présidentielle 2027 : comparez vos idées aux programmes des candidats. Neutre, sourcé, open source, aucune réponse collectée. vote-eclaire.fr" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json" set:html={JSON.stringify(donneesStructurees)} />
+    {compteur && <script is:inline async src={u('/count.js')} data-goatcounter={compteur.href}></script>}
   </head>
   <body>
     <a class="skip" href="#contenu">Aller au contenu</a>
