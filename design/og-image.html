@@ -1,0 +1,44 @@
+<!doctype html>
+<!-- Source de public/og-image.png (1200×630, rendu à 2×). Ne pas y mettre de chiffres qui évoluent (candidats, questions). -->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; }
+  body {
+    background: #111; color: #fff; overflow: hidden;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    display: flex; flex-direction: column;
+  }
+  main { flex: 1; padding: 48px 64px 0; display: flex; flex-direction: column; }
+  .marque { display: flex; align-items: center; gap: 28px; margin-left: -12px; }
+  .marque svg { width: 188px; height: 188px; flex: none; }
+  h1 { font-size: 118px; line-height: .98; letter-spacing: -3px; font-weight: 800; }
+  h1 span { color: #FFD60A; }
+  .accroche { margin-top: 34px; font-size: 42px; line-height: 1.2; font-weight: 500; color: #f1f1f1; white-space: nowrap; }
+  .themes { margin-top: 34px; display: flex; flex-wrap: wrap; gap: 12px 12px; max-width: 1072px; }
+  .themes li { list-style: none; font-size: 25px; font-weight: 600; color: #eee; padding: 7px 20px; border: 2px solid rgba(255,255,255,.34); border-radius: 999px; }
+  .themes { padding: 0; }
+  footer { height: 92px; background: #FFD60A; color: #111; display: flex; align-items: center; justify-content: space-between; padding: 0 64px; }
+  footer .garanties { font-size: 25px; font-weight: 600; }
+  footer .url { font-size: 42px; font-weight: 800; letter-spacing: -.5px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="marque">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31.5" fill="#111"/><circle cx="32" cy="32" r="28" fill="#FFD60A"/><g transform="translate(-1.6 -1.1) scale(1.05)"><defs><clipPath id="lg-verre"><circle cx="32" cy="27" r="12.5"/></clipPath></defs><circle cx="32" cy="27" r="15" fill="#111"/><g clip-path="url(#lg-verre)"><path d="M14 10H27.5C31 19 24 33 27.5 44H14Z" fill="#0055A4"/><path d="M27.5 10H36.5C40 19 33 33 36.5 44H27.5C24 33 31 19 27.5 10Z" fill="#fff"/><path d="M36.5 10H50V44H36.5C33 33 40 19 36.5 10Z" fill="#EF4135"/></g><rect x="25" y="40" width="14" height="6" rx="2" fill="#111"/><rect x="27" y="48" width="10" height="4" rx="2" fill="#111"/><path d="M24.5 27.5l5.5 5.5 10-11" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M24.5 27.5l5.5 5.5 10-11" fill="none" stroke="#111" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+    <h1>Vote éclairé<br><span>2027</span></h1>
+  </div>
+  <p class="accroche">Comparez vos idées aux programmes des candidats.</p>
+  <ul class="themes">
+    <li>Économie</li><li>Travail</li><li>Écologie</li><li>Immigration</li><li>Sécurité</li><li>Santé</li><li>Éducation</li><li>Europe</li><li>Institutions</li><li>Société</li><li>Logement</li>
+  </ul>
+</main>
+<footer>
+  <span class="garanties">Neutre · Sourcé · Open source · Aucune réponse collectée</span>
+  <span class="url">vote-eclaire.fr</span>
+</footer>
+</body>
+</html>
