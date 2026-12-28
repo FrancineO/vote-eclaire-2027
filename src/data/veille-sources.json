@@ -7,6 +7,10 @@
     "empreinte": "8f2ffe75104609674698b15ef6fc4f8f",
     "vuLe": "2026-12-24"
   },
+  "https://anasse2027.fr/programme/depliant-anasse-2027.pdf": {
+    "empreinte": "57722b44b7912f163590903a62a95e75",
+    "vuLe": "2026-12-28"
+  },
   "https://anasse2027.fr/programme/programme-2022.pdf": {
     "empreinte": "01c68cb4a9a04042a777fa951e09ca7d",
     "vuLe": "2026-12-24"
@@ -15,9 +19,21 @@
     "empreinte": "22c6a1d0155ae61f8946b28ecc078b37",
     "vuLe": "2026-12-24"
   },
+  "https://assets.ericzemmour.fr/ressources/tracts/mercosur.pdf": {
+    "empreinte": "92dc7c32d38567cc51af402401c19c72",
+    "vuLe": "2026-12-28"
+  },
+  "https://assets.ericzemmour.fr/ressources/tracts/verite-pouvoir-achat.pdf": {
+    "empreinte": "8483582560c71129346ae6db536c6f56",
+    "vuLe": "2026-12-28"
+  },
   "https://attalpresident.fr/actualites/a-la-ref-gabriel-attal-grand-gagnant-du-premier-debat-de-la-presidentielle-2027": {
     "empreinte": "ba99794f0468f321cac3f3d3352233a5",
     "vuLe": "2026-12-24"
+  },
+  "https://attalpresident.fr/actualites/anne-genetet-lettre-communaute-educative": {
+    "empreinte": "d6ee97e9c9f74cb9bbd7d9ac3eac37f8",
+    "vuLe": "2026-12-28"
   },
   "https://attalpresident.fr/actualites/dans-la-tribune-dimanche-gabriel-attal-veut-un-referendum-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans": {
     "empreinte": "9d359c1a0a2e290265278e8913024e98",
@@ -31,9 +47,17 @@
     "empreinte": "7269c0aefbed53450ccf56dc6c9035d8",
     "vuLe": "2026-12-24"
   },
+  "https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges": {
+    "empreinte": "2ddf9016076a6ad79f586721b159d894",
+    "vuLe": "2026-12-28"
+  },
   "https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau": {
     "empreinte": "6da233fa9c3bf6705cf4852bb8848718",
     "vuLe": "2026-12-24"
+  },
+  "https://attalpresident.fr/actualites/gabriel-attal-financial-times-fracture-generations": {
+    "empreinte": "1ffaf1d06f2f6af146ace07b83c86d83",
+    "vuLe": "2026-12-28"
   },
   "https://attalpresident.fr/actualites/gabriel-attal-france-inter-smic-droit-au-brut-primaire-2027": {
     "empreinte": "b2d7b2635ac436571180edaff639006e",
@@ -42,6 +66,10 @@
   "https://attalpresident.fr/actualites/gabriel-attal-grand-oral-tourisme": {
     "empreinte": "2c4b2142021b0f863dbac73476e29441",
     "vuLe": "2026-12-24"
+  },
+  "https://attalpresident.fr/actualites/gabriel-attal-intelligence-artificielle-service-francais": {
+    "empreinte": "533ae476a3a85a475e5e5d1081e85e05",
+    "vuLe": "2026-12-28"
   },
   "https://attalpresident.fr/actualites/gabriel-attal-irpin-natalia-guerre-nous-concerne": {
     "empreinte": "4d63851043a9ab0a48dadca51863642b",
@@ -54,6 +82,14 @@
   "https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci": {
     "empreinte": "10bc6fd8b34e679200ac8c7a547572d5",
     "vuLe": "2026-12-24"
+  },
+  "https://attalpresident.fr/actualites/gabriel-attal-plan-salaires-travail": {
+    "empreinte": "4ee667058303a3631c382ad77398cd5e",
+    "vuLe": "2026-12-28"
+  },
+  "https://attalpresident.fr/actualites/gabriel-attal-rassemblement-eviter-second-tour-rn-lfi-hausse-salaires": {
+    "empreinte": "ddb22f1fd2725164cb6dfe9c3c2856b7",
+    "vuLe": "2026-12-28"
   },
   "https://attalpresident.fr/actualites/gabriel-attal-rtl-retablir-ordre-jeunesse-avenir-france": {
     "empreinte": "c6f052211051cdca71248c98606c8117",
@@ -71,6 +107,14 @@
     "empreinte": "62e34b8710eb637c2b76835b773cf916",
     "vuLe": "2026-12-24"
   },
+  "https://attalpresident.fr/actualites/gabriel-attal-voiture-electrique-carburants": {
+    "empreinte": "dc37200acce05ba0266d3d3c5b3f20c2",
+    "vuLe": "2026-12-28"
+  },
+  "https://attalpresident.fr/actualites/sur-lci-gabriel-attal-appelle-au-rassemblement-et-defend-sa-vision-pour-la-france": {
+    "empreinte": "17cda63258c73be9cfd4809d797a4f32",
+    "vuLe": "2026-12-28"
+  },
   "https://attalpresident.fr/programme/mesures/aucune-hausse-impot-heritage": {
     "empreinte": "fa196d4a02cf1859d8f84a65b0f990f9",
     "vuLe": "2026-12-24"
@@ -87,6 +131,10 @@
     "empreinte": "2ac3586ed5ad1de6ffc5215637974b4a",
     "vuLe": "2026-12-24"
   },
+  "https://attalpresident.fr/programme/mesures/droit-au-brut": {
+    "empreinte": "633b58d71ef47b9ad4aac1a3c0ef19eb",
+    "vuLe": "2026-12-28"
+  },
   "https://attalpresident.fr/programme/mesures/durcir-regroupement-familial": {
     "empreinte": "2ce5e3af8c26eeb7f038503a68902b5c",
     "vuLe": "2026-12-24"
@@ -94,6 +142,10 @@
   "https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035": {
     "empreinte": "b9d94fd41784c98abd6f4b169058ce55",
     "vuLe": "2026-12-24"
+  },
+  "https://attalpresident.fr/programme/mesures/etats-unis-d-europe": {
+    "empreinte": "c2fd637176e4a2ada354b46c05e25fca",
+    "vuLe": "2026-12-28"
   },
   "https://attalpresident.fr/programme/mesures/faciliter-donations": {
     "empreinte": "f81abcec30afb2d30304c16f2c1eabbd",
@@ -171,6 +223,66 @@
     "empreinte": "442ad97f58179d85fb7c9a161cf4033f",
     "vuLe": "2026-12-24"
   },
+  "https://avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les": {
+    "empreinte": "bc9c845e1deb79e3a69b531c6b4e1bba",
+    "vuLe": "2026-12-28"
+  },
+  "https://avecretailleau.fr/projet/mesure/prolonger-les-centrales-nucleaires-jusqu-a-80-ans": {
+    "empreinte": "07b3447f94b57d3ff4afdf5b8f714fd6",
+    "vuLe": "2026-12-28"
+  },
+  "https://becht2027.fr/chapitre/partie-10/": {
+    "empreinte": "bf1964d6a6d77be318ad5dace27fe8e3",
+    "vuLe": "2026-12-28"
+  },
+  "https://becht2027.fr/chapitre/partie-2/": {
+    "empreinte": "3e9b3bc994cf52237cd1e5af70509311",
+    "vuLe": "2026-12-28"
+  },
+  "https://becht2027.fr/chapitre/partie-4/": {
+    "empreinte": "1f498149d16f0454a60115ad69e5b2fe",
+    "vuLe": "2026-12-28"
+  },
+  "https://becht2027.fr/chapitre/partie-5/": {
+    "empreinte": "a999fa3a129be42d690b98b561f0a6e1",
+    "vuLe": "2026-12-28"
+  },
+  "https://becht2027.fr/chapitre/partie-7/": {
+    "empreinte": "0ba59174fb9ce8da10a51e4774b838e3",
+    "vuLe": "2026-12-28"
+  },
+  "https://becht2027.fr/chapitre/partie-8/": {
+    "empreinte": "ccbd8bc805c580e62f9823af91d61b64",
+    "vuLe": "2026-12-28"
+  },
+  "https://becht2027.fr/chapitre/partie-9/": {
+    "empreinte": "d861e5a1fda7f583db63c5e1c547e874",
+    "vuLe": "2026-12-28"
+  },
+  "https://becht2027.fr/projet-france/les-5-refondations/refondation-energie/": {
+    "empreinte": "49d076f917566ce27f690a516dda1a0e",
+    "vuLe": "2026-12-28"
+  },
+  "https://debout-la-france.fr/projet/combat-pour-les-femmes/": {
+    "empreinte": "73514baf10f9592dc7207a0a50f395d6",
+    "vuLe": "2026-12-28"
+  },
+  "https://debout-la-france.fr/projet/famille/": {
+    "empreinte": "3418b60d3ecac1688fbf7579dfd2297d",
+    "vuLe": "2026-12-28"
+  },
+  "https://debout-la-france.fr/projet/immigration-et-assimilation/": {
+    "empreinte": "ba7f6241653fd17359bbf34b5f8e79b3",
+    "vuLe": "2026-12-28"
+  },
+  "https://debout-la-france.fr/projet/instruction-publique/": {
+    "empreinte": "eccdfa3dd50a03a674d1377bb8c7408b",
+    "vuLe": "2026-12-28"
+  },
+  "https://delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/": {
+    "empreinte": "45e6f89ca6273cb4eb8c86e42fda5a5e",
+    "vuLe": "2026-12-28"
+  },
   "https://doc.attal.app/programme.pdf": {
     "empreinte": "e5b0ee20574f52779c9a970a12502d74",
     "vuLe": "2026-12-24"
@@ -186,6 +298,14 @@
   "https://doc.parti.re/conventions/Restitution-Regalien-Une-Republique-ferme-une-France-apaisee.pdf": {
     "empreinte": "5c67433e4bbdcfbe8bd32b49c0821380",
     "vuLe": "2026-12-24"
+  },
+  "https://fabienroussel2027.fr/pages/4fJ0O6i62ca35JNkayAoXD/egalite-professionnelle-femmes-hommes": {
+    "empreinte": "de2bd6a1f3bad183806c05a7716adce7",
+    "vuLe": "2026-12-28"
+  },
+  "https://fabienroussel2027.fr/pages/XRvM6DhVKLRek6jmxHS0n/defendre-l-audiovisuel-public-sanctuariser-les-budgets-et-l-independance-des-medias-publics": {
+    "empreinte": "513747020b36a68a2066055cc2272628",
+    "vuLe": "2026-12-28"
   },
   "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf": {
     "empreinte": "a54cc24b8819f2d8d41bbfa5d23e861e",
@@ -211,9 +331,25 @@
     "empreinte": "fa2a9b3dd0a36744fc342007b663dab8",
     "vuLe": "2026-12-24"
   },
+  "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html": {
+    "empreinte": "6852d3eccae8da81d09eb36338914910",
+    "vuLe": "2026-12-28"
+  },
+  "https://lafrancehumaniste.fr/articles/conference-de-la-paix.html": {
+    "empreinte": "f43d50aae38265955780925a421af320",
+    "vuLe": "2026-12-28"
+  },
+  "https://lafrancehumaniste.fr/articles/la-dette-cest-la-defaite.html": {
+    "empreinte": "099572fa93de6b230b375075d78638ff",
+    "vuLe": "2026-12-28"
+  },
   "https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html": {
     "empreinte": "ab551e5d3d9ebb20e7a6b794e4545fec",
     "vuLe": "2026-12-24"
+  },
+  "https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html": {
+    "empreinte": "a6d6f89c55fe0c303f9ec34d656af882",
+    "vuLe": "2026-12-28"
   },
   "https://lafrancehumaniste.fr/articles/sante-et-environnement.html": {
     "empreinte": "8705f4286828c55f3434476452024fde",
@@ -234,6 +370,10 @@
   "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html": {
     "empreinte": "fa5c0c97c51a3f86961dc183b4114609",
     "vuLe": "2026-12-24"
+  },
+  "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html": {
+    "empreinte": "941d892f16b271f9820e4cc28fd2a39e",
+    "vuLe": "2026-12-28"
   },
   "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html": {
     "empreinte": "9241d909569bdcee96a66d4263c03c8e",
@@ -258,6 +398,10 @@
   "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html": {
     "empreinte": "d83809f6d8169e77359b5f8af58de259",
     "vuLe": "2026-12-24"
+  },
+  "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-24.html": {
+    "empreinte": "a90183d647699064b0f69e60361bea3d",
+    "vuLe": "2026-12-28"
   },
   "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html": {
     "empreinte": "21c70a17e54e1589ce31b846225581f3",
@@ -331,6 +475,10 @@
     "empreinte": "90d0748445644a433b594864cf553a03",
     "vuLe": "2026-12-24"
   },
+  "https://lutte-ouvriere.org/journal/article/18-decembre-contre-racisme-regularisation-210721.html": {
+    "empreinte": "0ac5b1b312e05dda670270b12e18a6c1",
+    "vuLe": "2026-12-28"
+  },
   "https://lutte-ouvriere.org/journal/article/darmanin-surenchere-securitaire-184994.html": {
     "empreinte": "32d1c8497fb06d3644c01be2b46ea560",
     "vuLe": "2026-12-24"
@@ -343,9 +491,41 @@
     "empreinte": "9c88eb474da97a995e9fa3619a264c37",
     "vuLe": "2026-12-24"
   },
+  "https://lutte-ouvriere.org/portail/breves/logement-toit-toutes-195933.html": {
+    "empreinte": "20524447f2b4e33fcde14da94d1d6802",
+    "vuLe": "2026-12-28"
+  },
+  "https://marinelepen.com/actualites/discours-de-colmar-banquet-de-noel": {
+    "empreinte": "7aa29677bcd1a1b3b3a1ed87c804a8d0",
+    "vuLe": "2026-12-28"
+  },
+  "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans": {
+    "empreinte": "f73d93d03dc76f16e84625df6937ee02",
+    "vuLe": "2026-12-28"
+  },
+  "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-rome": {
+    "empreinte": "0fad436e008e5ef446a0e59de68858a2",
+    "vuLe": "2026-12-28"
+  },
+  "https://marinelepen.com/materiel-de-campagne/01a21885-6629-79f3-8970-2f0504345a23/telecharger": {
+    "empreinte": "c9138e4670e1e726879e06d625f4bdc8",
+    "vuLe": "2026-12-28"
+  },
+  "https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger": {
+    "empreinte": "f078e09fda2d0235c180ccda5d1c364b",
+    "vuLe": "2026-12-28"
+  },
+  "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-remettre-la-laicite-au-service-de-lemancipation/": {
+    "empreinte": "661a37b87b02f8cacb737c100512d377",
+    "vuLe": "2026-12-28"
+  },
   "https://melenchon2027.fr/actualites/reponse-aux-mensonges-de-terra-nova-sur-notre-programme-energie/": {
     "empreinte": "a415df82f773353fd4547e7eecf30a11",
     "vuLe": "2026-12-24"
+  },
+  "https://melenchon2027.fr/plans-thematiques/pauvrete/": {
+    "empreinte": "b7b2434d046be155e67cf6d226cbf1fa",
+    "vuLe": "2026-12-28"
   },
   "https://melenchon2027.fr/programme/les-accords-de-coalition/": {
     "empreinte": "ed9f92fb869cddae027b20dff91e1164",
@@ -403,9 +583,17 @@
     "empreinte": "0f1445286b207562e87ee9d36ea21de9",
     "vuLe": "2026-12-24"
   },
+  "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1/": {
+    "empreinte": "0f1445286b207562e87ee9d36ea21de9",
+    "vuLe": "2026-12-28"
+  },
   "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2": {
     "empreinte": "2a1df480bf90887b6140f8fe8f431e58",
     "vuLe": "2026-12-24"
+  },
+  "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2/": {
+    "empreinte": "2a1df480bf90887b6140f8fe8f431e58",
+    "vuLe": "2026-12-28"
   },
   "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3": {
     "empreinte": "2181bf90b3ab016cb34707e26ba068d0",
@@ -423,6 +611,10 @@
     "empreinte": "b89e8c2bf67b200867e53b768cd61129",
     "vuLe": "2026-12-24"
   },
+  "https://melenchon2027.fr/programme/plans-investissement/btp-logement/": {
+    "empreinte": "0da1b2a1c7ee67dbb70b9b21ad3df2d9",
+    "vuLe": "2026-12-28"
+  },
   "https://melenchon2027.fr/programme/plans-thematiques/laicite/": {
     "empreinte": "8b45cc525aa0e4327b9da830fdbdf505",
     "vuLe": "2026-12-24"
@@ -434,6 +626,10 @@
   "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf": {
     "empreinte": "796b2e7a7a3d26e6812498c7ad5e0589",
     "vuLe": "2026-12-24"
+  },
+  "https://npa-revolutionnaires.org/articles/marine-le-pen-contre-le-logement-social": {
+    "empreinte": "3b3a195808fb621983948906a14d4bfd",
+    "vuLe": "2026-12-28"
   },
   "https://npa-revolutionnaires.org/dans-le-dauphine-libere-municipales-2026-grenoble-le-npa-revolutionnaires-fait-salle-comble-pour-son-meeting-a-la-maison-du-tourisme/": {
     "empreinte": "a06bef14636c83cd0c657e28a835f029",
@@ -511,9 +707,97 @@
     "empreinte": "2ee56502dbba87b73784b7b01a351f1a",
     "vuLe": "2026-12-24"
   },
+  "https://parti-equinoxe.fr/contre-budget-2027/": {
+    "empreinte": "a429cf4fa79463a62dd741a2383e14c1",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/legislative-partielle-2025-hauts-de-seine/programme-education/": {
+    "empreinte": "e6021dea5be79560ada672995ce4af0f",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/legislative-partielle-2025-isere/programme-cohesion/": {
+    "empreinte": "2174c6cfda12bb31482d1c8d4afaeed7",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/legislative-partielle-2025-isere/programme-democratie/": {
+    "empreinte": "80bb93eeb206c628272c1f3717eff820",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/legitime-defense-une-loi-qui-manque-sa-cible/": {
+    "empreinte": "57128500108efcf733bbbb59cb47f4b7",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/nos-reponses-aux-revendications-lyceennes/": {
+    "empreinte": "2f9c9e92f89cc06599554af8f8ec2439",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/positionnement-russie-ukraine/": {
+    "empreinte": "44457a27a53a24d82f57a694f934ce0d",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/programme-2027/operation-montesquieu-partage-du-pouvoir/": {
+    "empreinte": "de78f6efa4ba1d585664b87399d0cdce",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/programme-2027/prevenir-plutot-que-guerir/": {
+    "empreinte": "0504af94303472ea9c6c6e55b6bb3e5f",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/programme-2027/recompenser-les-menages-les-plus-sobres/": {
+    "empreinte": "d6ff394300042cb5712807364d3520f0",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/": {
+    "empreinte": "906faa882ce6560d6e114e274b9f820c",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/programme-2027/un-soignant-pres-de-chez-vous/": {
+    "empreinte": "1f1309b6e8ed866935fb59feb493bb19",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/programme-2027/une-alimentation-saine-locale-abordable/": {
+    "empreinte": "80ba850410d90644ef82b74bd3120a82",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/programme-2027/une-competence-un-echelon-un-budget/": {
+    "empreinte": "93120a364472ea77f49ee01e8c49eb54",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/programme-europeennes-2024-mesure-phare-5-immigration/": {
+    "empreinte": "c5a4caef7657bf1ebc729462f54acd82",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/programme-legislatives-2024-immigration/": {
+    "empreinte": "60ef2833d17e0fe1fe47a0e7c7eea954",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/programme-legislatives-2024-logement/": {
+    "empreinte": "bdd8b5a54abed319207d3b8ce9f6f7fd",
+    "vuLe": "2026-12-28"
+  },
+  "https://parti-equinoxe.fr/reforme-retraites/": {
+    "empreinte": "cc729e4f03762324e6428ccab176098e",
+    "vuLe": "2026-12-28"
+  },
+  "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf": {
+    "empreinte": "3898722a862a3ecef7d5481f7fc04ad7",
+    "vuLe": "2026-12-28"
+  },
+  "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=11": {
+    "empreinte": "3898722a862a3ecef7d5481f7fc04ad7",
+    "vuLe": "2026-12-28"
+  },
   "https://po.pcf.fr/wp-content/uploads/sites/40/2026/04/base_commune.pdf": {
     "empreinte": "c5cbc41bf747bc451dbcee2d91fc90f8",
     "vuLe": "2026-12-24"
+  },
+  "https://po.pcf.fr/wp-content/uploads/sites/40/2026/07/Base-commune.pdf": {
+    "empreinte": "98f40c96806f237725f3277522becee8",
+    "vuLe": "2026-12-28"
+  },
+  "https://portail.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html": {
+    "empreinte": "02109226fea1441e103229e020a33d64",
+    "vuLe": "2026-12-28"
   },
   "https://portail.lutte-ouvriere.org/portail/qui-sommes-nous/qui-sommes-nous-nos-idees-et-positions-politiques-quitter-lunion-europeenne-et-retrouver-de-la-souverainete-une-diversion-et-un-mensonge": {
     "empreinte": "13edd05c213bec415f11daacf9a6e9d4",
@@ -522,6 +806,10 @@
   "https://rassemblementnational.fr/documents/202406-programme.pdf": {
     "empreinte": "8bc4d891a6011ab2f219bfefbdbd2b9e",
     "vuLe": "2026-12-24"
+  },
+  "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf": {
+    "empreinte": "800c6620d215ee12ad7166e3ad2e25da",
+    "vuLe": "2026-12-28"
   },
   "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf": {
     "empreinte": "84fcdf9546e870b286a36a0103fc8e90",
@@ -566,6 +854,118 @@
   "https://republicains.fr/actualites/2026/09/16/produire-en-france-la-meilleure-des-solutions-ecologiques/": {
     "empreinte": "f9cb125b48e5672f63fb5f521dfc6dce",
     "vuLe": "2026-12-24"
+  },
+  "https://ruches.org/le-projet/questions/admission-dans-le-superieur": {
+    "empreinte": "2ad2cfbae85d63114097aa0ac7ce61c2",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/avenir-des-ecoles-privees": {
+    "empreinte": "d3d036a975f6b1169258cae389bc11ee",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/baisse-des-impots": {
+    "empreinte": "57a751bafcba32303558a21167d5e29e",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/brevet-et-entree-au-lycee": {
+    "empreinte": "dba08d69fbd60db40ff658b13bc161fe",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/chomage-apres-demission": {
+    "empreinte": "80b50ade4a73c501150ad73fc8bd0972",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/deserts-medicaux": {
+    "empreinte": "9d96f947b401d63b91e78d6da12f1547",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/droits-de-succession": {
+    "empreinte": "8edaa632b77e99562cd5454e12e40e09",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/franchises-medicales": {
+    "empreinte": "3832c82dca7275e999a867ed8216f8c9",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/immigration-et-asile": {
+    "empreinte": "1dd195a0c0c84a74bbc7e7e48dc1e3d5",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/isf-et-successions": {
+    "empreinte": "8fae1ad052e4637ab493c7b1ae0c4cb6",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/location-sur-airbnb": {
+    "empreinte": "29c2b865f53dc20aabd032e7b97f6a89",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/nucleaire": {
+    "empreinte": "f3d18fc8b4047ce47277ec8b2dc7696e",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/otan": {
+    "empreinte": "f406b8b0c6dd3f5714c752c47dd464ba",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/pesticides-les-plus-dangereux": {
+    "empreinte": "db371a399ede1c45733f328435bc7d90",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/prisons": {
+    "empreinte": "920be032d44d493ee80104e0ed1583f5",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/prix-electricite": {
+    "empreinte": "7c1358161c24f59007e9013e3a2df483",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/proportionnelle": {
+    "empreinte": "39b256469d9cb9d062e6bfdf658af5c7",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/referendum-initiative-citoyenne": {
+    "empreinte": "7efea2886438360599d4feb7698869fb",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/regularisation-des-sans-papiers": {
+    "empreinte": "103450d89d5d5a850c1829705cc45d21",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/renovation-des-logements": {
+    "empreinte": "35b6b4bf63d680511863d4951e398cb7",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/report-du-service-detat": {
+    "empreinte": "6d942cd87c3ddc258da724adf5a3d0e8",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/rsa-des-18-ans": {
+    "empreinte": "6c82b178a01aa79c418f9b49b5b8d825",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/smic": {
+    "empreinte": "9c3bbf86ae6772d2ff6deb52684de27a",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/traites-de-libre-echange": {
+    "empreinte": "f6121f16498e82e73df7d8b532306420",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/ukraine": {
+    "empreinte": "d3d4f7446dd3803ac0e109511a88095f",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/union-europeenne-et-euro": {
+    "empreinte": "64694ae5a46331114cc210f1d3a88b50",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/le-projet/questions/zones-a-faibles-emissions": {
+    "empreinte": "02571ff8f3266b5dd17c82cb5ce16e54",
+    "vuLe": "2026-12-28"
+  },
+  "https://ruches.org/projet-1784217879253.pdf": {
+    "empreinte": "43912e92db5b817459a5bf944aba51be",
+    "vuLe": "2026-12-28"
   },
   "https://upr.fr/actualites/direct-n96-francois-asselineau-repond-a-vos-questions/": {
     "empreinte": "bc881a1911efbfc1bb71886ccb1b7473",
@@ -619,6 +1019,10 @@
     "empreinte": "413cfa27cbb280c092ade4993f0cf6d9",
     "vuLe": "2026-12-24"
   },
+  "https://upr.fr/medias/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026": {
+    "empreinte": "a5730f6bab7987631f274e7f3c355d5f",
+    "vuLe": "2026-12-28"
+  },
   "https://upr.fr/medias/francois-asselineau-invite-de-lucas-del-castillo-sur-radio-vl-18-12-2026": {
     "empreinte": "753c78f7585624577d861b5f2ed881f5",
     "vuLe": "2026-12-24"
@@ -630,6 +1034,10 @@
   "https://upr.fr/medias/francois-asselineau-recoit-georges-kuzmanovic-de-frequence-populaire-11-09-2026": {
     "empreinte": "92f8b6d0dab543e0e029d4adeb3080a8",
     "vuLe": "2026-12-24"
+  },
+  "https://upr.fr/notre-programme": {
+    "empreinte": "fbe30d8509421156abcf706dce52c004",
+    "vuLe": "2026-12-28"
   },
   "https://upr.fr/notre-programme/programme-2017": {
     "empreinte": "4bb94872d015a2adda871ecda52798a9",
@@ -646,6 +1054,14 @@
   "https://upr.fr/wiki/quest-ce-que-lupr-pense-de-lenergie-nucleaire-2": {
     "empreinte": "912dd6fa1b9cfb16b4e72881baac0b28",
     "vuLe": "2026-12-24"
+  },
+  "https://www.attalpresident.fr/programme/mesures/mois-engagement-civique-jeunes": {
+    "empreinte": "7d5c82bbe35f01323aff29e0813f5c4b",
+    "vuLe": "2026-12-28"
+  },
+  "https://www.attalpresident.fr/programme/mesures/reseaux-sociaux-moins-de-quinze-ans": {
+    "empreinte": "50c72aa964d10260d07fcea734f019dc",
+    "vuLe": "2026-12-28"
   },
   "https://www.avecretailleau.fr/api/media/file/20261011_Fiches_presse_comptes_publics_mise_en_page%20(1).pdf": {
     "empreinte": "0a56ad9b9bd20c3453230312568ec5d1",
@@ -759,6 +1175,10 @@
     "empreinte": "153cc28f9038131d65d1074ffe85c9bd",
     "vuLe": "2026-12-24"
   },
+  "https://www.avecretailleau.fr/projet/mesure/liberer-les-etablissements-et-rendre-aux-familles-la": {
+    "empreinte": "4ad87726f5d8c5d3c602dfa1109ff22d",
+    "vuLe": "2026-12-28"
+  },
   "https://www.avecretailleau.fr/projet/mesure/limiter-strictement-l-immigration-de-travail-a-nos-besoins": {
     "empreinte": "4972d9a63473454ce4379d9c2c512478",
     "vuLe": "2026-12-24"
@@ -778,6 +1198,10 @@
   "https://www.avecretailleau.fr/projet/mesure/rapprocher-le-brut-du-net-avec-le-seuil-zero-cotisation": {
     "empreinte": "94b920255eb481806636152a564ef44c",
     "vuLe": "2026-12-24"
+  },
+  "https://www.avecretailleau.fr/projet/mesure/reconstruire-la-formation-et-le-recrutement-des-maitres": {
+    "empreinte": "ec573866f1a70fcbf84d71a6989cb04f",
+    "vuLe": "2026-12-28"
   },
   "https://www.avecretailleau.fr/projet/mesure/reduire-de-60-le-handicap-fiscal-de-nos-entreprises-par": {
     "empreinte": "0350b6f93a9a09ef447608de073e9962",
@@ -819,6 +1243,10 @@
     "empreinte": "c2235817b12ed571319b629383d6f4f2",
     "vuLe": "2026-12-24"
   },
+  "https://www.avecretailleau.fr/projet/mesure/verser-9-000-euros-aux-communes-par-logement-neuf-construit": {
+    "empreinte": "d6d85ce1e4079f39990e87eb2250cfa2",
+    "vuLe": "2026-12-28"
+  },
   "https://www.debout-la-france.fr/actualite/atlantico-que-vous-inspire-le-hijab-day-organise-sciences-po-paris-pour-dedramatiser-le/": {
     "empreinte": "e79f6412ed2e3a2fa40092a979b8c2b3",
     "vuLe": "2026-12-24"
@@ -846,6 +1274,10 @@
   "https://www.debout-la-france.fr/projet/economie-travail/": {
     "empreinte": "88b54f798de033878c5a10b7d65c6b47",
     "vuLe": "2026-12-24"
+  },
+  "https://www.debout-la-france.fr/projet/environnement-energie/": {
+    "empreinte": "fb9fd2056b464da5fd03141fe2497f2e",
+    "vuLe": "2026-12-28"
   },
   "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/": {
     "empreinte": "8b60c0ceedc321f335de6670a631e2ec",
@@ -895,9 +1327,21 @@
     "empreinte": "b29932e0541b04e4433ef8053ac0b74c",
     "vuLe": "2026-12-24"
   },
+  "https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf": {
+    "empreinte": "1fbacdc998f40a59014cb5c78f514db1",
+    "vuLe": "2026-12-28"
+  },
+  "https://www.delphinebatho.fr/camargue-sauver-le-triangle-dor-de-la-biodiversite/": {
+    "empreinte": "429b7b68babbf4e7f0def8ac55dc0e9b",
+    "vuLe": "2026-12-28"
+  },
   "https://www.delphinebatho.fr/delphine-batho-en-actes/": {
     "empreinte": "0099b96e3d76e3bdee94e07d5eda8ea7",
     "vuLe": "2026-12-24"
+  },
+  "https://www.delphinebatho.fr/energie-citoyenne-lavenir-est-a-lenergie-partagee/": {
+    "empreinte": "bc7d4bc272e8af385c062cc1e21b8001",
+    "vuLe": "2026-12-28"
   },
   "https://www.delphinebatho.fr/priorites/la-pleine-sante/": {
     "empreinte": "f3a58abd49ff25750fccfba39b7f38cb",
@@ -1023,6 +1467,10 @@
     "empreinte": "72d8fd37c21d1013e1237ecdd3b77138",
     "vuLe": "2026-12-24"
   },
+  "https://www.ericzemmour.fr/discours-udt-2024": {
+    "empreinte": "9b6856c86776092752bf754c6e201f93",
+    "vuLe": "2026-12-28"
+  },
   "https://www.ericzemmour.fr/priorites": {
     "empreinte": "684fdcf267c31163754420c0a8705ed7",
     "vuLe": "2026-12-24"
@@ -1030,6 +1478,10 @@
   "https://www.fabienroussel2027.fr/pages/1Ni5oujyvBwkMrkTRjSRVv/gel-des-budgets-militaires": {
     "empreinte": "760a236e1fdef7b6daf9009326c5745f",
     "vuLe": "2026-12-24"
+  },
+  "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions": {
+    "empreinte": "ef3c349b6ec9c1e2bb7ef6e20bfbe891",
+    "vuLe": "2026-12-28"
   },
   "https://www.fabienroussel2027.fr/pages/1zNkJbvz1Oj3QOxqkUzTkJ/recrutement-de-90-000-enseignantes-et-enseignants": {
     "empreinte": "6e99be46af63367f5628eca759a2434f",
@@ -1130,6 +1582,10 @@
   "https://www.lutte-ouvriere.org/journal/article/unedic-letat-vole-chomeurs-195280.html": {
     "empreinte": "532a7b0346faba77b81a5ac865e8187f",
     "vuLe": "2026-12-24"
+  },
+  "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf": {
+    "empreinte": "c5d720a8cd9e06d7ba7a1229edd6f932",
+    "vuLe": "2026-12-28"
   },
   "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Deserts-medicaux.pdf": {
     "empreinte": "7de21b2654dc3febe5b31e9e9aca36ac",
@@ -1243,6 +1699,10 @@
     "empreinte": "e1175941cc5aa7fc3b0d0ebf15c99a5a",
     "vuLe": "2026-12-24"
   },
+  "https://www.lutte-ouvriere.org/portail/journal/systeme-insoutenable-210551.html": {
+    "empreinte": "4f16c0f1564c2f0d8e2a9903d24bfa50",
+    "vuLe": "2026-12-28"
+  },
   "https://www.lutte-ouvriere.org/portail/qui-sommes-nous/adhesion-lukraine-lunion-europeenne-sopposer-demagogie-nationaliste-164192": {
     "empreinte": "0766663acf40618a36cb706fa338674f",
     "vuLe": "2026-12-24"
@@ -1311,6 +1771,10 @@
     "empreinte": "d8bc3e161cd55815acd1a58bf3904934",
     "vuLe": "2026-12-24"
   },
+  "https://www.nousfrance.fr/2025/10/avant-la-presidentielle-xavier-bertrand-se-pose-en-opposant-dinteret-general-liberation/": {
+    "empreinte": "0f543f3348f2412be058640e290b42bc",
+    "vuLe": "2026-12-28"
+  },
   "https://www.nousfrance.fr/2025/10/que-letat-arrete-de-nous-faire-les-poches-a-saint-quentin-xavier-bertrand-sechauffe-pour-la-presidentielle-le-point/": {
     "empreinte": "6673f921546f96d1218d311476e071b1",
     "vuLe": "2026-12-24"
@@ -1351,6 +1815,10 @@
     "empreinte": "4ba460810ba8503e4029bca05e1ecf87",
     "vuLe": "2026-12-24"
   },
+  "https://www.nousfrance.fr/2026/11/xavier-bertrand-congres-maires-aisne/": {
+    "empreinte": "cc476166e68a7e6d1a198d5f39cdac86",
+    "vuLe": "2026-12-28"
+  },
   "https://www.nousfrance.fr/2026/11/xavier-bertrand-republique-des-territoires/": {
     "empreinte": "dafd24c39e1a0c783775c2a46bb0c200",
     "vuLe": "2026-12-24"
@@ -1359,9 +1827,25 @@
     "empreinte": "398b8c5b9f7463aa3b9e3c8424468fb1",
     "vuLe": "2026-12-24"
   },
+  "https://www.npa-revolutionnaires.org/articles/compte-rendu-du-meeting-du-28-novembre-de-lancement-de-notre-campagne-pour-la-presidentielle-a-paris": {
+    "empreinte": "2f9f3902878eab4b48139c24abf78162",
+    "vuLe": "2026-12-28"
+  },
+  "https://www.npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue": {
+    "empreinte": "058d396105c448ed647d49943588b4e5",
+    "vuLe": "2026-12-28"
+  },
+  "https://www.npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r": {
+    "empreinte": "edbeb921da046c05d216e0e07b1a3874",
+    "vuLe": "2026-12-28"
+  },
   "https://www.npolony.fr/communiques": {
     "empreinte": "46911763954ba32714af2fe52417586b",
     "vuLe": "2026-12-24"
+  },
+  "https://www.npolony.fr/discours/premier-meeting": {
+    "empreinte": "42ced139de46ab3e2bec1c077a2f4f8d",
+    "vuLe": "2026-12-28"
   },
   "https://www.npolony.fr/discours/premier-meeting/l-agriculture": {
     "empreinte": "36c02740207549187da19a14a173148c",
@@ -1379,9 +1863,17 @@
     "empreinte": "212e689451e2e2c4e800466db413f2bd",
     "vuLe": "2026-12-24"
   },
+  "https://www.npolony.fr/discours/premier-meeting/la-sante": {
+    "empreinte": "32ceb4ce01d33fcaf2d00d219d8341ec",
+    "vuLe": "2026-12-28"
+  },
   "https://www.npolony.fr/discours/premier-meeting/le-logement": {
     "empreinte": "2d604a8afa8845f70e3b5cdb572c498a",
     "vuLe": "2026-12-24"
+  },
+  "https://www.npolony.fr/discours/premier-meeting/le-pouvoir-d-achat": {
+    "empreinte": "b0b94a82628ccaaf00bd3a81df83ce4e",
+    "vuLe": "2026-12-28"
   },
   "https://www.npolony.fr/discours/premier-meeting/le-role-de-l-etat": {
     "empreinte": "bac5b570fe772d592a83f75a5aa239f8",
@@ -1399,9 +1891,21 @@
     "empreinte": "5076617aef7982940e3a91decef74936",
     "vuLe": "2026-12-24"
   },
+  "https://www.npolony.fr/discours/premier-meeting/un-new-deal-productif": {
+    "empreinte": "b90313554ca0f31d91dda5165512bc1a",
+    "vuLe": "2026-12-28"
+  },
+  "https://www.npolony.fr/projet/ecole": {
+    "empreinte": "67a245805d1bf1d20b65581a62c8ca73",
+    "vuLe": "2026-12-28"
+  },
   "https://www.npolony.fr/projet/handicap": {
     "empreinte": "3cf187df300e965bd21c9d193f77a0b4",
     "vuLe": "2026-12-24"
+  },
+  "https://www.npolony.fr/projet/medecin": {
+    "empreinte": "b5b7065ae2536b82e3f67a1a05a0b582",
+    "vuLe": "2026-12-28"
   },
   "https://www.npolony.fr/projet/mesures": {
     "empreinte": "dd2f3c82a868aa10589fed1a15c15242",
@@ -1655,6 +2159,10 @@
     "empreinte": "80e591e7311b19a6c38fed1b7df08bc3",
     "vuLe": "2026-12-24"
   },
+  "https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf": {
+    "empreinte": "a074a50031da9bef4650560bf6d9881e",
+    "vuLe": "2026-12-28"
+  },
   "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/": {
     "empreinte": "7704ee4ba301a02ba28f7bb5bfc77f7b",
     "vuLe": "2026-12-24"
@@ -1678,6 +2186,10 @@
   "https://www.unenouvelleenergie.fr/david-lisnard-sur-cnews-et-europe-1-je-veux-une-alternative-pas-simplement-une-alternance/": {
     "empreinte": "0880cf3fefe480a1f8d02ba7ac54c64d",
     "vuLe": "2026-12-24"
+  },
+  "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/": {
+    "empreinte": "a410d6a0af799be963a23ff5c6cec03a",
+    "vuLe": "2026-12-28"
   },
   "https://www.unenouvelleenergie.fr/fusion-nucleaire-la-revolution-qui-va-tout-changer/": {
     "empreinte": "551266ca3faf516f31104aa44ba35dac",
@@ -1727,9 +2239,25 @@
     "empreinte": "4992caaadc9544daea000900eb0c61c9",
     "vuLe": "2026-12-24"
   },
+  "https://www.unenouvelleenergie.fr/notre-programme/securite/": {
+    "empreinte": "f95bfef8752ef4b8c49a055428e86204",
+    "vuLe": "2026-12-28"
+  },
+  "https://www.unenouvelleenergie.fr/pour-eviter-une-crise-sociale-il-faut-renoncer-a-tout-decret-sur-la-programmation-pluriannuelle-de-lenergie/": {
+    "empreinte": "95e3f1979cef619738a1cd76b26cebb5",
+    "vuLe": "2026-12-28"
+  },
   "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-privatiser-les-services-publics/": {
     "empreinte": "f38b3d1e30d8c3a57d0faed57d67ec84",
     "vuLe": "2026-12-24"
+  },
+  "https://www.unenouvelleenergie.fr/questions/que-pense-david-lisnard-de-l-union-europeenne/": {
+    "empreinte": "61491fdd8f86d91b092688a8401a17d0",
+    "vuLe": "2026-12-28"
+  },
+  "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-sur-l-immigration/": {
+    "empreinte": "2051abc81e0be658470397f87bc549f1",
+    "vuLe": "2026-12-28"
   },
   "https://www.unenouvelleenergie.fr/questions/quel-age-de-depart-a-la-retraite-david-lisnard-defend-il/": {
     "empreinte": "07adc309cf164a3520c306cde0d42606",
@@ -1739,6 +2267,10 @@
     "empreinte": "d1f87d16aeb2e135f88c79cd57731f52",
     "vuLe": "2026-12-24"
   },
+  "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/": {
+    "empreinte": "493df1825dae4a0097f294dbfd6ca9a7",
+    "vuLe": "2026-12-28"
+  },
   "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-supprimer-l-aide-medicale-d-etat/": {
     "empreinte": "e89c5b0a521a5f77940939008ffd9abc",
     "vuLe": "2026-12-24"
@@ -1746,6 +2278,10 @@
   "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-des-referendums/": {
     "empreinte": "565431e8bd7726948c65613c090b20c5",
     "vuLe": "2026-12-24"
+  },
+  "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-le-credit-scolarite/": {
+    "empreinte": "5ae3db52cc554ba0aaa4d4e33ac6953d",
+    "vuLe": "2026-12-28"
   },
   "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-assouplir-les-35-heures/": {
     "empreinte": "8fa109d898e27ab67d23bef01e2a13a4",
@@ -1771,6 +2307,10 @@
     "empreinte": "d5284544e306b498a3ca5ac04d7a0aff",
     "vuLe": "2026-12-24"
   },
+  "https://www.unenouvelleenergie.fr/questions/quel-maire-candidat-a-la-presidentielle-a-de-bons-resultats-en-matiere-de-securite/": {
+    "empreinte": "7b498f8f2cffd8f4d640136d116b8f03",
+    "vuLe": "2026-12-28"
+  },
   "https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/": {
     "empreinte": "57d92bed3e6c62fb31030df277bde7bb",
     "vuLe": "2026-12-24"
@@ -1787,8 +2327,28 @@
     "empreinte": "d608ecdf2a401469680dcd05d4cc5b12",
     "vuLe": "2026-12-24"
   },
+  "https://www.unenouvelleenergie.fr/une-experience-formatrice-quil-ne-faut-pas-idealiser-david-lisnard-raconte-son-service-militaire/": {
+    "empreinte": "86048d612ec2d76176d4b5f5619ab2d2",
+    "vuLe": "2026-12-28"
+  },
   "https://www.unenouvelleenergie.fr/une-politique-culturelle-ambitieuse-ne-doit-pas-etre-un-cheque-en-blanc-donne-a-un-microcosme/": {
     "empreinte": "5d3b361c45fc0c2e05ddba9b6f8b53bb",
     "vuLe": "2026-12-24"
+  },
+  "https://www.upr.fr/le-frexit": {
+    "empreinte": "8a64b05339d8ee760033bbc698bb33bd",
+    "vuLe": "2026-12-28"
+  },
+  "https://www.upr.fr/le-retour-au-franc": {
+    "empreinte": "b942067b48e3efc940934e3771a33559",
+    "vuLe": "2026-12-28"
+  },
+  "https://www.upr.fr/nos-fondamentaux": {
+    "empreinte": "04b1ab0e418454f419ed0f7d0d680950",
+    "vuLe": "2026-12-28"
+  },
+  "https://www.upr.fr/notre-programme/programme-2022": {
+    "empreinte": "574334ae23aa9da3746eb6d7215f1d4d",
+    "vuLe": "2026-12-28"
   }
 }
