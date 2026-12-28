@@ -6,6 +6,7 @@ import { candidats, questions, positions, site, couverture, statsPositions } fro
 import votesJson from '../data/votes.json';
 import type { VotesData } from '../lib/votes';
 import { CANDIDAT_DU_GROUPE } from '../lib/votes';
+import { POURCENT_INCONNU } from '../lib/scoring';
 
 const votes = votesJson as VotesData;
 const groupeDe = Object.fromEntries(Object.entries(CANDIDAT_DU_GROUPE).map(([g, c]) => [c, g]));
@@ -13,7 +14,7 @@ const lienQ = (id: string) => questions.find((q) => q.id === id);
 ---
 <Base titre="Sources des positions" description="D'où viennent les positions des candidats : programmes, déclarations datées, votes à l'Assemblée nationale. Règles de sourçage et de mise à jour.">
   <h1>D'où viennent les positions des candidats ?</h1>
-  <p class="warn">Transparence : à ce stade (version bêta), <strong>{statsPositions.sourcees} positions sur {positions.length}</strong> sont rattachées à une source précise (programme, déclaration datée, vote ou amendement), consultable dans chaque fiche. Les {statsPositions.inconnues} autres sont « inconnues » : le candidat ne s'est pas prononcé ou aucune source fiable n'a été trouvée ; elles ne rapportent aucun point, et on ne les devine jamais à partir de l'étiquette politique. Aucune position n'a encore été validée par les campagnes. Seules les {votes.liens.length} questions de la section 3 s'appuient en plus sur un scrutin comparable de l'Assemblée.</p>
+  <p class="warn">Transparence : à ce stade (version bêta), <strong>{statsPositions.sourcees} positions sur {positions.length}</strong> sont rattachées à une source précise (programme, déclaration datée, vote ou amendement), consultable dans chaque fiche. Les {statsPositions.inconnues} autres sont « inconnues » : le candidat ne s'est pas prononcé ou aucune source fiable n'a été trouvée ; elles sont comptées à {POURCENT_INCONNU} % dans les scores (ni bonus ni pénalité), et on ne les devine jamais à partir de l'étiquette politique. Aucune position n'a encore été validée par les campagnes. Seules les {votes.liens.length} questions de la section 3 s'appuient en plus sur un scrutin comparable de l'Assemblée.</p>
 
   <h2>1. Les types de sources utilisés</h2>
   <ol>

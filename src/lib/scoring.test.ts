@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { accord, calculerScores, divergences, nettoyerPoidsThemes, positionCarte, scoresParTheme, trierScores } from './scoring';
+import { ACCORD_INCONNU, accord, calculerScores, divergences, nettoyerPoidsThemes, peuDocumente, positionCarte, scoresParTheme, trierScores } from './scoring';
 import type { Position, Reponses, Valeur } from './types';
 
 const pos = (candidat: string, question: string, valeur: Valeur | null): Position => ({
@@ -26,6 +26,14 @@ describe('accord', () => {
   });
 });
 
+describe('peuDocumente', () => {
+  it('signale une couverture inférieure à la moitié des positions', () => {
+    expect(peuDocumente(49, 100)).toBe(true);
+    expect(peuDocumente(50, 100)).toBe(false);
+    expect(peuDocumente(0, 0)).toBe(false);
+  });
+});
+
 describe('calculerScores', () => {
   const positions = [pos('a', 'q1', 2), pos('a', 'q2', -2), pos('b', 'q1', -2), pos('b', 'q2', null)];
 
@@ -42,21 +50,39 @@ describe('calculerScores', () => {
     expect(a.score).toBeCloseTo((2 * 1 + 0) / 3);
   });
 
-  it("ne compte pas une position inconnue comme un accord", () => {
+  it("compte une position inconnue pour l'accord moyen du hasard, sans la mêler aux positions comparées", () => {
     const r: Reponses = { q1: { valeur: -2, important: false }, q2: { valeur: -2, important: false } };
     const [a, b] = calculerScores(['a', 'b'], qs, positions, r);
     expect(b.comparees).toBe(1);
     expect(b.inconnues).toBe(1);
-    expect(b.score).toBe(0.5);
+    expect(b.score).toBeCloseTo((1 + ACCORD_INCONNU) / 2);
     expect(a.comparees).toBe(2);
   });
 
-  it('classe un candidat silencieux derrière un candidat qui partage ses avis', () => {
+  it('classe un candidat qui partage tous vos avis devant un candidat à moitié inconnu', () => {
     const r: Reponses = { q1: { valeur: 0, important: false }, q2: { valeur: 0, important: false } };
     const p = [pos('muet', 'q1', null), pos('muet', 'q2', 0), pos('clair', 'q1', 0), pos('clair', 'q2', 0)];
     const [muet, clair] = calculerScores(['muet', 'clair'], qs, p, r);
     expect(clair.score).toBe(1);
-    expect(muet.score).toBe(0.5);
+    expect(muet.score).toBeCloseTo((ACCORD_INCONNU + 1) / 2);
+  });
+
+  it("ne favorise pas le candidat dont on connaît le plus de positions", () => {
+    const r: Reponses = { q1: { valeur: 2, important: false }, q2: { valeur: 2, important: false }, q3: { valeur: 2, important: false } };
+    const p = [
+      pos('complet', 'q1', 0), pos('complet', 'q2', 0), pos('complet', 'q3', 0),
+      pos('partiel', 'q1', 0), pos('partiel', 'q2', null), pos('partiel', 'q3', null),
+    ];
+    const [complet, partiel] = calculerScores(['complet', 'partiel'], qs, p, r);
+    expect(complet.score).toBeCloseTo(ACCORD_INCONNU);
+    expect(partiel.score).toBeCloseTo(complet.score!);
+  });
+
+  it("n'attribue pas de score à un candidat dont toutes les positions sont inconnues", () => {
+    const r: Reponses = { q1: { valeur: 2, important: false }, q2: { valeur: 2, important: false } };
+    const [muet] = calculerScores(['muet'], qs, [pos('muet', 'q1', null)], r);
+    expect(muet.score).toBeNull();
+    expect(muet.inconnues).toBe(2);
   });
 
   it('renvoie null si le candidat est inconnu sur toutes les questions répondues', () => {

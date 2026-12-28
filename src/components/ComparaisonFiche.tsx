@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { u } from '../lib/url';
 import type { Question, Reponses, Theme, Valeur } from '../lib/types';
-import { calculerScores, ECART_DESACCORD, nombreReponses, poidsReponse, type PoidsThemes } from '../lib/scoring';
+import { calculerScores, ECART_DESACCORD, nombreReponses, peuDocumente, poidsReponse, POURCENT_INCONNU, type PoidsThemes } from '../lib/scoring';
 import { LIBELLES_VALEUR, libelleValeur } from '../lib/data';
 import { lire, lirePoidsThemes } from '../lib/storage';
 import { Meter } from './ui';
@@ -68,8 +68,11 @@ export default function ComparaisonFiche({ candidat, questions, valeurs, themes 
       <p>
         <strong>{pct === null ? '—' : `${pct} %`}</strong> de proximité avec {candidat.nom} sur les {lignes.length} sujets auxquels vous avez répondu :{' '}
         {desaccords.length} désaccord{desaccords.length > 1 ? 's' : ''} marqué{desaccords.length > 1 ? 's' : ''}
-        {inconnues.length > 0 && `, ${inconnues.length} position${inconnues.length > 1 ? 's' : ''} inconnue${inconnues.length > 1 ? 's' : ''} (aucun point)`}.
+        {inconnues.length > 0 && `, ${inconnues.length} position${inconnues.length > 1 ? 's' : ''} inconnue${inconnues.length > 1 ? 's' : ''} (comptée${inconnues.length > 1 ? 's' : ''} à ${POURCENT_INCONNU} %)`}.
       </p>
+      {peuDocumente(lignes.length - inconnues.length, lignes.length) && (
+        <p class="warn">Peu de positions connues : seulement {lignes.length - inconnues.length} sujet{lignes.length - inconnues.length > 1 ? 's' : ''} sur {lignes.length} {lignes.length - inconnues.length > 1 ? 'sont comparables' : 'est comparable'}. Ce pourcentage est à interpréter avec prudence.</p>
+      )}
       <div class="pills" role="group" aria-label="Filtrer les sujets">
         {onglets.map(([id, libelle, n]) => (
           <button type="button" aria-pressed={filtre === id} onClick={() => { setFiltre(id); setToutVoir(false); }}>{libelle} ({n})</button>
@@ -117,7 +120,7 @@ export default function ComparaisonFiche({ candidat, questions, valeurs, themes 
           {toutVoir ? 'Voir moins' : `Voir les ${affichees.length - NB_LIGNES} autres sujets`}
         </button>
       )}
-      <p class="muted"><a href={u('/resultats')}>Voir tous mes résultats</a> · Une position inconnue ne rapporte aucun point.</p>
+      <p class="muted"><a href={u('/resultats')}>Voir tous mes résultats</a> · Une position inconnue est comptée à {POURCENT_INCONNU} % : ni bonus ni pénalité.</p>
     </section>
   );
 }

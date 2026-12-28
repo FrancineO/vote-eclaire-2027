@@ -90,7 +90,7 @@ export default function Comparateur({ candidats, themes, questions, positions }:
           </div>
         </section>
       ))}
-      <p class="muted">Échelle : {Object.values(LIBELLES_VALEUR).reverse().join(' · ')}. Une position inconnue ne rapporte aucun point.</p>
+      <p class="muted">Échelle : {Object.values(LIBELLES_VALEUR).reverse().join(' · ')}. Une position inconnue n'est pas un avis du candidat : aucune position sourcée n'a été trouvée.</p>
     </div>
   );
 }

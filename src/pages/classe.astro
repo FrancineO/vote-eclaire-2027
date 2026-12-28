@@ -4,6 +4,7 @@ import { lienContact } from '../lib/contact';
 import Base from '../layouts/Base.astro';
 import { questions, positions, themeParId, candidats, site, statsPositions } from '../lib/data';
 import { questionsClivantes } from '../lib/classe';
+import { POURCENT_INCONNU } from '../lib/scoring';
 
 const debat = questionsClivantes(questions, positions);
 const nbCourte = questions.filter((q) => q.essentielle).length;
@@ -73,7 +74,7 @@ const adresse = new URL(u('/classe'), site.url).href;
       <li>La source est-elle récente ? Que se passerait-il si le candidat avait changé d'avis ?</li>
       <li>Une erreur ? Les élèves peuvent la signaler : bouton « Signaler une erreur » sur chaque position (<a href={lienContact({ type: 'correction', sujet: 'Fiche pédagogique', page: '/classe' })}>formulaire de contact</a>).</li>
     </ol>
-    <p>Sur les {positions.length} positions du site, {statsPositions.sourcees} sont rattachées à une source précise ; les autres sont « inconnues » et ne rapportent aucun point.</p>
+    <p>Sur les {positions.length} positions du site, {statsPositions.sourcees} sont rattachées à une source précise ; les autres sont « inconnues » et comptées à {POURCENT_INCONNU} % dans les scores, ni bonus ni pénalité.</p>
   </div>
 
   <div class="card">

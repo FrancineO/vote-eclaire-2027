@@ -9,7 +9,9 @@ import {
   nettoyerPoidsThemes,
   NIVEAUX_THEME,
   nombreReponses,
+  peuDocumente,
   poidsReponse,
+  POURCENT_INCONNU,
   type PoidsThemes,
   positionCarte,
   scoresParTheme,
@@ -197,7 +199,8 @@ export default function Resultats({ candidats, questions, positions, themes, seu
             <strong>{cand(s.candidat).nom}</strong>
             <br />
             <span class="muted">{cand(s.candidat).parti}</span>
-            {s.inconnues > 0 && <small class="muted inc">{s.inconnues} position{s.inconnues > 1 ? 's' : ''} inconnue{s.inconnues > 1 ? 's' : ''} : aucun point</small>}
+            {peuDocumente(s.comparees, s.comparees + s.inconnues) && <span class="peu">Peu de positions connues : {s.comparees} sur {s.comparees + s.inconnues}</span>}
+            {s.inconnues > 0 && <small class="muted inc">{s.inconnues} position{s.inconnues > 1 ? 's' : ''} inconnue{s.inconnues > 1 ? 's' : ''}, comptée{s.inconnues > 1 ? 's' : ''} à {POURCENT_INCONNU}&nbsp;%</small>}
           </div>
         ))}
       </div>
@@ -353,7 +356,7 @@ export default function Resultats({ candidats, questions, positions, themes, seu
         {scores.map((s, i) => (
           <div class="rank" data-c={s.candidat}>
             <span class="n">{i + 1}</span>
-            <span class="name"><a href={u(`/candidats/${s.candidat}`)}>{cand(s.candidat).nom}</a>{s.inconnues > 0 && <small class="muted"> · {s.inconnues} position{s.inconnues > 1 ? 's' : ''} inconnue{s.inconnues > 1 ? 's' : ''}</small>}</span>
+            <span class="name"><a href={u(`/candidats/${s.candidat}`)}>{cand(s.candidat).nom}</a>{s.inconnues > 0 && <small class="muted"> · {s.inconnues} position{s.inconnues > 1 ? 's' : ''} inconnue{s.inconnues > 1 ? 's' : ''}</small>}{peuDocumente(s.comparees, s.comparees + s.inconnues) && <span class="peu"> Peu de positions connues</span>}</span>
             <strong>{pct(s.score) === null ? '—' : `${pct(s.score)} %`}</strong>
             <Barre pct={pct(s.score) ?? 0} c={s.candidat} />
           </div>

@@ -38,12 +38,29 @@ export interface ScoreCandidat {
   score: number | null;
   /** Questions répondues par l'utilisateur et dont la position du candidat est connue. */
   comparees: number;
-  /** Questions répondues par l'utilisateur mais dont la position du candidat est inconnue : elles ne rapportent aucun point. */
+  /** Questions répondues par l'utilisateur mais dont la position du candidat est inconnue : elles comptent pour ACCORD_INCONNU. */
   inconnues: number;
 }
 
 /** Écart à partir duquel une réponse et une position sont considérées en désaccord marqué (ex. « plutôt pour » contre « plutôt contre »). */
 export const ECART_DESACCORD = 2;
+
+/**
+ * Accord attribué à une position inconnue : l'accord moyen de deux avis tirés au hasard sur l'échelle −2..+2 (écart carré moyen de 4, soit 1 − 4/16).
+ * Ni bonus ni pénalité : sans cela, le classement avantagerait les candidats dont on connaît le plus de positions.
+ */
+export const ACCORD_INCONNU = 0.75;
+
+/** ACCORD_INCONNU en pourcentage, pour les textes affichés. */
+export const POURCENT_INCONNU = Math.round(ACCORD_INCONNU * 100);
+
+/** En dessous de cette part de positions connues, la comparaison est signalée comme peu documentée. */
+export const SEUIL_PEU_DOCUMENTE = 0.5;
+
+/** Vrai si la part de positions connues (sur `total`) est trop faible pour que le score soit représentatif. */
+export function peuDocumente(connues: number, total: number): boolean {
+  return total > 0 && connues / total < SEUIL_PEU_DOCUMENTE;
+}
 
 /** Accord entre deux valeurs de l'échelle −2..+2 : 1 = identique, 0 = opposé. L'écart est élevé au carré : un petit écart coûte peu, un gros désaccord coûte beaucoup plus. */
 export function accord(utilisateur: Valeur, candidat: Valeur): number {
@@ -58,8 +75,9 @@ function indexerPositions(positions: PositionLegere[]): Map<string, Valeur | nul
 /**
  * Calcule la proximité de l'utilisateur avec chaque candidat.
  * score = Σ poids × accord / Σ poids, avec poids = importance du thème × (2 si le sujet est marqué important).
- * Les questions sans avis et celles des thèmes ignorés sont écartées. Une position inconnue du candidat ne vaut pas un accord : elle reste au
- * dénominateur sans rien rapporter, pour qu'un candidat silencieux ne passe pas devant un candidat qui s'est exprimé.
+ * Les questions sans avis et celles des thèmes ignorés sont écartées. Une position inconnue du candidat compte pour ACCORD_INCONNU (l'accord
+ * moyen que donnerait le hasard) : elle ne favorise ni ne pénalise, de sorte que le nombre de positions connues ne décide pas du classement.
+ * Un candidat sans aucune position connue parmi les questions comparées n'a pas de score.
  */
 export function calculerScores(
   candidats: string[],
@@ -83,6 +101,7 @@ export function calculerScores(
       poidsTotal += poids;
       if (pos === null || pos === undefined) {
         inconnues++;
+        somme += poids * ACCORD_INCONNU;
         continue;
       }
       somme += poids * accord(r.valeur, pos);

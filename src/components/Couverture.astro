@@ -1,9 +1,11 @@
 ---
 import { couverture } from '../lib/data';
+import { peuDocumente } from '../lib/scoring';
 const { id } = Astro.props;
 const k = couverture(id);
 ---
 <p class="couv">
   <span class="etat ok">{k.renseignees} / {k.total} positions sourcées</span>
+  {peuDocumente(k.renseignees, k.total) && <span class="etat">Peu de positions connues</span>}
   <span>{k.total - k.renseignees} inconnues</span>
 </p>
